@@ -3,6 +3,185 @@
 What the site said, and when it changed. Generated automatically by
 `pipeline/changelog.py` on every refresh — newest entry first.
 
+## 2026-11-16
+
+- **1503** journals added, **1437** removed, **146** changed.
+
+### Deal status changes (124)
+
+- New Emirates Medical Journal (0250-6882): `none` → `covered`
+- Current Signal Transduction Therapy (1574-3624): `none` → `covered`
+- Recent Patents on Engineering (1872-2121): `none` → `covered`
+- Open Medicine Journal (1874-2203): `none` → `covered`
+- The Open Astronomy Journal (1874-3811): `none` → `covered`
+- The Open Thermodynamics Journal (1874-396X): `none` → `covered`
+- The Open Mineralogy Journal (1874-4567): `none` → `covered`
+- Current Materials Science (1874-4648): `none` → `covered`
+- Recent Advances in Computer Science and Communications (1874-4796): `none` → `covered`
+- The Open Geriatric Medicine Journal (1874-8279): `none` → `covered`
+- Micro and Nanosystems (1876-4029): `none` → `covered`
+- Recent Patents on Corrosion Science (1877-6108): `none` → `covered`
+- Current Physical Chemistry (1877-9468): `none` → `covered`
+- Colorants (2079-6447): `discount` → `none`
+- Earthquake research advances (2096-9996): `none` → `discount`
+- Nano Biomedicine and Engineering (2150-5578): `none` → `discount`
+- The Natural Products Journal (2210-3155): `none` → `covered`
+- Adolescent Psychiatry (2210-6766): `none` → `covered`
+- Nanoscience & Nanotechnology-Asia (2210-6812): `none` → `covered`
+- Current Catalysis (2211-5447): `none` → `covered`
+- Current Biotechnology (2211-5501): `none` → `covered`
+- Current Biochemical Engineering (2212-7119): `none` → `covered`
+- Current Microwave Chemistry (2213-3356): `none` → `covered`
+- Current Organocatalysis (2213-3372): `none` → `covered`
+- Current Green Chemistry (2213-3461): `none` → `covered`
+- Current Traditional Medicine (2215-0838): `none` → `covered`
+- Standards (2305-6703): `discount` → `none`
+- Recent Advances in Electrical & Electronic Engineering (Formerly Recent Patents on Electrical & Electronic Engineering) (2352-0965): `none` → `covered`
+- Current Alternative Energy (2405-4631): `none` → `covered`
+- Recent Innovations in Chemical Engineering (Formerly Recent Patents on Chemical Engineering) (2405-5204): `none` → `covered`
+- Current Applied Polymer Science (2452-2716): `none` → `covered`
+- Current Dentistry (2542-579X): `none` → `covered`
+- Current Drug Research Reviews (2589-9775): `none` → `covered`
+- The Open Environmental Research Journal (2590-2776): `none` → `covered`
+- Current Nutraceuticals (2665-9786): `none` → `covered`
+- Current Chinese Medical Science (2666-0024): `none` → `covered`
+- Current Psychiatry Research and Reviews (2666-0822): `none` → `covered`
+- Venoms and Toxins (2666-1217): `none` → `covered`
+- Current Mechanics and Advanced Materials (2666-1845): `none` → `covered`
+- The International Journal of Gastroenterology and Hepatology Diseases (2666-2906): `none` → `covered`
+- Current Metabolomics and Systems Biology (2666-3384): `none` → `covered`
+- Current Probiotics (2666-6499): `none` → `covered`
+- Current Cosmetic Science (2666-7797): `none` → `covered`
+- Coronaviruses (2666-7967): `none` → `covered`
+- Current Functional Foods (2666-8629): `none` → `covered`
+- The Open COVID Journal (2666-9587): `none` → `covered`
+- Applied Drug Research Clinical Trials and Regulatory Affairs (2667-3371): `none` → `covered`
+- Recent Advances in Drug Delivery and Formulation (2667-3878): `none` → `covered`
+- Dermato (2673-6179): `discount` → `none`
+- Digital (2673-6470): `discount` → `none`
+- Forensic Sciences (2673-6756): `discount` → `none`
+- Parasitologia (2673-6772): `discount` → `none`
+- Nanomanufacturing (2673-687X): `discount` → `none`
+- Compounds (2673-6918): `discount` → `none`
+- Nanoenergy Advances (2673-706X): `discount` → `none`
+- Biomechanics (2673-7078): `discount` → `none`
+- Geographies (2673-7086): `discount` → `none`
+- Construction Materials (2673-7108): `discount` → `none`
+- Businesses (2673-7116): `discount` → `none`
+- Photochem (2673-7256): `discount` → `none`
+- Disabilities (2673-7272): `discount` → `none`
+- BioMedInformatics (2673-7426): `discount` → `none`
+- Onco (2673-7523): `discount` → `none`
+- Crops (2673-7655): `discount` → `none`
+- Applied Microbiology (2673-8007): `discount` → `none`
+- Liquids (2673-8015): `discount` → `none`
+- Micro (2673-8023): `discount` → `none`
+- Merits (2673-8104): `discount` → `none`
+- COVID (2673-8112): `discount` → `none`
+- Kidney and Dialysis (2673-8236): `discount` → `none`
+- Metrology (2673-8244): `discount` → `none`
+- BioMed (2673-8430): `discount` → `none`
+- Dynamics (2673-8716): `discount` → `none`
+- Magnetism (2673-8724): `discount` → `none`
+- Biomass (2673-8783): `discount` → `none`
+- DNA (2673-8856): `discount` → `none`
+- Microplastics (2673-8929): `discount` → `none`
+- Architecture (2673-8945): `discount` → `none`
+- Journal of Ageing and Longevity (2673-9259): `discount` → `none`
+- Foundations (2673-9321): `discount` → `none`
+- Ruminants (2673-933X): `discount` → `none`
+- Phycology (2673-9410): `discount` → `none`
+- Humans (2673-9461): `discount` → `none`
+- Hygiene (2673-947X): `discount` → `none`
+- Physiologia (2673-9488): `discount` → `none`
+- Aquaculture Journal (2673-9496): `discount` → `none`
+- Knowledge (2673-9585): `discount` → `none`
+- AppliedChem (2673-9623): `discount` → `none`
+- Coasts (2673-964X): `discount` → `none`
+- Oxygen (2673-9801): `discount` → `none`
+- Future Pharmacology (2673-9879): `discount` → `none`
+- AppliedMath (2673-9909): `discount` → `none`
+- Hydrobiology (2673-9917): `discount` → `none`
+- Solar (2673-9941): `discount` → `none`
+- Youth (2673-995X): `discount` → `none`
+- Wind (2674-032X): `discount` → `none`
+- Meteorology (2674-0494): `discount` → `none`
+- Powders (2674-0516): `discount` → `none`
+- SynBio (2674-0583): `discount` → `none`
+- Seeds (2674-1024): `discount` → `none`
+- …and 24 more (see `data/out/changes.json` in the run artifact).
+
+### Price changes (14)
+
+- Problems of Balneology Physiotherapy and Exercise Therapy (0042-8787): — → 40000 RUB
+- Scandinavian Journal of Work Environment & Health (0355-3140): 2300 → 3200
+- Ceshi jishu xuebao (1671-7449): — → 1200 CNY
+- Journal of Arid Land (1674-6767): 2542 → 1020
+- EntomoBrasilis (1983-0572): 300 → 26 USD
+- International journal of energy and environmental engineering (2008-9163): 3052 → 926 GBP
+- International Journal of Sports Physical Therapy (2159-2896): — → 1250 USD
+- Current Issues of Mass Communication (2312-5160): 50 → —
+- Journal of Pedagogical Research (2602-3717): 1500 → —
+- Organic Materials (2625-1825): 2155 → 1250 USD
+- Sustainable Engineering and Innovation (2712-0562): — → 1200 EUR
+- Advanced Spine Journal (2974-4814): 150 → 300
+- Athena Journal of Social Culture and Society (2985-3605): — → 100 USD
+- npj Clean Energy (3059-2232): 2202 → 1692 GBP
+
+### Removed (1437)
+
+- Acta Zoologica (0001-7272)
+- The China Quarterly (0009-4439)
+- Blätter der DGVFM (0012-0200)
+- Fennia (0015-0010)
+- Forschung im Ingenieurwesen (0015-7899)
+- International Journal of Theoretical Physics (0020-7748)
+- Journal of ExtraCorporeal Technology (0022-1058)
+- Pure and Applied Geophysics (0033-4533)
+- Review of Religious Research (0034-673X)
+- Journal of the Southern African Institute of Mining and Metallurgy (0038-223X)
+- Tribology (0041-2678)
+- Journal for General Philosophy of Science (0044-2216)
+- The Philippine Journal of Fisheries (0048-377X)
+- Contributions to Indian Sociology (0069-9659)
+- Kasmera (0075-5222)
+- Journal of Pressure Vessel Technology (0094-9930)
+- IEEE Transactions on Vehicular Communications (0095-2503)
+- New Zealand Journal of Crop and Horticultural Science (0114-0671)
+- Annals of tropical research/Annals of tropical research (Visayas State University-Online) (0116-0710)
+- Asian and Pacific migration journal (0117-1968)
+- Philippine Journal of Pathology (0118-3265)
+- Revista de Derecho Público (0121-5868)
+- Revista Colombiana de Biotecnología (0123-3475)
+- Revista Affectio Societatis/Affectio Societatis (0123-8884)
+- Dimensi (0126-219X)
+- The Journal of Muamalat and Islamic Finance Research (0126-5954)
+- International Journal of Industrial Management (0127-564X)
+- Journal of Fatwa Management and Research (0127-8886)
+- UUM Journal of Legal Studies (0127-9483)
+- Journal Of ICT In Education (0127-9750)
+- Trends in biotechnology (0167-7799)
+- Revista Mexicana de Urología (0185-4542)
+- African Journal of Paediatric Surgery (0189-6725)
+- Seminars in Musculoskeletal Radiology (0189-7860)
+- Nigerian Journal of Technological Development (0189-9546)
+- Molecules and Cells (0219-1032)
+- Knowledge and Information Systems (0219-1377)
+- Asian Journal of Surgery (0219-3108)
+- International Journal of Nanoscience (0219-581X)
+- International Journal of Information Technology & Decision Making (0219-6220)
+- Process Safety and Environmental Protection (0263-8762)
+- Glossa. (0298-6477)
+- Annales de Chirurgie Vasculaire (0299-2213)
+- Infusionstherapie und klinische Ernährung (0301-3243)
+- Applied Neurophysiology (0302-2773)
+- European Review of Latin American and Caribbean Studies | Revista Europea de Estudios Latinoamericanos y del Caribe (0304-2634)
+- Biología Acuática (0326-1638)
+- Méthexis (0327-0289)
+- Economic Themes (0353-8648)
+- Research in Higher Education (0361-0365)
+- …and 1387 more.
+
 ## 2026-11-09
 
 - **1365** journals added, **3** removed, **24** changed.
