@@ -3,6 +3,173 @@
 What the site said, and when it changed. Generated automatically by
 `pipeline/changelog.py` on every refresh — newest entry first.
 
+## 2026-11-23
+
+- **752** journals added, **91** removed, **127** changed.
+
+### Deal status changes (52)
+
+- Angiología (0003-3170): `discount` → `none`
+- Gewerblicher Rechtsschutz und Urheberrecht (0016-9420): `covered` → `none`
+- HOMO (0018-442X): `discount` → `none`
+- Indian Journal of Pure & Applied Physics (0019-5596): `discount` → `none`
+- Pediatria Polska (0031-3939): `discount` → `none`
+- Boletín Mexicano de Derecho Comparado (0041-8633): `discount` → `none`
+- Publications mathématiques de l IHÉS (0073-8301): `discount` → `none`
+- Revista Médica Del Hospital General De México (0185-1063): `discount` → `none`
+- Investigación Económica (0185-1667): `discount` → `none`
+- Revista Mexicana de Ciencias Políticas y Sociales (0185-1918): `discount` → `none`
+- Revista Mexicana de Oftalmología (0187-4519): `discount` → `none`
+- Perinatología y Reproducción Humana (0187-5337): `discount` → `none`
+- Problemas del Desarrollo Revista Latinoamericana de Economía (0301-7036): `discount` → `none`
+- Boletín Médico del Hospital Infantil de México (0539-6115): `discount` → `none`
+- European Journal of Mineralogy (0935-1221): `discount` → `none`
+- Indian Journal of Medical Specialities (0976-2884): `discount` → `none`
+- Acta Orthopaedica et Traumatologica Turcica (1017-995X): `discount` → `none`
+- Dermatologica Sinica (1027-8117): `discount` → `none`
+- Financial Services Review (1057-0810): `discount` → `none`
+- Mycoscience (1340-3540): `discount` → `none`
+- Reports of Practical Oncology & Radiotherapy (1428-2267): `discount` → `none`
+- Journal of MultiDisciplinary Evaluation (1556-8180): `discount` → `none`
+- Scientific Journal of King Faisal University Basic and Applied Sciences (1658-0311): `discount` → `none`
+- Journal of Umm Al-Qura University for Medical Sciences (1658-4740): `discount` → `none`
+- Swiss Journal of Geosciences (1661-8726): `discount` → `none`
+- Acta Sociologica – Pécsi Szociológiai Szemle (1787-372X): `discount` → `none`
+- International journal of gerontology (1873-958X): `discount` → `none`
+- Scandinavian Journal of Pain (1877-8860): `discount` → `none`
+- Journal of Cancer Research and Therapeutics (1998-4138): `discount` → `none`
+- Computational and Structural Biotechnology Journal (2001-0370): `discount` → `none`
+- Journal of nanostructure in chemistry (2008-9244): `discount` → `none`
+- Alexandria Journal of Medicine (2090-5068): `discount` → `none`
+- International Journal of Engineering Science and Technology (2141-2820): `discount` → `none`
+- Formosan Journal of Musculoskeletal Disorders (2210-7940): `discount` → `none`
+- Global Heart (2211-8160): `discount` → `none`
+- International Journal Of Recycling of Organic Waste in Agriculture (2251-7715): `discount` → `none`
+- Blood Research (2287-979X): `discount` → `none`
+- Current Medicine Research and Practice (2352-0817): `discount` → `none`
+- International Journal of Educational Spectrum (2667-5870): `none` → `covered`
+- Recent Advances in Anti-Infective Drug Discovery (2772-4344): `none` → `covered`
+- AI Perspectives & Advances (2948-2143): `none` → `discount`
+- Precision medicine and engineering. (2950-4821): `none` → `discount`
+- npj Biological Physics and Mechanics. (3004-863X): `none` → `discount`
+- Discover Polymers. (3004-9377): `none` → `discount`
+- Discover Catalysis. (3004-9520): `none` → `discount`
+- Discover Bacteria. (3004-9768): `none` → `discount`
+- Discover Viruses. (3005-0960): `none` → `discount`
+- Discover Plants. (3005-1207): `none` → `discount`
+- Discover Electrochemistry. (3005-1215): `none` → `discount`
+- Discover Soil. (3005-1223): `none` → `discount`
+- Journal of Aquatic Plants (3051-2301): `none` → `discount`
+- Food, Nutrition and Health. (3059-2658): `none` → `discount`
+
+### Price changes (71)
+
+- Zhongliu fangzhi yanjiu (1000-8578): 500 → 7000
+- Journal of Global Information Management (1062-7375): — → 4000 USD
+- Agricultural Social Economic Journal (1412-1425): — → 35 USD
+- Journal of Organizational and End User Computing (1546-2234): — → 4000 USD
+- International Journal on Semantic Web and Information Systems (1552-6283): — → 2200 USD
+- International Journal of Healthcare Information Systems and Informatics (1555-3396): — → 2700 USD
+- Journal of Engineering (1726-4073): 60 → 120
+- Safety & Fire Technology (1895-8443): 800 → —
+- Journal of Biomedical Science and Engineering (1937-6871): — → 1199 USD
+- Journal of Water Resource and Protection (1945-3094): — → 1099 USD
+- Energy and Power Engineering (1947-3818): — → 799 USD
+- Engineering (1947-394X): — → 999 USD
+- Health (1949-4998): — → 1199 USD
+- Pulse (2074-1855): 930 → —
+- Indonesian Journal of Tropical and Infectious Disease (2085-1103): 96 → 1500000 IDR
+- Natural Science (2150-4091): — → 1299 USD
+- Creative Education (2151-4755): — → 999 USD
+- Smart Grid and Renewable Energy (2151-481X): — → 799 USD
+- Journal of Environmental Protection (2152-2197): — → 999 USD
+- Psychology (2152-7180): — → 699 USD
+- Advances in Bioscience and Biotechnology (2152-7296): — → 1199 USD
+- Applied Mathematics (2152-7385): — → 799 USD
+- Journal of Biophysical Chemistry (2153-036X): — → 699 USD
+- Materials Sciences and Applications (2153-117X): — → 799 USD
+- Journal of Modern Physics (2153-1196): — → 1199 USD
+- American Journal of Analytical Chemistry (2156-8251): — → 899 USD
+- International Journal of Geosciences (2156-8359): — → 999 USD
+- Agricultural Sciences (2156-8553): — → 999 USD
+- Pharmacology & Pharmacy (2157-9423): — → 799 USD
+- Food and Nutrition Sciences (2157-944X): — → 1199 USD
+- American Journal of Plant Sciences (2158-2742): — → 999 USD
+- Journal of Biomaterials and Nanobiotechnology (2158-7027): — → 899 USD
+- Journal of Behavioral and Brain Science (2160-5866): — → 799 USD
+- Open Journal of Stomatology (2160-8709): — → 899 USD
+- American Journal of Operations Research (2160-8830): — → 799 USD
+- Optics and Photonics Journal (2160-8881): — → 799 USD
+- International Journal of Reliable and Quality E-Healthcare (2160-9551): — → 1750 USD
+- International Journal of Astronomy and Astrophysics (2161-4717): — → 599 USD
+- World Journal of Nuclear Science and Technology (2161-6795): — → 599 USD
+- Open Journal of Physical Chemistry (2162-1969): — → 699 USD
+- Open Journal of Nursing (2162-5336): — → 999 USD
+- American Journal of Industrial and Business Management (2164-5167): — → 499 USD
+- Modern Plastic Surgery (2164-5213): — → 599 USD
+- Advances in Linear Algebra & Matrix Theory (2165-333X): — → 499 USD
+- Open Journal of Veterinary Medicine (2165-3356): — → 699 USD
+- Advances in Microbiology (2165-3402): — → 999 USD
+- Journal of Sustainable Bioenergy Systems (2165-400X): — → 599 USD
+- Advances in Aging Research (2169-0499): — → 599 USD
+- Open Journal of Depression (2169-9658): — → 599 USD
+- Iqtisad Reconstruction of justice and welfare for Indonesia (2303-3223): 500000 → 750000
+- …and 21 more.
+
+### Removed (91)
+
+- Bulletin of the American Astronomical Society (0002-7537)
+- Bulletin of the American Physical Society (0003-0503)
+- Abstracts with programs - Geological Society of America (0016-7592)
+- Klinische Wochenschrift (0023-2173)
+- Academy of Management Proceedings (0065-0668)
+- Symposium - International Astronomical Union (0074-1809)
+- Symposium (International) on Combustion (0082-0784)
+- AIP conference proceedings (0094-243X)
+- SID Symposium Digest of Technical Papers (0097-966X)
+- SAE technical papers on CD-ROM/SAE technical paper series (0148-7191)
+- Nucleic Acids Symposium Series (0261-3166)
+- International Journal of Geographical Information Systems (0269-3798)
+- Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE (0277-786X)
+- Acta Horticulturae (0567-7572)
+- Proceedings of the ... PME Conference (0771-100X)
+- Eighteenth-Century Ireland (0790-7915)
+- The Clinical Investigator (0941-0198)
+- Proceedings of the annual workshop - World Mariculture Society (1043-5166)
+- Symposium on Combustion and Flame and Explosion Phenomena (1062-2896)
+- ISEE Conference Abstracts (1078-0475)
+- ACADIA quarterly (1079-9680)
+- Journal of Investigative Dermatology Symposium Proceedings (1087-0024)
+- ECS Meeting Abstracts (1091-8213)
+- Digest of technical papers/Digest of technical papers - IEEE/ACM International Conference on Computer-Aided Design (1092-3152)
+- Church archaeology. (1366-8129)
+- Endocrine Abstracts (1470-3947)
+- IFAC Proceedings Volumes (1474-6670)
+- Electronic workshops in computing (1477-9358)
+- Papeles del CEIC (1695-6494)
+- Journal of Physics Conference Series (1742-6588)
+- Civil-comp proceedings (1759-3433)
+- Energy Procedia (1876-6102)
+- Procedia - Social and Behavioral Sciences (1877-0428)
+- Procedia Computer Science (1877-0509)
+- Procedia Engineering (1877-7058)
+- ECS Transactions (1938-5862)
+- Proceedings of meetings on acoustics (1939-800X)
+- International Journal of Modern Physics Conference Series (2010-1945)
+- The International Conference "The European Integration - Realities and Perspectives" (2067-9211)
+- EPJ Web of Conferences (2100-014X)
+- BIO Web of Conferences (2117-4458)
+- Proceedings of the International AAAI Conference on Web and Social Media (2162-3449)
+- Color and Imaging Conference (2166-9635)
+- International Oil Spill Conference Proceedings (2169-3358)
+- Proceedings (2214-4609)
+- Report (2221-3783)
+- MATEC Web of Conferences (2261-236X)
+- SHS Web of Conferences (2261-2424)
+- E3S Web of Conferences (2267-1242)
+- ITM Web of Conferences (2271-2097)
+- …and 41 more.
+
 ## 2026-11-16
 
 - **1503** journals added, **1437** removed, **146** changed.
