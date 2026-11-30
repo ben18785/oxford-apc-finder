@@ -3,6 +3,146 @@
 What the site said, and when it changed. Generated automatically by
 `pipeline/changelog.py` on every refresh — newest entry first.
 
+## 2026-11-30
+
+- **66** journals added, **528** removed, **80** changed.
+
+### Deal status changes (51)
+
+- Japanese Journal of Tropical Medicine and Hygiene (0304-2146): `none` → `discount`
+- Soryushiron Kenkyu/Soryushiron kenkyu (0371-1838): `none` → `discount`
+- Journal of Medical Ultrasound (0929-6441): `discount` → `none`
+- British Journal of Biomedical Science (0967-4845): `none` → `discount`
+- The Journal of Indian Prosthodontic Society (0972-4052): `discount` → `none`
+- International Psychogeriatrics (1041-6102): `none` → `discount`
+- ONCOLOGIE (1292-3818): `discount` → `none`
+- Arab Journal of Mathematical Sciences (1319-5166): `discount` → `none`
+- EconomiA (1517-7580): `discount` → `none`
+- Journal of Information Display (1598-0316): `none` → `discount`
+- Journal of Otology (1672-2930): `discount` → `none`
+- Craniomaxillofacial Trauma & Reconstruction (1943-3875): `discount` → `none`
+- Desalination and Water Treatment (1944-3986): `none` → `discount`
+- Middle East Current Psychiatry (2090-5408): `none` → `discount`
+- Egyptian Liver Journal (2090-6218): `none` → `discount`
+- The Egyptian Journal of Critical Care Medicine (2090-7303): `none` → `discount`
+- Computational Visual Media (2096-0433): `discount` → `none`
+- Asia-Pacific Journal of Ophthalmology (2162-0989): `none` → `discount`
+- Photonic Sensors (2190-7439): `discount` → `none`
+- Advanced Optical Technologies (2192-8576): `none` → `discount`
+- International Journal of Surgery Case Reports (2210-2612): `discount` → `none`
+- Applied Computing and Informatics (2210-8327): `discount` → `none`
+- International Journal of Mycobacteriology (2212-5531): `discount` → `none`
+- Food Science and Human Wellness (2213-4530): `discount` → `none`
+- Friction (2223-7690): `discount` → `none`
+- Asia-Pacific Journal of Oncology Nursing (2347-5625): `none` → `discount`
+- Asian Pacific Journal of Tropical Medicine (2352-4146): `discount` → `none`
+- International Journal of Pediatrics and Adolescent Medicine (2352-6467): `discount` → `none`
+- Journal of Current Ophthalmology (2452-2325): `discount` → `none`
+- Turkish Journal of Emergency Medicine (2452-2473): `discount` → `none`
+- Clinical and Translational Neuroscience (2514-183X): `discount` → `none`
+- Data and Information Management (2543-9251): `none` → `discount`
+- Journal of Cutaneous Immunology and Allergy (2574-4593): `none` → `discount`
+- Dr Sulaiman Al Habib Medical Journal (2590-3349): `discount` → `none`
+- Orthoplastic Surgery (2666-769X): `discount` → `none`
+- Gynecology and Obstetrics Clinical Medicine (2667-1646): `discount` → `none`
+- Journal of the American College of Emergency Physicians Open (2688-1152): `none` → `discount`
+- Circular Economy (2773-1677): `discount` → `none`
+- Tomography of Materials and Structures (2949-673X): `none` → `discount`
+- Intestinal failure. (2950-4562): `none` → `discount`
+- JCA advances. (2950-5534): `none` → `discount`
+- Discover Minerals. (3004-9369): `none` → `discount`
+- Cleaner Food Systems (3050-8355): `none` → `discount`
+- Food Nutrition (3050-8436): `none` → `discount`
+- Journal of Hazardous Materials Organics (3051-0597): `none` → `discount`
+- Cell Death (3051-1151): `none` → `discount`
+- Artificial Intelligence in Emergency Medicine (3051-2883): `none` → `discount`
+- Preventive Veterinary Medicine Regional Studies and Reports (3051-3081): `none` → `discount`
+- JEM International (3051-3227): `none` → `discount`
+- Environmental Management Economics and Policy (3117-325X): `none` → `discount`
+- Kidney International Case Reports (3117-471X): `none` → `discount`
+
+### Price changes (25)
+
+- Experimental Biology and Medicine (0071-3384): 2360 → 2655
+- Public health reviews (0301-0422): 1683 → 1782
+- Zeitschrift der Savigny-Stiftung für Rechtsgeschichte Germanistische Abteilung (0323-4045): 2400 → —
+- Transplant International (0934-0874): 2295 → 2430
+- Journal of the Korean Society for Precision Engineering (1225-9071): 300000 → —
+- Latin American Journal of Solids and Structures (1679-7817): 1000 → 1200
+- Pastoralism Research Policy and Practice (2041-7128): 1768 → 1872
+- Human-wildlife interactions (2155-3874): 1200 → 2500
+- Edupedia Jurnal Studi Pendidikan dan Pedagogi Islam (2252-8164): 750000 → —
+- Joints (2282-4324): 500 → —
+- Journal of health economics and outcomes research (2326-697X): 3950 → 1500
+- Journal of Bioscience and Applied Research/Journal of Bioscience and Applied Research (2356-9174): 500 → 1000
+- Research Ideas and Outcomes (2367-7163): 299 → 600
+- Agricultural and Resource Economics International Scientific E-Journal (2414-584X): 400 → 500
+- Journal of Shoulder and Elbow Arthroplasty (2471-5492): 1600 → 1700
+- Endocrine Oncology (2634-4793): — → 2000 GBP
+- Journal of Medical and Life Science (2636-4093): 60 → 500
+- Herald of Advanced Information Technology (2663-0176): 50 → 75
+- Urban Governance (2664-3286): 1275 → 1200
+- Sustainable Engineering and Innovation (2712-0562): 1200 → —
+- Phytopathogenomics and Disease Control (2957-5834): 200 → 100
+- Journal of Sustainable and Economic Development (3005-2505): 200 → 100
+- Natural Sciences and Applied Technology (3049-4206): 1000 → 250 USD
+- Journal of Food Processing and Nutrition Research (3078-9125): 200 → 100
+- Verlumun Journal of AI, Gender and Cultural Studies (3121-6560): 1075 → —
+
+### Removed (528)
+
+- Fortschritte der Geburtshilfe und Gynäkologie (0065-2997)
+- Advances in ophthalmology (0065-3004)
+- Bibliotheca gastroenterologica (0067-7949)
+- Bibliotheca microbiologica (0067-8058)
+- Bibliotheca ophthalmologica (0067-8090)
+- Methods and achievements in experimental pathology (0076-681X)
+- Monographs in developmental biology (0077-0825)
+- Monographs in paediatrics (0077-0914)
+- Monographs on atherosclerosis (0077-099X)
+- Pädiatrische Fortbildungskurse für die Praxis (0078-7795)
+- Primates in medicine (0079-5119)
+- Progress in biochemical pharmacology (0079-6085)
+- Progress in medical virology (0079-645X)
+- Reconstruction surgery and traumatology (0080-0260)
+- Rheumatology (0080-2727)
+- Werke der Kunst in Heidelberg (0083-8039)
+- Avances en Enfermería (0121-4500)
+- Structure reports. B, Organic compounds (0166-7033)
+- Catalysis (0175-9361)
+- Mededeelingen uit 'S lands plantentuin (0216-972X)
+- Musik und Gesellschaft (0259-076X)
+- Contributions to microbiology and immunology (0301-3081)
+- Bibliotheca gynaecologica (0301-3197)
+- Congrès de la Société européenne d'ophtalmologie (0301-326X)
+- Bibliotheca Paediatrica (0301-357X)
+- Contributions to primatology (0301-4231)
+- Pergamenische Forschungen (0418-968X)
+- Frontiers in European radiology (0722-7035)
+- Actes sémiotiques (0761-022X)
+- Mathematical surveys and monographs (0885-4653)
+- Monographs of the United States Geological Survey (0886-7550)
+- Frontiers in artificial intelligence and applications (0922-6389)
+- Mechanics. Computational mechanics (0923-6740)
+- Space technology library (0924-4263)
+- Nonlinear topics in the mathematical sciences (0925-6660)
+- Frontiers in electronic testing (0929-1296)
+- Stadt, Raum und Gesellschaft. (0935-7548)
+- Monatshefte für Chemie. Supplementum (0935-8439)
+- Theologische Frauenforschung (0940-6077)
+- Physics in life sciences (0940-6506)
+- BMJ (0959-8138)
+- Repères/Repères (0993-7625)
+- Vita mathematica (1013-0330)
+- IAEA safety standards series (1020-525X)
+- Beiträge zur Infusionstherapie und Transfusionsmedizin (1023-2028)
+- Issues in mathematics education (1047-398X)
+- Research monographs in Japan-U.S. business & economics (1385-7568)
+- Cognitive linguistics in practice CLiP (1388-6231)
+- Progress in inflammation research (1422-7746)
+- Scripts in inorganic and organometallic chemistry (1431-7931)
+- …and 478 more.
+
 ## 2026-11-23
 
 - **752** journals added, **91** removed, **127** changed.

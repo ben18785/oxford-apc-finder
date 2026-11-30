@@ -797,6 +797,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0007-9510	Café, cacao, thé/Café, cacao, thé	none	unknown			
 0007-9723	Cahiers de biologie marine	none	unknown			
 0007-9731	Cahiers de civilisation médiévale	none	unknown			
+0007-9766	Cahiers de géographie du Québec	none	unknown			
 0007-9820	Cahiers de la Puéricultrice	none	list_price	3000	USD	
 0007-9898	Les Cahiers de l'Iroise	none	unknown			
 0007-9960	Cahiers de Nutrition et de Diététique	covered	covered			
@@ -1283,6 +1284,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0014-0171	Ericsson Technology Review	none	unknown			
 0014-0309	Erwerbs-Obstbau	none	list_price	3290	USD	
 0014-0481	Espaces et sociétés	none	unknown			
+0014-0759	Esprit	none	unknown			
 0014-0767	L'esprit créateur/L'Esprit créateur	none	unknown			
 0014-0856	Essays in Criticism	covered	covered			
 0014-1291	Estetika The European Journal of Aesthetics	none	no_apc			
@@ -2604,6 +2606,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0025-584X	Mathematische Nachrichten	covered	covered			
 0025-5858	Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg	covered	covered			
 0025-5874	Mathematische Zeitschrift	covered	covered			
+0025-6153	Maydica	none	unknown			
 0025-6196	Mayo Clinic Proceedings	covered	covered			
 0025-6285	Meander : miesięcznik poświęcony kulturze świata starożytnego	none	no_apc			
 0025-6307	Measurement and Evaluation in Guidance	none	unknown			
@@ -2842,10 +2845,12 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0029-1463	Nordisk Psykologi	none	unknown			
 0029-151X	Nordic Journal of International Law	covered	covered			
 0029-1528	Nordisk Tidsskrift for Kriminalvidenskab	none	no_apc			
+0029-182X	Norois	none	unknown			
 0029-1943	Norsk filosofisk tidsskrift	none	no_apc			
 0029-1951	Norsk Geografisk Tidsskrift - Norwegian Journal of Geography	covered	covered			
 0029-196X	Norsk Geologisk Tidsskrift	none	unknown			
 0029-2001	Tidsskrift for Den norske legeforening	none	no_apc			
+0029-2052	Norsk pedagogisk tidsskrift	none	unknown			
 0029-2303	Den norske tannlegeforenings Tidende	none	unknown			
 0029-2540	North Carolina Libraries	none	no_apc			
 0029-2559	North Carolina Medical Journal	none	unknown			
@@ -4249,6 +4254,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0047-3278	Kart og plan	none	no_apc			
 0047-4045	Language in Society	covered	covered			
 0047-4134	Latin American Literary Review	none	no_apc			
+0047-4800	Littérature	none	unknown			
 0047-5688	Management Education and Development	none	unknown			
 0047-6277	Mathematische Operationsforschung Statistik	none	unknown			
 0047-6374	Mechanisms of Ageing and Development	covered	covered			
@@ -4350,8 +4356,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0065-2571	Advances in Enzyme Regulation	none	unknown			
 0065-275X	Advances in human genetics	none	unknown			
 0065-2822	Advances in internal medicine	none	unknown			
-0065-2997	Fortschritte der Geburtshilfe und Gynäkologie	none	unknown			
-0065-3004	Advances in ophthalmology	none	unknown			
 0065-3101	Advances in Pediatrics	none	list_price	3450	USD	
 0065-3411	Advances in Surgery	none	list_price	2900	USD	
 0065-3446	Advances in the biosciences	none	unknown			
@@ -4441,10 +4445,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0067-6071	Veröffentlichungen der Historischen Kommission zu Berlin	none	unknown			
 0067-6489	Advances in Medical Sciences	covered	covered			
 0067-7833	Bibliotheca anatomica	none	unknown			
-0067-7949	Bibliotheca gastroenterologica	none	unknown			
 0067-7957	Bibliotheca haematologica	none	unknown			
-0067-8058	Bibliotheca microbiologica	none	unknown			
-0067-8090	Bibliotheca ophthalmologica	none	unknown			
 0067-8546	Bijdragen tot de Dierkunde	covered	covered			
 0067-8694	Biochemical Society Symposia	none	unknown			
 0067-9488	The Bodleian Library Record	none	unknown			
@@ -4487,7 +4488,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0071-1675	Estudios de cultura Náhuatl	none	no_apc			
 0071-1861	Etnografia Polska	none	no_apc			
 0071-3260	Evolutionary Biology	covered	covered			
-0071-3384	Experimental Biology and Medicine	discount	discount	2360	USD	
+0071-3384	Experimental Biology and Medicine	discount	discount	2655	USD	
 0071-3686	Transactions of the Faculty of Actuaries	none	unknown			
 0071-495X	Filología	none	no_apc			
 0071-6154	Bulletin of the Florida Museum of Natural History	none	unknown			
@@ -4575,14 +4576,10 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0076-6097	Medieval Archaeology	covered	covered			
 0076-6275	Critical Studies in Education	covered	covered			
 0076-6690	Metallurgical Reviews	none	unknown			
-0076-681X	Methods and achievements in experimental pathology	none	unknown			
 0076-9266	Minnesota symposia on child psychology/Minnesota Symposia on Child Psychology	none	unknown			
 0077-0078	Modern problems in ophthalmology	none	unknown			
 0077-0760	Monographs in allergy	none	unknown			
-0077-0825	Monographs in developmental biology	none	unknown			
-0077-0914	Monographs in paediatrics	none	unknown			
 0077-0922	Monographs in pathology	none	unknown			
-0077-099X	Monographs on atherosclerosis	none	unknown			
 0077-2712	Mélanges CRAPEL	none	no_apc			
 0077-5614	National Cooperative Highway Research Program report	none	unknown			
 0077-5630	Atoll research bulletin	none	unknown			
@@ -4590,6 +4587,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0077-6297	Ñawpa Pacha	covered	covered			
 0077-7579	Netherlands Journal of Sea Research	none	unknown			
 0077-7749	Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen	none	unknown			
+0077-7757	Neues Jahrbuch für Mineralogie - Abhandlungen Journal of Mineralogy and Geochemistry	none	unknown			
 0077-8923	Annals of the New York Academy of Sciences	covered	covered			
 0077-8958	Metropolitan Museum Journal	none	unknown			
 0077-9954	New Zealand Economic Papers	covered	covered			
@@ -4610,7 +4608,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0078-6608	L Orthodontie Française	none	unknown			
 0078-6918	Otago law review	none	unknown			
 0078-7191	Oxford German Studies	covered	covered			
-0078-7795	Pädiatrische Fortbildungskurse für die Praxis	none	unknown			
 0078-7809	Paideuma	none	unknown			
 0079-0893	Persica	none	unknown			
 0079-0958	Perspecta	none	unknown			
@@ -4626,12 +4623,9 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0079-4848	Praehistorische Zeitschrift	covered	covered			
 0079-4929	PRÁVNĚHISTORICKÉ STUDIE	none	no_apc			
 0079-497X	Proceedings of the Prehistoric Society	covered	covered			
-0079-5119	Primates in medicine	none	unknown			
-0079-6085	Progress in biochemical pharmacology	none	unknown			
 0079-6107	Progress in Biophysics and Molecular Biology	covered	covered			
 0079-6336	Progress in Histochemistry and Cytochemistry	none	unknown			
 0079-6425	Progress in Materials Science	covered	covered			
-0079-645X	Progress in medical virology	none	unknown			
 0079-6565	Progress in Nuclear Magnetic Resonance Spectroscopy	covered	covered			
 0079-6611	Progress In Oceanography	covered	covered			
 0079-6700	Progress in Polymer Science	covered	covered			
@@ -4646,7 +4640,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0079-8215	Pyrenae	none	no_apc			
 0079-9068	Quellen und Forschungen aus italienischen Archiven und Bibliotheken	none	list_price	0	EUR	
 0079-9963	Recent Progress in Hormone Research	none	unknown			
-0080-0260	Reconstruction surgery and traumatology	none	unknown			
 0080-1364	Reports of Patent Design and Trade Mark Cases	none	unknown			
 0080-181X	Residue reviews	none	unknown			
 0080-2042	Ergebnisse der Physiologie	none	unknown			
@@ -4654,7 +4647,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0080-2107	Revista de Administração	none	no_apc			
 0080-2557	Revue des études slaves	none	no_apc			
 0080-2654	Revue Théologique de Louvain	none	unknown			
-0080-2727	Rheumatology	none	unknown			
 0080-3626	Roczniki Biblioteczne	none	no_apc			
 0080-3642	Soil Science Annual	none	list_price	600	EUR	
 0080-388X	Romanische Bibliographie	none	unknown			
@@ -4720,7 +4712,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0083-6656	Vistas in Astronomy	none	unknown			
 0083-6915	Vom Wasser	none	unknown			
 0083-7792	Webbia	none	unknown			
-0083-8039	Werke der Kunst in Heidelberg	none	unknown			
 0084-0173	Wildlife Monographs	covered	covered			
 0084-0416	Winterthur Portfolio	none	unknown			
 0084-2559	Worldview	none	unknown			
@@ -4741,6 +4732,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0084-5310	Zeitschrift für die gesamte Strafrechtswissenschaft	covered	covered			
 0084-5353	Journal of Cancer Research and Clinical Oncology	covered	covered			
 0084-537X	Zeitschrift für Nationalökonomie. Supplementum	none	unknown			
+0084-5388	Zeitschrift für Papyrologie und Epigraphik	none	unknown			
 0084-5566	Zoning Digest	none	unknown			
 0084-5604	Vestnik Zoologii	none	unknown			
 0084-5620	The Transactions of the Zoological Society of London	none	unknown			
@@ -5370,6 +5362,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0103-4014	Estudos Avançados	none	no_apc			
 0103-4065	Jornal Brasileiro de Doenças Sexualmente Transmissíveis	none	no_apc			
 0103-4111	Motrivivência	none	no_apc			
+0103-4235	Alimentos e Nutrição	none	no_apc			
 0103-4316	Classica - Revista Brasileira de Estudos Clássicos	none	no_apc			
 0103-4499	Saúde (Santa Maria)	none	no_apc			
 0103-4979	Caderno CRH	none	no_apc			
@@ -5617,7 +5610,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0121-4128	Lúdica Pedagógica	none	no_apc			
 0121-4381	Suma Psicológica	none	unknown			
 0121-4470	MOMENTO	none	no_apc			
-0121-4500	Avances en Enfermería	none	no_apc			
 0121-4772	Cuadernos de Economía	discount	no_apc			
 0121-5051	Innovar	none	no_apc			
 0121-5167	Estudios Políticos (Medellín)	none	no_apc			
@@ -5638,6 +5630,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0122-0942	Revista Ocupación Humana	none	no_apc			
 0122-1108	Pensamiento Jurídico	none	no_apc			
 0122-1213	PROSPECTIVA Revista de Trabajo Social e intervención social	none	no_apc			
+0122-1701	Scientia et technica	none	unknown			
 0122-4328	Nodos y Nudos	none	no_apc			
 0122-5383	CT&F - Ciencia Tecnología y Futuro	none	no_apc			
 0122-6339	Enunciación	none	no_apc			
@@ -6628,7 +6621,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0166-5316	Performance Evaluation	covered	covered			
 0166-6622	Colloids and Surfaces	none	unknown			
 0166-6851	Molecular and Biochemical Parasitology	covered	covered			
-0166-7033	Structure reports. B, Organic compounds	none	unknown			
 0166-8595	Photosynthesis Research	covered	covered			
 0166-8641	Topology and its Applications	covered	covered			
 0166-9834	Applied Catalysis	none	unknown			
@@ -6924,7 +6916,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0175-7571	European Biophysics Journal	covered	covered			
 0175-7598	Applied Microbiology and Biotechnology	covered	covered			
 0175-8659	Journal of Applied Ichthyology	none	list_price	2430	USD	
-0175-9361	Catalysis	none	unknown			
 0175-9779	Internationales Archiv für Sozialgeschichte der deutschen Literatur. Sonderheft	none	unknown			
 0176-1617	Journal of Plant Physiology	covered	covered			
 0176-1714	Social Choice and Welfare	covered	covered			
@@ -7036,6 +7027,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0187-6961	ESTUDIOS FRONTERIZOS	none	no_apc			
 0187-7151	Acta Botanica Mexicana	none	no_apc			
 0187-7372	Frontera norte	none	no_apc			
+0187-7380	Revista Fitotecnia Mexicana	none	unknown			
 0187-7674	Carta económica regional	none	no_apc			
 0187-8298	Educación matemática	none	unknown			
 0187-8336	Tecnología y Ciencias del Agua	none	no_apc			
@@ -7613,7 +7605,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0216-7662	JURNAL AGROTROPIKA	none	list_price	65	USD	
 0216-8685	Eksergi	none	unknown			
 0216-9495	Rekayasa	none	list_price	600000	IDR	
-0216-972X	Mededeelingen uit 'S lands plantentuin	none	unknown			
 0216-9843	Jurnal Bisnis dan Kewirausahaan	none	no_apc			
 0217-4561	Asia Pacific Journal of Management	covered	covered			
 0217-5460	ASEAN Journal on Science and Technology for Development	none	no_apc			
@@ -8064,7 +8055,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0259-0069	Communicare Journal for Communication Studies in Africa	none	list_price	320	USD	
 0259-0123	Journal of Natal and Zulu History	none	unknown			
 0259-0190	Kronos	none	no_apc			
-0259-076X	Musik und Gesellschaft	none	unknown			
 0259-1162	Anesthesia Essays and Researches	none	unknown			
 0259-191X	Orion/ORiON	none	no_apc			
 0259-2312	Per Linguam	none	list_price	250	ZAR	
@@ -8931,7 +8921,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0301-0163	Hormone Research	none	unknown			
 0301-0171	Cytogenetics and Cell Genetics	none	unknown			
 0301-0279	Revue française des maladies respiratoires	none	unknown			
-0301-0422	Public health reviews	discount	discount	1683	CHF	
+0301-0422	Public health reviews	discount	discount	1782	CHF	
 0301-0430	Clinical Nephrology	none	unknown			
 0301-0449	Pediatric Radiology	covered	covered			
 0301-0481	H&G Zeitschrift für Hautkrankheiten	none	unknown			
@@ -8953,16 +8943,11 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0301-2298	European Pharmaceutical Journal	none	no_apc			
 0301-2859	The Korean Journal of Thoracic and Cardiovascular Surgery	none	no_apc			
 0301-3006	Analytische Psychologie	none	unknown			
-0301-3081	Contributions to microbiology and immunology	none	unknown			
-0301-3197	Bibliotheca gynaecologica	none	unknown			
-0301-326X	Congrès de la Société européenne d'ophtalmologie	none	unknown			
 0301-3294	Zeitschrift für Germanistische Linguistik	covered	covered			
-0301-357X	Bibliotheca Paediatrica	none	unknown			
 0301-3847	Scandinavian journal of rheumatology. Supplement	none	unknown			
 0301-4207	Resources Policy	covered	covered			
 0301-4215	Energy Policy	covered	covered			
 0301-4223	New Zealand Journal of Zoology	covered	covered			
-0301-4231	Contributions to primatology	none	unknown			
 0301-4428	Theoretical Linguistics	none	list_price	0	EUR	
 0301-4460	Annals of Human Biology	covered	covered			
 0301-4541	Archives Internationales de Physiologie	none	unknown			
@@ -9076,7 +9061,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0304-0941	DECISION	covered	covered			
 0304-1042	Japanese Journal of Religious Studies	none	no_apc			
 0304-1131	Agriculture and Environment	none	unknown			
-0304-2146	Japanese Journal of Tropical Medicine and Hygiene	none	unknown			
+0304-2146	Japanese Journal of Tropical Medicine and Hygiene	discount	discount_unknown_base			
 0304-2340	Revista da Faculdade de Direito da UFMG	none	no_apc			
 0304-2421	Theory and Society	covered	covered			
 0304-2685	Ciência & Trópico	none	no_apc			
@@ -9475,7 +9460,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0323-3847	Biometrical Journal	covered	covered			
 0323-3898	Mathematische Operationsforschung und Statistik Series Optimization	none	unknown			
 0323-3944	Series Statistics	none	unknown			
-0323-4045	Zeitschrift der Savigny-Stiftung für Rechtsgeschichte Germanistische Abteilung	none	list_price	2400	EUR	
+0323-4045	Zeitschrift der Savigny-Stiftung für Rechtsgeschichte Germanistische Abteilung	none	no_apc			
 0323-4096	Zeitschrift der Savigny-Stiftung für Rechtsgeschichte Romanistische Abteilung	none	list_price	2400	EUR	
 0323-4142	Zeitschrift der Savigny-Stiftung für Rechtsgeschichte Kanonistische Abteilung	none	list_price	2400	EUR	
 0323-424X	Beiträge zur Geschichte der deutschen Sprache und Literatur	none	unknown			
@@ -9570,6 +9555,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0329-8019	Zona Franca	none	no_apc			
 0329-8922	Revista de Ciencia y Tecnología	none	no_apc			
 0329-8930	Studium Filosofía y Teología	none	no_apc			
+0329-9449	Travesía Revista de historia económica y social	none	no_apc			
 0329-9546	El matadero	none	no_apc			
 0330-0080	INSTM Bulletin	none	no_apc			
 0331-3026	Nigerian Veterinary Journal	none	unknown			
@@ -10081,7 +10067,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0365-0138	Astronomy & Astrophysics Supplement Series	none	unknown			
 0365-0294	Atti della Accademia Peloritana dei Pericolanti - Classe di Scienze Medico-Biologiche	none	no_apc			
 0365-0340	Archives of Agronomy and Soil Science	covered	covered			
-0365-0359	Atti della Accademia Peloritana dei Pericolanti. Classe di Scienze Fisiche, Matematiche e Naturali/Atti della Accademia Peloritana dei Pericolanti, Classe di Scienze Fisiche, Matematiche e Naturali	none	no_apc			
+0365-0359	Atti della Accademia Peloritana dei Pericolanti. Classe di Scienze Fisiche, Matematiche e Naturali	none	no_apc			
 0365-0588	Acta Botanica Croatica	none	no_apc			
 0365-0596	Anais Brasileiros de Dermatologia	discount	no_apc			
 0365-0863	Arbeitsphysiologie	none	unknown			
@@ -10331,7 +10317,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0370-9302	Special Discussions of the Faraday Society	none	unknown			
 0370-9868	Journal of the Japanese Association for Petroleum Technology	none	unknown			
 0371-0459	Scandinavian Journal of Metallurgy	none	unknown			
-0371-1838	Soryushiron Kenkyu/Soryushiron kenkyu	none	unknown			
+0371-1838	Soryushiron Kenkyu/Soryushiron kenkyu	discount	discount_unknown_base			
 0371-1951	Spectrochimica Acta	none	unknown			
 0371-2028	Soil and Plant Food	none	unknown			
 0371-487X	Schweizerische Zeitschrift für allgemeine Pathologie und Bakteriologie	none	unknown			
@@ -10776,7 +10762,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0418-8926	Deutsche Neudrucke. Reihe Barock	none	unknown			
 0418-9159	Deutsche Texte	none	unknown			
 0418-9426	Mitteilungen des Deutschen Germanisten-Verbandes/Mitteilungen des Deutschen Germanistenverbandes	none	unknown			
-0418-968X	Pergamenische Forschungen	none	unknown			
 0419-1633	Diogène	none	unknown			
 0419-8719	Internal combustion Engines	discount	discount	34	EUR	
 0419-8824	Dzieje Najnowsze : [kwartalnik poświęcony historii XX wieku]	none	no_apc			
@@ -10959,7 +10944,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0524-7403	Acta Universitatis Agriculturae et Silviculturae Mendelianae Brunensis	none	no_apc			
 0524-9767	Boletín del Instituto de Historia Argentina y Americana Dr Emilio Ravignani	none	no_apc			
 0525-1931	BUNSEKI KAGAKU	none	unknown			
-0525-5090	Botswana notes and records	none	unknown			
+0525-5090	Botswana Notes and Records	none	unknown			
 0528-2195	Časopis pro pěstování matematiky	none	unknown			
 0529-1526	Journal of Systematics and Evolution	covered	covered			
 0531-2485	Europarecht	none	unknown			
@@ -11421,7 +11406,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0722-4060	Polar Biology	covered	covered			
 0722-480X	Südosteuropa	none	unknown			
 0722-6691	The Messenger	none	unknown			
-0722-7035	Frontiers in European radiology	none	unknown			
 0722-8899	Kleist-Jahrbuch/Kleist Jahrbuch	none	unknown			
 0723-0567	Anatomia Clinica	none	unknown			
 0723-0869	Expositiones Mathematicae	covered	covered			
@@ -11986,7 +11970,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0759-2280	Médecine et Chirurgie du Pied	none	unknown			
 0759-6340	Formation emploi	none	unknown			
 0760-5668	Terrain	none	unknown			
-0761-022X	Actes sémiotiques	none	unknown			
 0761-3032	Anthropozoologica	none	unknown			
 0761-8271	Cahiers du Centre d Etudes Chypriotes	none	no_apc			
 0761-8417	Revue de Pneumologie Clinique	none	unknown			
@@ -12306,6 +12289,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0854-8277	Bahasa dan Seni Jurnal Bahasa Sastra Seni dan Pengajarannya	none	no_apc			
 0854-8285	Sekolah Dasar Kajian Teori dan Praktik Pendidikan	none	list_price	500000	IDR	
 0854-8293	Wahana Sekolah Dasar	none	list_price	100000	IDR	
+0854-8498	JURNAL HUKUM IUS QUIA IUSTUM	none	unknown			
 0854-8919	Jurnal Media Hukum	none	list_price	461	USD	
 0854-9028	Agric	none	no_apc			
 0854-9931	Indonesian Mining Journal	none	unknown			
@@ -12620,7 +12604,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0885-4173	Journal of the American Institute of Criminal Law and Criminology	none	unknown			
 0885-4300	Socialism and Democracy	covered	covered			
 0885-4513	Biotechnology and Applied Biochemistry	covered	covered			
-0885-4653	Mathematical surveys and monographs	none	unknown			
 0885-4726	Journal of Health Care Chaplaincy	covered	covered			
 0885-4734	Journal of Chemical Dependency Treatment	none	unknown			
 0885-5072	NABE Journal	none	unknown			
@@ -12692,7 +12675,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0886-7216	The ABCA Journal of Business Communication	none	unknown			
 0886-7283	Proceedings of the Florida State Horticultural Society	none	unknown			
 0886-7356	Cultural Anthropology	none	no_apc			
-0886-7550	Monographs of the United States Geological Survey	none	unknown			
 0886-7798	Tunnelling and Underground Space Technology	covered	covered			
 0886-800X	The Tulane Drama Review	none	unknown			
 0886-9375	Regulated Rivers Research & Management	none	unknown			
@@ -13392,7 +13374,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0922-5773	The Journal of VLSI Signal Processing Systems for Signal Image and Video Technology	none	unknown			
 0922-6028	Restorative Neurology and Neuroscience	covered	covered			
 0922-6168	Research on Chemical Intermediates	covered	covered			
-0922-6389	Frontiers in artificial intelligence and applications	none	unknown			
 0922-6435	Experimental Astronomy	covered	covered			
 0922-6443	Real-Time Systems	covered	covered			
 0922-6567	Machine Translation	none	list_price	2780	USD	
@@ -13414,7 +13395,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0923-4861	Wetlands Ecology and Management	covered	covered			
 0923-5965	Signal Processing Image Communication	covered	covered			
 0923-6082	Multidimensional Systems and Signal Processing	covered	covered			
-0923-6740	Mechanics. Computational mechanics	none	unknown			
 0923-7534	Annals of Oncology	covered	covered			
 0923-7984	Philosophische en Theologische Faculteiten der Nederlandsche Jezuieten	none	unknown			
 0923-7992	Open Economies Review	covered	covered			
@@ -13439,7 +13419,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0924-4204	Annales de l Institut Pasteur / Actualités	none	unknown			
 0924-4212	Bulletin du Cancer/Radiothérapie	none	unknown			
 0924-4247	Sensors and Actuators A Physical	covered	covered			
-0924-4263	Space technology library	none	unknown			
 0924-5723	Excerpta medica. Section 17, Public health, social medicine and epidemiology	none	unknown			
 0924-6304	Maandblad Voor Accountancy en Bedrijfseconomie	none	no_apc			
 0924-6460	Environmental and Resource Economics	covered	covered			
@@ -13484,7 +13463,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0925-5273	International Journal of Production Economics	covered	covered			
 0925-5710	International Journal of Hematology	covered	covered			
 0925-6164	Screening	none	unknown			
-0925-6660	Nonlinear topics in the mathematical sciences	none	unknown			
 0925-7535	Safety Science	covered	covered			
 0925-7721	Computational Geometry	covered	covered			
 0925-8388	Journal of Alloys and Compounds	covered	covered			
@@ -13600,7 +13578,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0929-1016	Biological Rhythm Research	covered	covered			
 0929-1199	Journal of Corporate Finance	covered	covered			
 0929-1261	European Journal of Law and Economics	covered	covered			
-0929-1296	Frontiers in electronic testing	none	unknown			
 0929-1393	Applied Soil Ecology	covered	covered			
 0929-1873	European Journal of Plant Pathology	covered	covered			
 0929-189X	Applied Composite Materials	covered	covered			
@@ -13615,7 +13592,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0929-600X	Tijdschrift voor bedrijfs- en verzekeringsgeneeskunde	none	unknown			
 0929-6174	Journal of Quantitative Linguistics	covered	covered			
 0929-6212	Wireless Personal Communications	covered	covered			
-0929-6441	Journal of Medical Ultrasound	discount	no_apc			
+0929-6441	Journal of Medical Ultrasound	none	no_apc			
 0929-6646	Journal of the Formosan Medical Association	discount	discount	1275	USD	
 0929-693X	Archives de Pédiatrie	covered	covered			
 0929-7049	Child Neuropsychology	covered	covered			
@@ -13704,7 +13681,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0933-811X	Endoskopie heute	none	unknown			
 0933-9361	Forschungsjournal Soziale Bewegungen	none	list_price	2400	EUR	
 0934-0866	Particle & Particle Systems Characterization	covered	covered			
-0934-0874	Transplant International	discount	discount	2295	EUR	
+0934-0874	Transplant International	discount	discount	2430	EUR	
 0934-0882	Sexual Plant Reproduction	none	unknown			
 0934-3504	Umweltwissenschaften und Schadstoff-Forschung	none	unknown			
 0934-4373	Structural Optimization	none	unknown			
@@ -13730,9 +13707,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0935-6185	Psychotherapeut	none	list_price	3090	USD	
 0935-6304	Journal of High Resolution Chromatography	none	unknown			
 0935-7335	Ethik in der Medizin	covered	covered			
-0935-7548	Stadt, Raum und Gesellschaft.	none	unknown			
 0935-798X	Der Merkurstab	none	unknown			
-0935-8439	Monatshefte für Chemie. Supplementum	none	unknown			
 0935-8943	Laryngo-Rhino-Otologie	covered	covered			
 0935-9648	Advanced Materials	covered	covered			
 0936-3076	Journal of Neural Transmission - Parkinsons Disease and Dementia Section	none	unknown			
@@ -13814,9 +13789,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0940-5550	GAIA - Ecological Perspectives for Science and Society	none	unknown			
 0940-5569	Zeitschrift für Medizinische Psychologie	none	unknown			
 0940-5585	NORDEUROPAforum - Zeitschrift für Kulturstudien	none	no_apc			
-0940-6077	Theologische Frauenforschung	none	unknown			
 0940-6360	Mycorrhiza	covered	covered			
-0940-6506	Physics in life sciences	none	unknown			
 0940-6689	Physikalische Medizin Rehabilitationsmedizin Kurortmedizin	none	unknown			
 0940-6719	European Spine Journal	covered	covered			
 0940-7391	International Journal of Cultural Property	covered	covered			
@@ -14396,7 +14369,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0959-8049	European Journal of Cancer	covered	covered			
 0959-8103	Polymer International	covered	covered			
 0959-8111	Plastics Rubber and Composites Macromolecular Engineering	covered	covered			
-0959-8138	BMJ	none	unknown			
 0959-8278	European Journal of Cancer Prevention	covered	covered			
 0959-9304	AVMA Medical & Legal Journal	none	unknown			
 0959-9428	Journal of Materials Chemistry	none	unknown			
@@ -14684,7 +14656,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0967-3849	Chromosome Research	covered	covered			
 0967-3911	Polymers and Polymer Composites	covered	covered			
 0967-4608	Cultural Geographies	covered	covered			
-0967-4845	British Journal of Biomedical Science	none	list_price	1900	GBP	
+0967-4845	British Journal of Biomedical Science	discount	discount	1710	GBP	
 0967-5426	Journal of Applied Accounting Research	none	unknown			
 0967-5868	Journal of Clinical Neuroscience	covered	covered			
 0967-6120	Aquaculture International	covered	covered			
@@ -14779,6 +14751,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0970-1249	Journal of the Ramanujan Mathematical Society	none	unknown			
 0970-1591	Indian Journal of Urology	none	no_apc			
 0970-1664	IETE Journal of Education	covered	covered			
+0970-1842	Journal of Anatomical Sciences	none	no_apc			
 0970-1893	Journal of Surface Science and Technology	none	unknown			
 0970-1915	Indian Journal of Clinical Biochemistry	covered	covered			
 0970-2016	Indian journal of radiology and imaging - new series/Indian journal of radiology and imaging/Indian Journal of Radiology & Imaging	none	no_apc			
@@ -14877,7 +14850,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0972-2815	Transactions of the Indian Institute of Metals	covered	covered			
 0972-3099	Environment Conservation Journal	none	list_price	350	USD	
 0972-4036	Veterinary Practitioner	none	unknown			
-0972-4052	The Journal of Indian Prosthodontic Society	discount	no_apc			
+0972-4052	The Journal of Indian Prosthodontic Society	none	no_apc			
 0972-4524	Current Topics in Peptide & Protein Research	none	unknown			
 0972-4923	Conservation and Society	none	list_price	600	USD	
 0972-5067	Management Dynamics	none	no_apc			
@@ -14918,6 +14891,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0973-0788	South Asian Survey	covered	covered			
 0973-0966	Pediatric Oncall	none	unknown			
 0973-1075	Indian Journal of Palliative Care	none	unknown			
+0973-1245	Biosciences Biotechnology Research Asia	none	unknown			
 0973-1296	Pharmacognosy Magazine	covered	covered			
 0973-1318	International Journal of Performability Engineering	none	unknown			
 0973-1342	Journal of Indian Association for Child and Adolescent Mental Health	covered	covered			
@@ -15085,6 +15059,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0976-0911	Media Watch	covered	covered			
 0976-0970	Archives of physics research	none	unknown			
 0976-1209	International Journal of Chemical and Analytical Science	none	unknown			
+0976-1233	Annals of biological research	none	unknown			
 0976-1799	Journal of international oral health	none	unknown			
 0976-2094	Journal of Advanced Pharmaceutical Technology amp Research	none	list_price	700	USD	
 0976-2361	Contemporary Clinical Dentistry	none	list_price	325	USD	
@@ -15139,7 +15114,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 0992-5945	Option/Bio	none	unknown			
 0992-7689	Annales Geophysicae	none	list_price	1350	EUR	
 0992-986X	International Review of Social Psychology	none	no_apc			
-0993-7625	Repères/Repères	none	unknown			
 0993-9857	Journal Européen des Urgences	none	unknown			
 0994-5490	Études Lawrenciennes	none	no_apc			
 0995-3914	Santé Publique	none	unknown			
@@ -15558,7 +15532,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1012-9405	Afrika Matematika	covered	covered			
 1012-9790	Revista de Historia	none	no_apc			
 1013-0241	OECD employment outlook	none	unknown			
-1013-0330	Vita mathematica	none	unknown			
 1013-0799	Journal of the Korean Society for information Management	none	unknown			
 1013-0950	Agenda	covered	covered			
 1013-1191	Peake Studies	none	unknown			
@@ -15724,7 +15697,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1020-3397	Eastern Mediterranean Health Journal	none	unknown			
 1020-4067	Refugee Survey Quarterly	covered	covered			
 1020-4989	Revista Panamericana de Salud Pública	none	no_apc			
-1020-525X	IAEA safety standards series	none	unknown			
 1020-7635	IMF Staff Papers	none	unknown			
 1021-1497	Image & Text	none	no_apc			
 1021-2019	Journal of the South African Institution of Civil Engineering	none	no_apc			
@@ -15780,7 +15752,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1023-0556	Communitas	none	list_price	3600	ZAR	
 1023-0564	Acta Structilia	none	no_apc			
 1023-0807	Religion and Theology	covered	covered			
-1023-2028	Beiträge zur Infusionstherapie und Transfusionsmedizin	none	unknown			
 1023-263X	Maastricht Journal of European and Comparative Law	covered	covered			
 1023-2796	Journal of marine science and technology	none	unknown			
 1023-3741	Mongolian Journal of International Affairs	none	no_apc			
@@ -16121,7 +16092,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1041-5718	Disability Studies Quarterly	none	no_apc			
 1041-6080	Learning and Individual Differences	covered	covered			
 1041-6099	Assessment Update	none	unknown			
-1041-6102	International Psychogeriatrics	none	list_price	3500	USD	
+1041-6102	International Psychogeriatrics	discount	discount	2975	USD	
 1041-7826	Advances in Small Animal Medicine and Surgery	none	list_price	3000	USD	
 1041-7915	Computers in Libraries archive	none	unknown			
 1041-7923	Library Workstation Report	none	unknown			
@@ -16315,7 +16286,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1047-3211	Cerebral Cortex	covered	covered			
 1047-322X	Applied Occupational and Environmental Hygiene	none	unknown			
 1047-3289	Journal of the Air & Waste Management Association	covered	covered			
-1047-398X	Issues in mathematics education	none	unknown			
 1047-4412	Journal of Educational and Psychological Consultation	covered	covered			
 1047-4544	ACM SIGFORTH Newsletter	none	unknown			
 1047-4552	Mediterranean Quarterly	none	unknown			
@@ -17880,6 +17850,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1110-0974	Bulletin of the National Nutrition Institute of the Arab Republic of Egypt	none	list_price	750	USD	
 1110-1083	The Egyptian Journal of Neurology Psychiatry and Neurosurgery	discount	no_apc			
 1110-1105	Egyptian Journal of Psychiatry	none	unknown			
+1110-1121	The Egyptian Journal of Surgery	none	unknown			
 1110-1148	The Egyptian Orthopaedic Journal	none	list_price	5000	EGP	
 1110-1156	Al-Mağallah Al-Miṣriyyaẗ Lil Sukān wa Tanẓīm Al-Ausraẗ	none	no_apc			
 1110-1164	The Egyptian Rheumatologist	covered	covered			
@@ -18289,6 +18260,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1148-8425	Bulletin du Muséum national d histoire naturelle	none	unknown			
 1150-1944	Sociétés contemporaines	none	unknown			
 1151-0285	OENO One	none	no_apc			
+1151-2385	Revue française de droit constitutionnel	none	unknown			
 1153-2424	Annales de Chirurgie de la Main et du Membre Supérieur	none	unknown			
 1154-2721	Flux	none	unknown			
 1154-2799	Microscopy Microanalysis Microstructures	none	unknown			
@@ -18784,7 +18756,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1225-8873	The Journal of Microbiology	none	list_price	3690	USD	
 1225-8962	Physical Therapy Korea	none	no_apc			
 1225-9012	Journal of Korean Academy of Fundamentals of Nursing	none	unknown			
-1225-9071	Journal of the Korean Society for Precision Engineering	none	list_price	300000	KRW	
+1225-9071	Journal of the Korean Society for Precision Engineering	none	unknown			
 1225-9098	Journal of the Korean Applied Science and Technology	none	unknown			
 1225-9276	Asian Journal of Women s Studies	covered	covered			
 1225-9330	Journal of Korean Academy of Nursing Administration	none	unknown			
@@ -18950,6 +18922,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1230-3690	Child Neurology	none	no_apc			
 1230-3976	Acta Biologica	none	no_apc			
 1230-4360	Rocznik Polsko-Niemiecki	none	no_apc			
+1230-4786	Folia Scandinavica Posnaniensia	none	no_apc			
 1230-6053	Studia Scandinavica	none	no_apc			
 1230-607X	Ars Educandi	none	no_apc			
 1230-6428	Fisheries & Aquatic Life	none	no_apc			
@@ -18978,6 +18951,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1232-8766	Seminare Poszukiwania naukowe	none	no_apc			
 1232-8855	Eastern European Countryside	none	unknown			
 1232-9274	Opuscula Mathematica	none	no_apc			
+1232-9312	Journal of Sustainable Technologies	none	no_apc			
 1232-9630	Current Topics in Biophysics	none	unknown			
 1233-1821	Foundations of Science	covered	covered			
 1233-2135	Krakowski Rocznik Archiwalny	none	no_apc			
@@ -19073,6 +19047,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1277-7897	Babel	none	no_apc			
 1278-3218	Cancer/Radiothérapie	covered	covered			
 1278-3366	Cybergeo	none	no_apc			
+1278-3986	Autrepart	none	unknown			
 1279-5119	Revue française de génie civil	none	unknown			
 1279-7707	The journal of nutrition health & aging	discount	discount	2932	USD	
 1279-7960	Le Praticien en Anesthésie Réanimation	covered	covered			
@@ -19110,15 +19085,17 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1290-0958	Air & Space Europe	none	unknown			
 1290-7839	Critique internationale	none	unknown			
 1290-9653	Civitas Europa	none	unknown			
+1291-1941	Raisons politiques	none	unknown			
 1291-6412	Mouvements	none	unknown			
 1292-3036	EMC - Tecniche Chirurgiche - Chirurgia ORL e Cervico-Facciale	none	unknown			
-1292-3818	ONCOLOGIE	discount	discount	1275	EUR	
+1292-3818	ONCOLOGIE	none	list_price	1500	EUR	
 1292-8941	The European Physical Journal E	covered	covered			
 1293-2558	Solid State Sciences	covered	covered			
 1293-2965	EMC - Kinesiterapia - Medicina Física	none	unknown			
 1293-8505	La Revue de l Infirmière	none	list_price	3000	USD	
 1294-4475	Oil & Gas Science and Technology – Revue d’IFP Energies nouvelles	none	no_apc			
 1294-5501	Antibiotiques	none	unknown			
+1294-6303	Travail genre et sociétés	none	unknown			
 1294-8322	Dialogues in Clinical Neuroscience	covered	covered			
 1294-9361	Epileptic Disorders	covered	covered			
 1295-0661	Journal de la Société de Biologie	none	unknown			
@@ -19132,6 +19109,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1297-9562	ITBM-RBM	none	unknown			
 1297-9570	ITBM-RBM News	none	unknown			
 1297-9589	Gynécologie Obstétrique & Fertilité	none	unknown			
+1298-6046	Cahiers du Genre	none	unknown			
 1300-0012	Ağrı - The Journal of The Turkish Society of Algology	none	no_apc			
 1300-008X	TURKISH JOURNAL OF BOTANY	none	no_apc			
 1300-0098	TURKISH JOURNAL OF MATHEMATICS	none	no_apc			
@@ -19191,11 +19169,13 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1301-0522	Ankara Üniversitesi İlahiyat Fakültesi Dergisi	none	no_apc			
 1301-0549	Bilig Journal of Social Sciences in Turkish World	none	unknown			
 1301-1197	Cumhuriyet Üniversitesi İlahiyat Fakültesi Dergisi	none	no_apc			
+1301-1308	Ankara Üniversitesi Hukuk Fakültesi Dergisi	none	unknown			
 1301-1839	Turkish Journal of Vascular Surgery	none	no_apc			
 1301-191X	Genel Tıp Dergisi	none	no_apc			
 1301-3114	ANKEM Dergisi	none	unknown			
 1301-3149	Balkan Medical Journal	none	no_apc			
 1301-3394	Uludağ İlahiyat Dergisi	none	no_apc			
+1301-3688	Erciyes Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi	none	list_price	3000	TRY	
 1301-3718	Ankara Universitesi Egitim Bilimleri Fakultesi Dergisi	none	no_apc			
 1301-4048	Sakarya University Journal of Science	none	no_apc			
 1301-9058	Gazi Üniversitesi Gazi Eğitim Fakültesi Dergisi	none	unknown			
@@ -19205,7 +19185,9 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1302-0072	Medical Bulletin of Haseki	none	no_apc			
 1302-0099	Journal of Clinical Psychiatry	none	no_apc			
 1302-0471	Gulhane Medical Journal	none	no_apc			
+1302-1370	Türk Psikolojik Danışma ve Rehberlik Dergisi	none	unknown			
 1302-177X	Insight Turkey	none	unknown			
+1302-1842	Dumlupınar Üniversitesi Sosyal Bilimler Dergisi	none	unknown			
 1302-1966	Afyon Kocatepe Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi	none	no_apc			
 1302-2865	SELÇUK ÜNİVERSİTESİ İLETİŞİM FAKÜLTESİ AKADEMİK DERGİSİ	none	no_apc			
 1302-3217	Bilgi Dünyası	none	no_apc			
@@ -19217,12 +19199,14 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1302-6461	Power Engineering Problems	none	unknown			
 1302-6488	Turkish Online Journal of Distance Education	none	unknown			
 1302-6631	Anatolian Journal of Psychiatry	none	unknown			
+1302-6739	Doğuş Üniversitesi Dergisi	none	unknown			
 1302-7212	Coğrafya Dergisi / Journal of Geography	none	no_apc			
 1302-7956	Doğu Coğrafya Dergisi	none	no_apc			
 1302-8723	The Anatolian Journal of Cardiology	none	list_price	600	USD	
 1302-9657	Klinik Psikofarmakoloji Bülteni-Bulletin of Clinical Psychopharmacology	none	unknown			
 1303-0310	Sakarya Üniversitesi Eğitim Fakültesi Dergisi	none	no_apc			
 1303-0485	Educational Sciences Theory & Practice	none	unknown			
+1303-0493	Abant İzzet Baysal Üniversitesi Eğitim Fakültesi Dergisi	none	unknown			
 1303-0671	Marife Dini Araştırmalar Dergisi	none	no_apc			
 1303-0701	Central Bank Review	discount	discount	1020	USD	
 1303-0914	Istanbul University - Journal of Electrical & Electronics Engineering	none	no_apc			
@@ -19260,6 +19244,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1304-284X	Ankara Üniversitesi Beden Eğitimi ve Spor Yüksekokulu SPORMETRE Beden Eğitimi ve Spor Bilimleri Dergisi	none	no_apc			
 1304-2947	The Turkish Journal of Geriatrics	none	unknown			
 1304-2998	İstanbul Üniversitesi Sosyoloji Dergisi / İstanbul University Journal of Sociology	none	no_apc			
+1304-4990	Atatürk Üniversitesi Sosyal Bilimler Enstitüsü Dergisi	none	unknown			
 1304-530X	Turkish Journal of Pharmaceutical Sciences	none	unknown			
 1304-6020	Journal of Turkish Science Education	none	unknown			
 1304-639X	F	none	no_apc			
@@ -19282,6 +19267,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1305-7774	Süleyman Demirel Üniversitesi Sosyal Bilimler Enstitüsü Dergisi	none	no_apc			
 1305-8223	Eurasia Journal of Mathematics Science and Technology Education	none	unknown			
 1305-9076	Cypriot Journal of Educational Sciences	none	unknown			
+1305-970X	Journal of Yaşar University	none	unknown			
 1306-3030	International Electronic Journal of Mathematics Education	none	unknown			
 1306-3065	The International Journal of Environmental and Science Education	none	unknown			
 1306-7575	Süleyman Demirel Üniversitesi Fen Edebiyat Fakültesi Fen Dergisi	none	no_apc			
@@ -19396,6 +19382,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1316-0923	Revista Psicología	none	no_apc			
 1316-2284	Boletín de entomología venezolana	none	unknown			
 1316-3361	Bioagro	none	no_apc			
+1316-4910	Educere	none	unknown			
 1316-6212	Revista EDUCARE - UPEL-IPB - Segunda Nueva Etapa 2 0	none	no_apc			
 1316-6832	Revista INGENIERÍA UC	none	no_apc			
 1316-693X	Lógoi Revista de Filosofía	none	no_apc			
@@ -19428,7 +19415,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1319-2442	Saudi Journal of Kidney Diseases and Transplantation	none	no_apc			
 1319-3767	Saudi Journal of Gastroenterology	none	list_price	500	USD	
 1319-4534	Saudi Journal of Ophthalmology	none	unknown			
-1319-5166	Arab Journal of Mathematical Sciences	discount	no_apc			
+1319-5166	Arab Journal of Mathematical Sciences	none	no_apc			
 1319-562X	Saudi Journal of Biological Sciences	none	list_price	1490	USD	
 1319-6103	Journal of Saudi Chemical Society	discount	discount	1606	GBP	
 1319-6138	Neurosciences	none	unknown			
@@ -20460,7 +20447,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1385-514X	Fragblast	none	unknown			
 1385-7258	Indagationes Mathematicae (Proceedings)	none	unknown			
 1385-7479	Journal of Reducing Space Mission Cost	none	unknown			
-1385-7568	Research monographs in Japan-U.S. business & economics	none	unknown			
 1385-7665	International Review of Chinese Linguistics	none	unknown			
 1385-772X	Designed Monomers & Polymers	covered	covered			
 1385-7738	Modern probability and statistics	none	unknown			
@@ -20559,7 +20545,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1388-4433	Passages	covered	covered			
 1388-5545	Nematology	covered	covered			
 1388-6150	Journal of Thermal Analysis and Calorimetry	covered	covered			
-1388-6231	Cognitive linguistics in practice CLiP	none	unknown			
 1388-6916	Optical Networks Magazine	none	unknown			
 1388-7491	TSG - Tijdschrift voor gezondheidswetenschappen	none	list_price	1139	EUR	
 1388-7890	International Journal of Odonatology	none	no_apc			
@@ -20768,7 +20753,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1405-2210	Estudios sobre las culturas contemporáneas (Colima)	none	no_apc			
 1405-2253	América Latina en la Historia Económica	none	no_apc			
 1405-2768	Polibotánica	none	list_price	450	USD	
-1405-3322	Boletín de la Sociedad Geológica Mexicana	none	unknown			
+1405-3322	Boletín de la Sociedad Geológica Mexicana	none	no_apc			
 1405-5546	Computación y Sistemas	none	unknown			
 1405-6666	Revista Mexicana de Investigación Educativa	none	unknown			
 1405-7107	Caleidoscopio - Revista Semestral de Ciencias Sociales y Humanidades	none	no_apc			
@@ -21055,6 +21040,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1413-7755	Cadernos Nietzsche	none	no_apc			
 1413-7852	Acta Ortopédica Brasileira	none	list_price	600	USD	
 1413-7860	Cadernos de Filosofia Alemã Crítica e Modernidade	none	no_apc			
+1413-7895	Irriga	none	unknown			
 1413-8050	Economia Aplicada	none	no_apc			
 1413-8123	Ciência & Saúde Coletiva	none	unknown			
 1413-8271	Psico-USF	none	no_apc			
@@ -21168,7 +21154,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1422-6405	Cells Tissues Organs	none	unknown			
 1422-6928	Journal of Mathematical Fluid Mechanics	covered	covered			
 1422-6944	Physics in Perspective	covered	covered			
-1422-7746	Progress in inflammation research	none	unknown			
 1422-8599	Molbank	none	list_price	500	CHF	
 1422-9196	Dermatology and Psychosomatics / Dermatologie und Psychosomatik	none	unknown			
 1422-9528	Heart Drug	none	unknown			
@@ -21265,8 +21250,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1431-6730	Biological Chemistry	none	list_price	0	EUR	
 1431-7613	Theory in Biosciences	covered	covered			
 1431-7621	Zeitschrift für ärztliche Fortbildung und Qualität im Gesundheitswesen - German Journal for Quality in Health Care	none	unknown			
-1431-7931	Scripts in inorganic and organometallic chemistry	none	unknown			
-1431-8504	Springer-Manuale zur Verhaltenstherapie	none	unknown			
 1431-9276	Microscopy and Microanalysis	covered	covered			
 1432-1300	International Journal on Digital Libraries	covered	covered			
 1432-2234	Theoretical Chemistry Accounts	covered	covered			
@@ -22369,6 +22352,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1479-4012	Journal of Transatlantic Studies	covered	covered			
 1479-4098	Nineteenth-Century Music Review	covered	covered			
 1479-4403	The Electronic Journal of e-Learning	none	unknown			
+1479-4411	Electronic Journal of Knowledge Management	none	unknown			
 1479-4713	International Journal of Performance Arts and Digital Media	covered	covered			
 1479-4802	Research in Mathematics Education	covered	covered			
 1479-4853	International Journal of Learning and Intellectual Capital	none	unknown			
@@ -22626,7 +22610,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1517-6851	Revista Direito Mackenzie	none	no_apc			
 1517-7076	Matéria (Rio de Janeiro)	none	list_price	270	USD	
 1517-7491	Brazilian Oral Research	none	no_apc			
-1517-7580	EconomiA	discount	no_apc			
+1517-7580	EconomiA	none	no_apc			
 1517-7599	Per Musi	none	no_apc			
 1517-7793	GEOgraphia	none	no_apc			
 1517-784X	Archives of Veterinary Science	none	no_apc			
@@ -22663,6 +22647,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1518-6776	RAM. Revista de Administração Mackenzie	none	no_apc			
 1518-6784	Revista Brasileira do Caribe	none	no_apc			
 1518-6911	Ideação	none	no_apc			
+1518-7012	Interações (Campo Grande)	none	unknown			
 1518-7039	REVISTA DE CIÊNCIAS DA EDUCAÇÃO	none	no_apc			
 1518-7187	Cognitio Revista de Filosofia	none	no_apc			
 1518-7284	Boletim de Pesquisa NELIC	none	no_apc			
@@ -22960,6 +22945,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1527-8204	Annual Review of Genomics and Human Genetics	none	unknown			
 1527-8395	The Brown University Child & Adolescent Psychopharmacology Update	none	unknown			
 1527-8557	Evidence-Based Gastroenterology	none	unknown			
+1527-8565	Advances in Social Work	none	unknown			
 1527-9316	Journal of the Scholarship of Teaching and Learning	none	no_apc			
 1528-008X	Journal of Quality Assurance in Hospitality & Tourism	covered	covered			
 1528-0691	The Chemical Record	covered	covered			
@@ -24061,6 +24047,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1563-3934	African Journal of Social Work	none	list_price	300	USD	
 1563-3950	Proceedings of the Shevchenko Scientific Society Medical Sciences	none	list_price	420	EUR	
 1563-4728	journal of ilam university of medical sciences	none	no_apc			
+1563-5023	Bangladesh Journal of Public Administration	none	no_apc			
 1564-5142	Finance & development	none	unknown			
 1564-5193	IMF Policy Discussion Papers	none	unknown			
 1565-1339	International Journal of Nonlinear Sciences and Numerical Simulation	none	unknown			
@@ -24299,9 +24286,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1573-4137	Current Nanoscience	covered	covered_conditional			
 1573-420X	Asian Medicine	covered	covered			
 1573-4277	Optical Switching and Networking	covered	covered			
-1573-4595	Aquatic ecology series.	none	unknown			
 1573-5214	NJAS - Wageningen Journal of Life Sciences	none	list_price	2500	USD	
-1573-6040	CERC studies in comparative education.	none	unknown			
 1573-6105	Multidiscipline Modeling in Materials and Structures	none	unknown			
 1573-8175	Analysis in Theory and Applications	discount	discount_unknown_base			
 1573-9414	Economic Change and Restructuring	covered	covered			
@@ -24499,6 +24484,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1584-5990	"Ovidius" University Annals. Series Civil Engineering/Analele Universităţii "Ovidius" Constanţa. Seria Construcţii	none	unknown			
 1584-6539	Farmacist ro	none	no_apc			
 1584-6628	Acta Iassyensia Comparationis	none	no_apc			
+1584-8051	Altarul Reîntregirii	none	no_apc			
 1584-9244	Archives of the Balkan Medical Union	none	list_price	120	EUR	
 1585-0404	International Journal of Horticultural Science	none	no_apc			
 1585-1923	Across Languages and Cultures	none	unknown			
@@ -24559,6 +24545,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1594-8528	DIID	none	no_apc			
 1594-9982	Il Nuovo cimento della Società italiana di fisica. B/Il Nuovo cimento B	none	unknown			
 1595-093X	Sokoto Journal of Veterinary Sciences	none	unknown			
+1595-403X	SRA - Physical Sciences	none	list_price	50	USD	
 1595-4153	Moor Journal of Agricultural Research	none	unknown			
 1595-689X	African Journal of Clinical and Experimental Microbiology	none	unknown			
 1595-6938	NISEB JOURNAL	none	unknown			
@@ -24570,7 +24557,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1597-2836	Bowen Journal of Agriculture	none	unknown			
 1597-7188	Ibom Medical Journal	none	list_price	50000	NGN	
 1597-913X	International Journal of Tropical Agriculture and Food Systems	none	unknown			
-1598-0316	Journal of Information Display	none	list_price	1590	GBP	
+1598-0316	Journal of Information Display	discount	discount	1352	GBP	
 1598-0634	International Journal of Tourism Sciences	none	unknown			
 1598-0820	Journal of the Korean geoenvironmental society	none	unknown			
 1598-1002	STEM Journal	none	list_price	350000	KRW	
@@ -24726,7 +24713,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1610-3181	Sport und Gesellschaft	none	list_price	0	EUR	
 1610-3351	EMISA FORUM	none	unknown			
 1610-3653	Environmental Chemistry Letters	covered	covered			
-1610-4056	Update in intensive care medicine	none	unknown			
 1610-4226	Die Geschichte des Deutschen als Fremdsprache	none	unknown			
 1610-4358	Osteosynthesis & Trauma Care	none	unknown			
 1610-5044	DO - Deutsche Zeitschrift für Osteopathie	none	unknown			
@@ -24883,7 +24869,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1617-6383	Zeitschrift für Medienpsychologie	discount	discount_unknown_base			
 1617-6391	Zeitschrift für Personalpsychologie	discount	discount_unknown_base			
 1617-7061	PAMM	covered	covered			
-1617-7185	Patrick Moore's practical astronomy series/The Patrick Moore practical astronomy series	none	unknown			
 1617-7940	Biomechanics and Modeling in Mechanobiology	covered	covered			
 1617-8467	Geologica Saxonica – Journal of Central European Geology	none	unknown			
 1617-9447	Computational Methods and Function Theory	covered	covered			
@@ -24908,7 +24893,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1619-1919	adhäsion KLEBEN & DICHTEN	none	unknown			
 1619-2427	Sozialwirtschaft aktuell	none	unknown			
 1619-425X	Büchner-Studien	none	unknown			
-1619-5159	Praxiswissen Logopädie	none	unknown			
 1619-5507	Zeitschrift für Psychodrama und Soziometrie	covered	covered			
 1619-697X	Computational Management Science	covered	covered			
 1619-7070	European Journal of Nuclear Medicine and Molecular Imaging	covered	covered			
@@ -25230,7 +25214,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1660-7147	L’éducation en débats analyse comparée	none	no_apc			
 1660-8151	The Nephron journals/Nephron journals	none	unknown			
 1660-8933	Oberwolfach Reports	none	unknown			
-1660-8984	BioValley monographs	none	unknown			
 1660-9336	Applied Mechanics and Materials	none	unknown			
 1660-9379	JMIG	none	unknown			
 1661-3406	Neuroembryology and Aging	none	unknown			
@@ -25257,7 +25240,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1662-0631	Case Reports in Gastroenterology	none	list_price	990	EUR	
 1662-131X	BVL-Reporte	none	unknown			
 1662-1425	Cognitive Semiotics	none	list_price	0	EUR	
-1662-2952	Current studies in hematology and blood transfusion	none	unknown			
 1662-3991	Yearbook of pediatric endocrinology	none	unknown			
 1662-4025	Obesity Facts	none	list_price	3460	EUR	
 1662-453X	Frontiers in Neuroscience	discount	discount	2835	CHF	
@@ -25328,7 +25310,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1664-5812	Case Reports in Virology and Infectious Diseases	none	unknown			
 1664-6908	altrelettere	none	no_apc			
 1664-8021	Frontiers in Genetics	discount	discount	2835	CHF	
-1664-8714	Frontiers research topics	discount	discount_unknown_base			
 1664-9583	Psychotherapie-Wissenschaft	none	list_price	1500	CHF	
 1665-0441	Ra Ximhai	none	no_apc			
 1665-0557	Revista Panamericana de Pedagogía	none	no_apc			
@@ -25446,7 +25427,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1672-1977	Journal of Chinese Integrative Medicine	covered	covered			
 1672-2132	Journal of Disaster Prevention and Mitigation Engineering	none	list_price	6000	CNY	
 1672-2531	Zhongguo xunzheng yixue zazhi	none	unknown			
-1672-2930	Journal of Otology	discount	no_apc			
+1672-2930	Journal of Otology	none	no_apc			
 1672-3317	Journal of Irrigation and Drainage	none	list_price	6000	CNY	
 1672-3554	Academic Journal of Sun Yat-sen University of Medical Sciences	none	list_price	3600	CNY	
 1672-3597	Journal of Acupuncture and Tuina Science	covered	covered			
@@ -25663,7 +25644,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1679-6470	Colloquium humanarum	none	no_apc			
 1679-6748	Visualidades	none	no_apc			
 1679-768X	Revista da ANPEGE	none	no_apc			
-1679-7817	Latin American Journal of Solids and Structures	none	list_price	1000	EUR	
+1679-7817	Latin American Journal of Solids and Structures	none	list_price	1200	EUR	
 1679-8740	Calidoscópio	none	no_apc			
 1679-9127	Revista Eletrônica de Administração	none	no_apc			
 1679-9283	Acta Scientiarum Biological Sciences	none	no_apc			
@@ -26030,6 +26011,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1694-609X	International Journal of Instruction	none	unknown			
 1694-7398	MANAS Journal of Engineering	none	no_apc			
 1694-7886	Heart Vessels and Transplantation	none	list_price	350	USD	
+1694-8386	Vestnik Bishkek state university af K Karasaev	none	no_apc			
 1695-078X	Revista Electrónica de Derecho de la Universidad de La Rioja (REDUR)	none	no_apc			
 1695-2618	The EuroCALL Review	none	no_apc			
 1695-2731	Arqueología de la Arquitectura	none	no_apc			
@@ -26065,6 +26047,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1696-7348	Aposta	none	no_apc			
 1696-7801	Enfermedad Inflamatoria Intestinal al Día	none	unknown			
 1696-8166	Feminismo/s	none	no_apc			
+1696-8352	OBSERVATÓRIO DE LA ECONOMÍA LATINOAMERICANA	none	unknown			
 1696-9219	Revista Española de Investigación Criminológica	none	no_apc			
 1697-011X	Revista eureka sobre enseñanza y divulgación de las ciencias	none	no_apc			
 1697-0659	Siglo XXI, literatura y cultura españolas/Siglo XXI, literatura y cultura españolas	none	no_apc			
@@ -28325,7 +28308,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1842-9564	Kronstädter Beiträge zur germanistischen Forschung	none	no_apc			
 1843-0791	Romanian Journal of Rheumatology	none	list_price	230	EUR	
 1843-0805	Romanian Journal of Stomatology	none	list_price	230	EUR	
-1843-1348	SOCIETY AND POLITICS	none	unknown			
+1843-1348	SOCIETY AND POLITICS	none	no_apc			
 1843-2298	The Journal of Philosophical Economics	none	no_apc			
 1843-2654	Balkan Society of Geometers Proceedings	none	no_apc			
 1843-3766	Journal of Industrial Design and Engineering Graphics	none	list_price	50	EUR	
@@ -28693,7 +28676,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1864-3361	Survey research methods	none	no_apc			
 1864-3396	Fundamentals of medieval and early modern culture	none	unknown			
 1864-3825	Ernährung - Wissenschaft und Praxis	none	unknown			
-1864-399X	Bibliotheca scriptorum Graecorum et Romanorum Teubneriana	none	unknown			
 1864-4031	Letters in Spatial and Resource Sciences	covered	covered			
 1864-4805	Commentaria in Aristotelem Graeca et Byzantina	none	unknown			
 1864-5631	ChemSusChem	covered	covered			
@@ -28824,7 +28806,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1867-6936	Annals of Solid and Structural Mechanics	none	list_price	3260	USD	
 1867-7207	Transactions on edutainment	none	unknown			
 1867-8203	Kulturtopographie des alemannischen Raums	none	unknown			
-1867-8211	Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering	none	unknown			
 1867-8521	Field Actions Science Reports	none	no_apc			
 1867-8610	Atmospheric Measurement Techniques Discussions	none	unknown			
 1867-9501	Zeitschrift für Tourismuswissenschaft	none	list_price	0	EUR	
@@ -29310,7 +29291,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1879-8535	EMC - Radiologie et imagerie médicale - Cardiovasculaire - Thoracique - Cervicale	none	unknown			
 1879-8543	EMC - Radiologie et imagerie médicale - Génito-urinaire - Gynéco-obstétricale - Mammaire	none	unknown			
 1879-8551	EMC - Radiologie et imagerie médicale - Musculosquelettique - Neurologique - Maxillofaciale	none	unknown			
-1879-8624	Professional learning and development in schools and higher education	none	unknown			
 1879-9264	Linguistic Approaches to Bilingualism	covered	covered			
 1879-9337	Review of Development Finance	none	unknown			
 1879-9817	International Journal of Paleopathology	covered	covered			
@@ -29757,7 +29737,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1923-8266	Molecular Plant Breeding	none	unknown			
 1923-8541	Revue internationale animation territoires et pratiques socioculturelles	none	no_apc			
 1923-869X	International Journal of English Linguistics	none	unknown			
-1923-9335	Management Science Letters	none	no_apc			
 1925-0614	Voix Plurielles	none	no_apc			
 1925-1920	Bioscience Methods	none	unknown			
 1925-2099	Transnational Corporation Review	discount	discount	1190	USD	
@@ -29785,7 +29764,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1929-0748	JMIR Research Protocols	covered	covered			
 1929-0896	Cygne noir	none	no_apc			
 1929-5030	Journal of Applied Solution Chemistry and Modeling	none	unknown			
-1929-5812	Decision Science Letters	none	no_apc			
 1929-7750	Journal of Learning Analytics	none	unknown			
 1929-9192	Canadian Journal of Disability Studies	none	no_apc			
 1930-0433	Radiology Case Reports	discount	discount	561	USD	
@@ -29902,7 +29880,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1933-2882	Aspasia	none	no_apc			
 1933-3161	OR nurse	none	unknown			
 1933-3196	Journal of EMDR Practice and Research	none	no_apc			
-1933-3633	Synthesis lectures on engineers, technology, and society	none	unknown			
 1933-4850	InSight A Journal of Scholarly Teaching	none	no_apc			
 1933-5377	Journal of Social Evolutionary and Cultural Psychology	none	unknown			
 1933-5415	Social Studies Research and Practice	none	unknown			
@@ -30105,7 +30082,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1939-3547	Information Security Journal A Global Perspective	covered	covered			
 1939-3806	Autism Research	covered	covered			
 1939-4551	World Allergy Organization Journal	discount	discount	2414	USD	
-1939-4608	Synthesis lectures on artificial intelligence and machine learning	none	unknown			
 1939-5078	Wiley Interdisciplinary Reviews Cognitive Science	covered	covered			
 1939-5981	International Journal of Metalcasting	covered	covered			
 1939-6368	Systems Biology in Reproductive Medicine	covered	covered			
@@ -30247,7 +30223,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1943-1848	Search	none	unknown			
 1943-2879	Physics	none	unknown			
 1943-3867	The Law and Development Review	none	unknown			
-1943-3875	Craniomaxillofacial Trauma & Reconstruction	discount	discount	1200	CHF	
+1943-3875	Craniomaxillofacial Trauma & Reconstruction	none	list_price	1500	CHF	
 1943-3921	Attention Perception & Psychophysics	covered	covered			
 1943-4162	Journal of Legal Affairs and Dispute Resolution in Engineering and Construction	none	unknown			
 1943-4472	Behavioral Sciences of Terrorism and Political Aggression	covered	covered			
@@ -30276,7 +30252,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1944-3277	Standards in Genomic Sciences	discount	discount	1606	GBP	
 1944-3676	The Baltic International Yearbook of Cognition Logic and Communication	none	no_apc			
 1944-3927	Journal of Theatre Dance and Performance Training	covered	covered			
-1944-3986	Desalination and Water Treatment	none	list_price	1400	USD	
+1944-3986	Desalination and Water Treatment	discount	discount	1190	USD	
 1944-4079	Risk Hazards & Crisis in Public Policy	covered	covered			
 1944-4370	California Journal of Politics and Policy	none	no_apc			
 1944-4478	Higher Education FERPA Bulletin	none	unknown			
@@ -30339,7 +30315,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1946-6560	Partner Abuse	none	unknown			
 1946-7079	Journal of Behavior Analysis in Health Sports Fitness and Medicine	none	unknown			
 1946-7567	World Futures Review	covered	covered			
-1946-7680	Synthesis lectures on human-centered informatics	none	unknown			
 1946-7729	SIGSPATIAL Special	none	unknown			
 1947-0037	Practical academic librarianship	none	no_apc			
 1947-2498	South Asian History and Culture	covered	covered			
@@ -30350,7 +30325,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1947-380X	Athletic Training Education Journal	none	unknown			
 1947-3818	Energy and Power Engineering	none	list_price	799	USD	
 1947-394X	Engineering	none	list_price	999	USD	
-1947-4040	Synthesis lectures on human language technologies	none	unknown			
 1947-4253	Lithosphere	none	list_price	2200	USD	
 1947-4598	ACM SIGMultimedia Records	none	unknown			
 1947-461X	California Archaeology	covered	covered			
@@ -31066,7 +31040,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 1995-7076	Journal of Economic and Financial Sciences	none	list_price	19816	ZAR	
 1995-7157	Jordan Journal of Pharmaceutical Sciences	none	unknown			
 1995-7262	Malawi Medical Journal	none	no_apc			
-1995-7807	IAEA nuclear energy series	none	unknown			
 1995-7971	Journal of Jurisprudence Faculty	none	list_price	100000	IQD	
 1995-8005	ALBAHITH ALALAMI	none	list_price	200	USD	
 1995-8188	Journal of Shanghai Jiaotong University (Science)	covered	covered			
@@ -31804,8 +31777,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2038-3460	Tecnoscienza	none	no_apc			
 2038-4394	OADI: Rivista dell'Osservatorio per le Arti Decorative in Italia	none	no_apc			
 2038-5498	Economia aziendale online	none	no_apc			
-2038-5730	Unitext. Collana di fisica e astronomia	none	unknown			
-2038-5757	Unitext. La matematica per il 3+2/Collana Unitext, la matematica per il 3+2	none	unknown			
 2038-7709	Traces in Time	none	no_apc			
 2038-8330	Hematology Reports	none	list_price	1600	CHF	
 2038-8411	Ricerche di s/Confine	none	no_apc			
@@ -31936,7 +31907,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2041-6156	Asia-Pacific Journal of Financial Studies	covered	covered			
 2041-6520	Chemical Science	none	list_price	2850	GBP	
 2041-6695	i-Perception	covered	covered			
-2041-7128	Pastoralism Research Policy and Practice	discount	discount	1768	USD	
+2041-7128	Pastoralism Research Policy and Practice	discount	discount	1872	USD	
 2041-7314	Journal of Tissue Engineering	covered	covered			
 2041-7365	Latin American Policy	covered	covered			
 2041-7764	Journal of European Competition Law & Practice	covered	covered			
@@ -33647,6 +33618,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2088-3072	Counsellia Jurnal Bimbingan dan Konseling	none	list_price	500000	IDR	
 2088-3102	Tarbawi Jurnal Pendidikan Islam	none	no_apc			
 2088-3439	Scholaria Jurnal Pendidikan dan Kebudayaan	none	no_apc			
+2088-351X	Formatif Jurnal Ilmiah Pendidikan MIPA	none	unknown			
 2088-3684	Sosio Agri Papua	none	unknown			
 2088-3706	Otoritas Jurnal Ilmu Pemerintahan	none	no_apc			
 2088-3978	Jurnal Teknodik	none	no_apc			
@@ -33815,7 +33787,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2090-5327	مجلة البحوث المالیة والتجاریة	none	list_price	325	USD	
 2090-536X	Egyptian Journal of Forensic Sciences	discount	no_apc			
 2090-5378	Egyptian Journal of Pathology	none	unknown			
-2090-5408	Middle East Current Psychiatry	none	no_apc			
+2090-5408	Middle East Current Psychiatry	discount	no_apc			
 2090-5483	ISRN Nursing	none	unknown			
 2090-5505	ISRN Neurology	none	unknown			
 2090-584X	Journal of fractional calculus and applications /Journal of fractional calculus and applications	none	no_apc			
@@ -33823,7 +33795,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2090-598X	Arab Journal of Urology	covered	covered			
 2090-6048	Human Andrology	none	unknown			
 2090-6110	Zagazig Nursing Journal	none	no_apc			
-2090-6218	Egyptian Liver Journal	none	no_apc			
+2090-6218	Egyptian Liver Journal	discount	no_apc			
 2090-6242	Medical Research Journal	none	unknown			
 2090-6269	Journal of Advanced Veterinary Research/Journal of Advanced Veterinary Research	none	unknown			
 2090-6307	ISRN Geometry	none	unknown			
@@ -33863,7 +33835,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2090-7249	Ain Shams Journal of Surgery	none	list_price	3000	EGP	
 2090-7257	Evidence Based Women s Health Journal	none	unknown			
 2090-729X	Electronic Journal of Mathematical Analysis and Applications	none	no_apc			
-2090-7303	The Egyptian Journal of Critical Care Medicine	none	no_apc			
+2090-7303	The Egyptian Journal of Critical Care Medicine	discount	no_apc			
 2090-7478	ISRN Microbiology	none	unknown			
 2090-7591	المجلة العربية لعلم الاجتماع	none	list_price	400	USD	
 2090-763X	Middle East Journal of Medical Genetics	none	unknown			
@@ -33981,7 +33953,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2096-0271	大数据	none	no_apc			
 2096-031X	Language and Semiotic Studies	none	no_apc			
 2096-0328	Rehabilitation Medicine	none	list_price	15000	CNY	
-2096-0433	Computational Visual Media	discount	no_apc			
+2096-0433	Computational Visual Media	none	no_apc			
 2096-0441	Translational Neuroscience and Clinics	none	unknown			
 2096-0654	Big Data Mining and Analytics	none	no_apc			
 2096-109X	网络与信息安全学报	none	no_apc			
@@ -34179,6 +34151,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2147-0901	Educational Process International Journal	none	list_price	1390	EUR	
 2147-0936	İnönü University International Journal of Social Sciences (INIJOSS)	none	list_price	5000	TRY	
 2147-1037	KIRŞEHİR EĞİTİM FAKÜLTESİ DERGİSİ	none	unknown			
+2147-1185	İnsan ve Toplum Bilimleri Araştırmaları Dergisi	none	unknown			
 2147-1924	e-Journal of Cardiovascular Medicine	none	no_apc			
 2147-2122	Bulletin of Urooncology	none	no_apc			
 2147-2483	Trakya Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi	none	no_apc			
@@ -34192,6 +34165,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2147-4524	İletişim Kuram ve Araştırma Dergisi	none	no_apc			
 2147-5296	Afyon Kocatepe University Journal of Sciences and Engineering	none	no_apc			
 2147-5652	Turkish Journal of Sport and Exercise	none	no_apc			
+2147-5962	Bitlis Eren Üniversitesi Sosyal Bilimler Dergisi	none	no_apc			
 2147-6020	Ana Dili Eğitimi Dergisi	none	no_apc			
 2147-611X	International Journal of Education in Mathematics Science and Technology	none	unknown			
 2147-6276	İşletme Bilimi Dergisi	none	no_apc			
@@ -34222,6 +34196,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2148-2446	Düzce Üniversitesi Bilim ve Teknoloji Dergisi	none	no_apc			
 2148-2489	the Journal of Academic Social Sciences	none	unknown			
 2148-2586	Business And Management Studies An International Journal	none	unknown			
+2148-2683	European Journal of Science and Technology	none	unknown			
 2148-3043	Sosyal Ekonomik Araştırmalar Dergisi	none	no_apc			
 2148-3507	ilahiyatname	none	no_apc			
 2148-3582	Art-Sanat	none	no_apc			
@@ -34230,6 +34205,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2148-3876	Journal of Economic Policy Researches / İktisat Politikası Araştırmaları Dergisi	none	no_apc			
 2148-4066	Journal of Narrative and Language Studies	none	no_apc			
 2148-4139	Journal of Life Economics	none	unknown			
+2148-4163	The journal of academic social science studies/The journal of academic social science	none	unknown			
 2148-4171	Hittite Journal of Science & Engineering	none	no_apc			
 2148-4279	European Journal of Rheumatology	none	list_price	1950	USD	
 2148-4287	İstanbul Gelişim Üniversitesi Sosyal Bilimler Dergisi	none	no_apc			
@@ -34346,6 +34322,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2152-6567	Allergy & Rhinology	covered	covered			
 2152-7180	Psychology	none	list_price	699	USD	
 2152-7202	Journal of Participatory Medicine	covered	covered			
+2152-7261	Modern Economy	none	list_price	799	USD	
 2152-7296	Advances in Bioscience and Biotechnology	none	list_price	1199	USD	
 2152-7385	Applied Mathematics	none	list_price	799	USD	
 2152-7806	Surgical Neurology International	none	unknown			
@@ -34366,7 +34343,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2153-3687	Race and Justice	covered	covered			
 2153-3792	Asia-Pacific Journal of Risk and Insurance	covered	covered			
 2153-4764	Journal of Arabian Studies	covered	covered			
-2153-5418	Synthesis lectures on data management	none	unknown			
 2153-5493	Journal of Hazardous Toxic and Radioactive Waste	none	unknown			
 2153-5531	West 86th	none	unknown			
 2153-5914	Contemporaneity Historical Presence in Visual Culture	none	no_apc			
@@ -34407,9 +34383,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2155-3521	Colloquium Series on Developmental Biology	none	unknown			
 2155-3769	Frontiers in Life Science	none	unknown			
 2155-384X	Clinical and Translational Gastroenterology	none	list_price	2800	USD	
-2155-3874	Human-wildlife interactions	none	list_price	1200	USD	
-2155-4609	Routledge international studies in the philosophy of education	none	unknown			
-2155-4684	Routledge perspectives on development	none	unknown			
+2155-3874	Human-wildlife interactions	none	list_price	2500	USD	
 2155-5435	ACS Catalysis	covered	covered			
 2155-5699	Routledge research in gender and history	none	unknown			
 2155-6105	Journal of Addiction Research & Therapy	none	unknown			
@@ -34425,14 +34399,12 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2155-8213	Dental Hypotheses	none	list_price	1100	USD	
 2155-8256	Journal of Nursing Regulation	covered	covered			
 2155-8655	The Journal of Behavior Analysis of Offender and Victim Treatment and Prevention	none	unknown			
-2155-9058	Routledge studies in development and society	none	unknown			
 2155-9414	Routledge studies in liberty and security	none	unknown			
 2155-9546	Journal of Aquaculture Research & Development	none	unknown			
 2155-983X	Journal of Nanomedicine & Biotherapeutic Discovery	none	unknown			
 2155-9872	Journal of Analytical & Bioanalytical Techniques	none	unknown			
 2155-9899	Journal of Clinical & Cellular Immunology	none	unknown			
 2156-0382	Transactions of the South African Philosophical Society	none	unknown			
-2156-0765	Routledge studies in science, technology and society	none	unknown			
 2156-0919	Routledge studies in the modern history of Asia	none	unknown			
 2156-1397	Journal of Mathematics Education at Teachers College	none	no_apc			
 2156-1540	American Journal of Social and Management Sciences	none	unknown			
@@ -34613,7 +34585,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2161-9549	Freshwater Science	none	unknown			
 2161-962X	Epidemiologic Methods	covered	covered			
 2162-0555	Chinese Sociological Review	covered	covered			
-2162-0989	Asia-Pacific Journal of Ophthalmology	none	list_price	1950	USD	
+2162-0989	Asia-Pacific Journal of Ophthalmology	discount	discount	1658	USD	
 2162-1918	Advances in Wound Care	none	unknown			
 2162-1969	Open Journal of Physical Chemistry	none	list_price	699	USD	
 2162-2248	IEEE Consumer Electronics Magazine	none	unknown			
@@ -35168,14 +35140,13 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2190-5738	3 Biotech	covered	covered			
 2190-5983	Journal of Mathematics in Industry	discount	discount	969	GBP	
 2190-5991	Journal of Cachexia Sarcopenia and Muscle	covered	covered			
-2190-6181	Geoparks of the world	none	unknown			
 2190-6335	Intergenerational justice review	none	no_apc			
 2190-6491	Journal of Environmental Studies and Sciences	covered	covered			
 2190-6807	OASIcs : OpenAccess Series in Informatics	none	list_price	80	EUR	
 2190-6815	Biomass Conversion and Biorefinery	covered	covered			
 2190-6890	Zeitschrift für Bildungsforschung	covered	covered			
 2190-7196	Health and Technology	covered	covered			
-2190-7439	Photonic Sensors	discount	no_apc			
+2190-7439	Photonic Sensors	none	no_apc			
 2190-7773	European Tort Law Yearbook	none	unknown			
 2190-8273	European Property Law Journal	covered	covered			
 2190-8508	Journal of Cryptographic Engineering	covered	covered			
@@ -35250,7 +35221,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2192-6670	Network Modeling Analysis in Health Informatics and Bioinformatics	covered	covered			
 2192-8029	Nonlinear Engineering	none	list_price	1050	EUR	
 2192-8207	Marx-Engels Jahrbuch	none	unknown			
-2192-8576	Advanced Optical Technologies	none	list_price	1950	CHF	
+2192-8576	Advanced Optical Technologies	discount	discount	1755	CHF	
 2192-8614	Nanophotonics	covered	covered			
 2192-8932	Case Reports in Perinatal Medicine	none	list_price	500	EUR	
 2192-9106	ATZproduktion worldwide	none	unknown			
@@ -35266,7 +35237,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2193-0856	Geoscientific instrumentation, methods and data systems	none	list_price	1350	EUR	
 2193-0872	Geoscientific Instrumentation Methods and Data Systems Discussions	none	unknown			
 2193-0961	Springer Healthcare News	none	unknown			
-2193-1119	Centaurus Pocket Apps	none	unknown			
 2193-1127	EPJ Data Science	discount	discount	1139	GBP	
 2193-1496	GMS ophthalmology cases	none	no_apc			
 2193-1674	Transnational Social Review	none	unknown			
@@ -35276,7 +35246,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2193-2409	Journal of Economic Structures	discount	discount	1352	GBP	
 2193-2697	ENVIRONMENTAL SYSTEMS RESEARCH	discount	discount	1776	GBP	
 2193-2875	Proceedings in Radiochemistry	none	unknown			
-2193-3359	SpringerBriefs in biological imaging	none	unknown			
 2193-3685	Journal of Causal Inference	none	list_price	1050	EUR	
 2193-3804	Spiritual Care	covered	covered			
 2193-3863	Archiv Euromedica	none	unknown			
@@ -35314,7 +35283,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2194-0517	Progress in Biomaterials	discount	discount	926	GBP	
 2194-072X	Schmalenbach Business Review	none	list_price	2750	USD	
 2194-0827	Journal of Interaction Science	discount	discount_unknown_base			
-2194-086X	Quantitative management	none	unknown			
 2194-1459	Materials for Renewable and Sustainable Energy	discount	discount	1352	GBP	
 2194-2536	Schmerzmedizin	none	unknown			
 2194-3206	Complex Adaptive Systems Modeling	none	list_price	1390	USD	
@@ -35366,7 +35334,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2195-2957	Preservation Digital Technology & Culture	none	no_apc			
 2195-3007	Asian Journal of Gambling Issues and Public Health	none	unknown			
 2195-3325	Journal of Social and Political Psychology	none	no_apc			
-2195-3546	Sungkyunkwan University outstanding research	none	unknown			
 2195-3899	Journal of Control Automation and Electrical Systems	covered	covered			
 2195-3961	Computational Cognitive Science	none	unknown			
 2195-4453	Humanmedizin kompakt	none	unknown			
@@ -35477,7 +35444,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2197-1927	Triple Helix Journal	covered	covered			
 2197-2567	sub\urban zeitschrift für kritische stadtforschung	none	no_apc			
 2197-2796	Yearbook of the German Cognitive Linguistics Association	covered	covered			
-2197-3733	Health informatics	none	unknown			
 2197-3768	Robotics and Biomimetics	none	unknown			
 2197-4225	ROBOMECH Journal	discount	discount	1054	GBP	
 2197-4233	International Communication of Chinese Culture	covered	covered			
@@ -35486,11 +35452,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2197-4306	Lexicography	none	list_price	2780	USD	
 2197-4314	Computational Social Networks	none	list_price	1190	USD	
 2197-4365	Bioresources and Bioprocessing	discount	discount	1224	GBP	
-2197-4381	Stochastic modelling and applied probability	none	unknown			
-2197-5477	Bedrohte Ordnungen	none	unknown			
 2197-5620	Forest Ecosystems	discount	discount	1700	USD	
-2197-5639	Biological and medical physics, biomedical engineering	none	unknown			
-2197-5663	Statistics for biology and health	none	unknown			
 2197-5922	Gefäßmedizin Scan - Zeitschrift für Angiologie Gefäßchirurgie diagnostische und interventionelle Radiologie	none	unknown			
 2197-6120	Mittelalter	none	no_apc			
 2197-635X	The Journal of Genes Microbes and Immunity	none	unknown			
@@ -35581,7 +35543,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2199-3246	Digital Experiences in Mathematics Education	covered	covered			
 2199-3408	Arcadia: Explorations in Environmental History	none	no_apc			
 2199-3637	Emission Control Science and Technology	covered	covered			
-2199-3645	Historische Wissensforschung	none	unknown			
 2199-3793	ChemTexts	covered	covered			
 2199-3823	Journal of Sustainable Metallurgy	covered	covered			
 2199-384X	Shape Memory and Superelasticity	covered	covered			
@@ -35617,6 +35578,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2199-9260	International Journal of Geosynthetics and Ground Engineering	covered	covered			
 2199-9287	Transportation in Developing Economies	covered	covered			
 2200-0259	Journal of Clinical Practice in Speech-Language Pathology	covered	covered			
+2200-3452	International Journal of Applied Linguistics & English Literature	none	unknown			
 2200-6133	Pneumonia	discount	discount	1606	GBP	
 2201-1919	Environmental Humanities	none	no_apc			
 2201-7089	Psychotherapy and Counselling Journal of Australia	none	no_apc			
@@ -35666,7 +35628,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2209-170X	Australasian Journal of Plastic Surgery	none	list_price	650	AUD	
 2210-142X	International Journal of Computing and Digital Systems	none	no_apc			
 2210-2116	Journal of Historical Linguistics	covered	covered			
-2210-2612	International Journal of Surgery Case Reports	discount	discount	1776	USD	
+2210-2612	International Journal of Surgery Case Reports	none	list_price	2090	USD	
 2210-2671	Erasmus Law Review	none	no_apc			
 2210-271X	Computational and Theoretical Chemistry	covered	covered			
 2210-299X	Current Indian Science	covered	covered_conditional			
@@ -35710,7 +35672,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2210-8033	Journal of Herbal Medicine	covered	covered			
 2210-8157	King Saud University Journal of Dental Sciences	none	unknown			
 2210-8319	Journal of King Saud University - Languages and Translation	none	unknown			
-2210-8327	Applied Computing and Informatics	discount	no_apc			
+2210-8327	Applied Computing and Informatics	none	no_apc			
 2210-8335	Journal of Clinical Gerontology and Geriatrics	none	unknown			
 2210-836X	Journal of the Saudi Society of Dermatology & Dermatologic Surgery	none	unknown			
 2210-8440	Trends in Anaesthesia and Critical Care	covered	covered			
@@ -35835,7 +35797,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2212-523X	EXARC Journal	none	no_apc			
 2212-5345	Respiratory Investigation	covered	covered			
 2212-540X	Propulsion and Power Research	discount	discount	850	USD	
-2212-5531	International Journal of Mycobacteriology	discount	discount	170	USD	
+2212-5531	International Journal of Mycobacteriology	none	list_price	200	USD	
 2212-5558	Journal of Oral and Maxillofacial Surgery Medicine and Pathology	covered	covered			
 2212-5671	Procedia Economics and Finance	discount	discount_unknown_base			
 2212-571X	Journal of Destination Marketing & Management	covered	covered			
@@ -35923,7 +35885,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2213-445X	Timing & Time Perception	covered	covered			
 2213-4476	The Korean Journal of International and Comparative Law	covered	covered			
 2213-4506	European Journal of Comparative Law and Governance	covered	covered			
-2213-4530	Food Science and Human Wellness	discount	discount	892	EUR	
+2213-4530	Food Science and Human Wellness	none	list_price	1050	EUR	
 2213-459X	Vulcan	covered	covered			
 2213-4670	Revue d Oncologie Hématologie Pédiatrique	none	unknown			
 2213-4794	Multisensory Research	covered	covered			
@@ -36270,7 +36232,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2223-6775	Ukrainian Journal of Occupational Health	none	unknown			
 2223-7054	International Journal of Agronomy and Agricultural Research (IJAAR)	none	unknown			
 2223-7674	South African Journal of Childhood Education	none	list_price	16767	ZAR	
-2223-7690	Friction	discount	discount	1360	EUR	
+2223-7690	Friction	none	list_price	1600	EUR	
 2223-7747	Plants	none	list_price	2700	CHF	
 2223-7852	Journal of Construction Project Management and Innovation	none	no_apc			
 2223-814X	African Journal of Hospitality Tourism and Leisure	none	list_price	500	USD	
@@ -36930,7 +36892,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2252-7893	INKUIRI Jurnal Pendidikan IPA	none	no_apc			
 2252-7923	Jurnal Ecosolum	none	unknown			
 2252-8121	Jurnal_Kebidanan	none	list_price	600000	IDR	
-2252-8164	Edupedia Jurnal Studi Pendidikan dan Pedagogi Islam	none	list_price	750000	IDR	
+2252-8164	Edupedia Jurnal Studi Pendidikan dan Pedagogi Islam	none	unknown			
 2252-8385	Vision Journal for Language and Foreign Language Learning	none	no_apc			
 2252-8415	Indonesian Journal of Early Childhood Education Studies	none	list_price	500000	IDR	
 2252-8822	International Journal of Evaluation and Research in Education (IJERE)	none	unknown			
@@ -37182,7 +37144,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2281-8960	Narrare i gruppi	none	no_apc			
 2282-0930	Epidemiology Biostatistics and Public Health	none	no_apc			
 2282-1619	Mediterranean Journal of Clinical Psychology	none	no_apc			
-2282-4324	Joints	none	list_price	500	EUR	
+2282-4324	Joints	none	unknown			
 2282-4979	E-Review Rivista degli Istituti Storici dell Emilia-Romagna in Rete	none	no_apc			
 2282-717X	Journal of Financial Management Markets and Institutions	none	no_apc			
 2282-7447	Carte Romanze Rivista di Filologia e Linguistica Romanze dalle Origini al Rinascimento	none	no_apc			
@@ -37190,7 +37152,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2283-3196	Relations Beyond Anthropocentrism	none	no_apc			
 2283-5539	Kaiak	none	no_apc			
 2283-558X	Materiali di Estetica Terza serie	none	no_apc			
-2283-5628	Lingue culture mediazioni	none	unknown			
 2283-5652	Commentaria Classica	none	no_apc			
 2283-6837	Novecento org	none	no_apc			
 2283-7043	Zonemoda journal	none	no_apc			
@@ -37546,6 +37507,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2301-9700	Agrifarm Jurnal Ilmu Pertanian	none	unknown			
 2301-9816	Jurnal Komunikasi Indonesia	none	no_apc			
 2302-0008	JURNAL PENDIDIKAN DAN KEWIRAUSAHAAN	none	list_price	300000	IDR	
+2302-1330	Didaktika Jurnal Kependidikan	none	unknown			
 2302-1381	International Journal of Integrated Health Sciences	none	no_apc			
 2302-1802	Jurnal Entrepreneur dan Entrepreneurship	none	list_price	1000000	IDR	
 2302-187X	Jurnal Penelitian Farmasi Indonesia	none	unknown			
@@ -38364,7 +38326,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2326-5507	Open Review of Educational Research	none	list_price	900	USD	
 2326-5523	Psychology of Consciousness Theory Research and Practice	covered	covered_conditional			
 2326-6066	Cancer Immunology Research	none	unknown			
-2326-697X	Journal of health economics and outcomes research	none	list_price	3950	USD	
+2326-697X	Journal of health economics and outcomes research	none	list_price	1500	USD	
 2326-6988	Inclusion	covered	covered			
 2326-716X	Journal of Counselor Leadership and Advocacy	covered	covered			
 2326-7224	American Physical Education Review	none	unknown			
@@ -38628,6 +38590,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2337-6864	Jurnal Keteknikan Pertanian Tropis dan Biosistem	none	no_apc			
 2337-7224	SIMBIOSIS Journal of Biological Sciences	none	list_price	350001	IDR	
 2337-7666	Al-Khwarizmi Jurnal Pendidikan Matematika dan Ilmu Pengetahuan Alam	none	list_price	600000	IDR	
+2337-7860	Jurnal Ilmiah Manajemen Kesatuan	none	unknown			
 2337-7895	Jurnal Akuntabilitas Manajemen Pendidikan	none	list_price	200000	IDR	
 2337-7909	Jurnal Anestesi Perioperatif	none	no_apc			
 2337-9618	PILLAR OF PHYSICS EDUCATION	none	no_apc			
@@ -38716,8 +38679,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2339-9341	RIDAS Revista Iberoamericana de Aprendizaje y Servicio	none	no_apc			
 2339-9643	Revista Mexicana de Endocrinología Metabolismo y Nutrición	none	no_apc			
 2340-0242	CONDUCTUAL	none	no_apc			
-2340-1079	INTED proceedings	none	unknown			
-2340-1095	ICERI proceedings	none	unknown			
 2340-1176	ATALANTA Revista de las letras Barrocas	none	no_apc			
 2340-1540	Global Economics and Management Review	none	unknown			
 2340-1869	Kamchatka Revista de análisis cultural	none	no_apc			
@@ -38878,7 +38839,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2347-3983	International Journal of Emerging Trends in Engineering Research	none	unknown			
 2347-4254	International Journal of Research Foundation of Hospital and Healthcare Administration	none	unknown			
 2347-5129	International Journal of Fisheries and Aquatic Studies	none	unknown			
-2347-5625	Asia-Pacific Journal of Oncology Nursing	none	list_price	2480	USD	
+2347-5625	Asia-Pacific Journal of Oncology Nursing	discount	discount	2108	USD	
 2347-565X	Annual Research & Review in Biology	none	unknown			
 2347-6311	Higher Education for the Future	covered	covered			
 2347-6486	Journal of Integrated Health Sciences	none	no_apc			
@@ -39003,7 +38964,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2352-4065	Animal Gene	none	list_price	1740	USD	
 2352-4073	Plant Gene	covered	covered			
 2352-409X	Journal of Archaeological Science Reports	covered	covered			
-2352-4146	Asian Pacific Journal of Tropical Medicine	discount	no_apc			
+2352-4146	Asian Pacific Journal of Tropical Medicine	none	no_apc			
 2352-4316	Extreme Mechanics Letters	covered	covered			
 2352-4510	Physics in Medicine	none	list_price	1580	USD	
 2352-4529	Journal of Anesthesia History	none	list_price	1100	USD	
@@ -39032,7 +38993,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2352-6343	Historical Life Course Studies	none	no_apc			
 2352-6408	Cognitive Semantics	covered	covered			
 2352-6440	Trauma Case Reports	discount	discount	1241	USD	
-2352-6467	International Journal of Pediatrics and Adolescent Medicine	discount	no_apc			
+2352-6467	International Journal of Pediatrics and Adolescent Medicine	none	no_apc			
 2352-6475	International Journal of Women’s Dermatology	none	list_price	1600	USD	
 2352-6483	Smart Health	covered	covered			
 2352-6645	Journal of Innovation in Digital Ecosystems	none	unknown			
@@ -39255,7 +39216,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2356-914X	Al-Mağallah Al-ʿilm iyyaẗ Li-Buḥūṯ Al-Id̲̲āʿẗ wa Al-Tilifizyūn	none	list_price	400	USD	
 2356-9158	المجلة العلمية لبحوث الصحافة	none	list_price	400	USD	
 2356-9166	The Journal of the Faculty of Economics and Political Science	none	list_price	400	USD	
-2356-9174	Journal of Bioscience and Applied Research/Journal of Bioscience and Applied Research	none	list_price	500	USD	
+2356-9174	Journal of Bioscience and Applied Research/Journal of Bioscience and Applied Research	none	list_price	1000	USD	
 2356-9417	International Journal of Sports Science and Arts	none	list_price	300	USD	
 2356-9433	Research Journal of Applied Biotechnology	none	list_price	200	USD	
 2356-9441	Journal of Engineering Research - Egypt/Journal of Engineering Research	none	list_price	120	USD	
@@ -39361,7 +39322,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2363-7021	International Journal of Quality Innovation	none	list_price	1060	USD	
 2363-7501	Open Geospatial Data Software and Standards	none	list_price	990	USD	
 2363-7625	Petroleum Geology & Experiment	none	unknown			
-2363-7684	Progress in molecular and subcellular biology. Marine molecular biotechnology	none	unknown			
 2363-8338	Energy Ecology and Environment	covered	covered			
 2363-8354	Adolescent Research Review	covered	covered			
 2363-8400	Indian Journal of Gynecologic Oncology	covered	covered			
@@ -39391,7 +39351,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2364-4184	Innovative Infrastructure Solutions	covered	covered			
 2364-4575	Journal of Shipping and Trade	discount	discount	969	GBP	
 2364-4583	Video Journal of Education and Pedagogy	covered	covered			
-2364-4931	Frontiers in applied dynamical systems: reviews and tutorials	none	unknown			
 2364-494X	Current Landscape Ecology Reports	covered	covered			
 2364-4958	Scientific Phone Apps and Mobile Devices	discount	discount	680	SGD	
 2364-4974	Granular Computing	none	list_price	2390	USD	
@@ -39461,7 +39420,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2366-7958	International Journal of Homiletics	none	no_apc			
 2366-8539	Collective Dynamics	none	no_apc			
 2366-9608	Small Methods	covered	covered			
-2367-0118	SpringerBriefs in GIS	none	unknown			
 2367-0126	Probability Uncertainty and Quantitative Risk	none	unknown			
 2367-0142	Occupational Health Science	covered	covered			
 2367-0746	Kompendium Biosimilars	none	unknown			
@@ -39482,7 +39440,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2367-5144	Acta Scientifica Naturalis	none	unknown			
 2367-5705	English Studies at NBU	none	no_apc			
 2367-6361	Izvestiya Journal of the University of Economics – Varna	none	no_apc			
-2367-7163	Research Ideas and Outcomes	none	list_price	299	EUR	
+2367-7163	Research Ideas and Outcomes	none	list_price	600	EUR	
 2367-7791	Ikonomika i kompûtʺrni nauki	none	no_apc			
 2367-8038	Cultural and Historical Heritage Preservation Presentation Digitalization	none	no_apc			
 2367-8127	Journal of Innovations and Sustainability	none	list_price	65	EUR	
@@ -39508,7 +39466,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2369-5668	Environmental and Earth Sciences Research Journal	none	unknown			
 2369-6761	Circula	none	no_apc			
 2369-6893	Iproceedings	none	unknown			
-2369-7393	Accounting	none	no_apc			
 2369-775X	History of Science in South Asia	none	no_apc			
 2369-8543	POCUS Journal	none	no_apc			
 2369-8659	Philosophical Inquiry in Education	none	no_apc			
@@ -40466,7 +40423,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2414-4681	Ekotemas	none	no_apc			
 2414-5076	Scientific bulletin of South Ukrainian National Pedagogical University named after K D Ushynsky	none	list_price	1000	UAH	
 2414-5602	Eurasian Journal of Science and Engineering	none	no_apc			
-2414-584X	Agricultural and Resource Economics International Scientific E-Journal	none	list_price	400	EUR	
+2414-584X	Agricultural and Resource Economics International Scientific E-Journal	none	list_price	500	EUR	
 2414-5955	Environmental Problems	none	no_apc			
 2414-6064	Iraqi Geological Journal	none	list_price	175	USD	
 2414-6366	Tropical Medicine and Infectious Disease	none	list_price	2700	CHF	
@@ -40782,6 +40739,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2448-0479	Revista Eletrônica Científica da UERGS	none	no_apc			
 2448-0738	Pretextos	none	no_apc			
 2448-0916	Cadernos Cajuína	none	list_price	790	BRL	
+2448-0959	Revista Científica Multidisciplinar Núcleo do Conhecimento	none	unknown			
 2448-198X	Revista Latino-Americana de Turismologia	none	no_apc			
 2448-1998	Ethnoscientia - Brazilian Journal of Ethnobiology and Ethnoecology	none	no_apc			
 2448-2390	Perspectivas	none	no_apc			
@@ -40927,8 +40885,8 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2452-2228	Journal of Disease Cause and Control	none	unknown			
 2452-2236	Current Opinion in Green and Sustainable Chemistry	covered	covered			
 2452-2317	Human Microbiome Journal	none	list_price	2400	USD	
-2452-2325	Journal of Current Ophthalmology	discount	no_apc			
-2452-2473	Turkish Journal of Emergency Medicine	discount	no_apc			
+2452-2325	Journal of Current Ophthalmology	none	no_apc			
+2452-2473	Turkish Journal of Emergency Medicine	none	no_apc			
 2452-2627	FlatChem	covered	covered			
 2452-2716	Current Applied Polymer Science	covered	covered_conditional			
 2452-2929	World Development Perspectives	covered	covered			
@@ -41338,7 +41296,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2471-4046	Public Health Economics and Medical Care Abstracts	none	unknown			
 2471-4240	Laboratory Automation News	none	unknown			
 2471-4380	Yearbook of the National Association of Secondary-School Principals	none	unknown			
-2471-5492	Journal of Shoulder and Elbow Arthroplasty	discount	discount	1600	USD	
+2471-5492	Journal of Shoulder and Elbow Arthroplasty	discount	discount	1700	USD	
 2471-5638	Journal of Experimental Zoology Part A Ecological and Integrative Physiology	none	list_price	4000	USD	
 2471-6383	Journal of Amish and Plain Anabaptist Studies	none	no_apc			
 2471-6839	Panorama	none	no_apc			
@@ -41822,7 +41780,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2511-1795	Neurology International Open	none	unknown			
 2511-1965	Clinical Dentistry Reviewed	none	list_price	3990	USD	
 2511-2104	International Journal of Information Technology	covered	covered			
-2511-2147	Developments in input-output analysis	none	unknown			
 2511-249X	Information Geometry	covered	covered			
 2511-2708	Journal of health monitoring	none	no_apc			
 2511-3658	Neurologie up2date	none	unknown			
@@ -41831,13 +41788,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2511-8277	Jahrbuch der Deutschen Gesellschaft für Musikpsychologie/Jahrbuch Musikpsychologie	none	no_apc			
 2511-8676	Journal of Service Management Research	none	unknown			
 2511-9044	Advanced Quantum Technologies	covered	covered			
-2512-0506	Dortmunder Beiträge zur Entwicklung und Erforschung des Mathematikunterrichts	none	unknown			
-2512-0832	Europäische Kulturen in der Wirtschaftskommunikation	none	unknown			
-2512-1375	Rekonstruktive Bildungsforschung	none	unknown			
-2512-143X	Schule und Gesellschaft	none	unknown			
-2512-1464	Schulentwicklungsforschung	none	unknown			
 2512-2789	PFG – Journal of Photogrammetry Remote Sensing and Geoinformation Science	covered	covered			
-2512-3416	Fehlzeiten-Report	none	unknown			
 2512-353X	Journal of Modeling in Mechanics and Materials	none	unknown			
 2512-5192	Open Gender Journal	none	no_apc			
 2512-5338	Zitteliana	none	no_apc			
@@ -41860,7 +41811,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2513-9886	Personality Neuroscience	covered	covered			
 2514-1708	Journal of Open Hardware	none	no_apc			
 2514-1775	Rheumatology Advances in Practice	covered	covered			
-2514-183X	Clinical and Translational Neuroscience	discount	discount	800	CHF	
+2514-183X	Clinical and Translational Neuroscience	none	list_price	1000	CHF	
 2514-2070	RoundTable	none	no_apc			
 2514-2119	European Heart Journal - Case Reports	covered	covered			
 2514-2135	International Journal of Public Legal Education	none	no_apc			
@@ -42061,7 +42012,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2520-1336	Cambridge Journal of Evidence-Based Policing	none	list_price	2990	USD	
 2520-1352	Life Cycle Reliability and Safety Engineering	covered	covered			
 2520-1786	IZA Journal of Development and Migration	none	list_price	975	GBP	
-2520-1913	Springerbriefs for data scientists and innovators	none	unknown			
 2520-2073	Training Language and Culture	none	no_apc			
 2520-2227	“Polytechnic Bulletin” series “Engineering Research”	none	unknown			
 2520-2316	Mathematical Statistics and Learning	none	no_apc			
@@ -42152,7 +42102,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2522-0691	Journal of International Business Policy	covered	covered			
 2522-0861	Computational Brain & Behavior	covered	covered			
 2522-0926	Journal of Dharma Studies	covered	covered			
-2522-0942	Tsinghua global business journalism series	none	unknown			
 2522-1388	Environmental safety problems and solutions	none	unknown			
 2522-1566	Management and Entrepreneurship Trends of Development	none	list_price	20	USD	
 2522-1663	Міжнародні відносини суспільні комунікації та регіональні студії	none	list_price	2200	UAH	
@@ -42162,7 +42111,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2522-4050	Mediaforum Analytics Forecasts Information Management	none	no_apc			
 2522-4115	Bulletin of Alfred Nobel University Series Pedagogy and Psychology	none	list_price	1200	UAH	
 2522-4182	Building constructions Theory and Practice	none	list_price	1000	UAH	
-2522-5146	Advances in studies of aging and health	none	unknown			
 2522-5731	Emergent Materials	covered	covered			
 2522-5758	Chemistry Africa	covered	covered			
 2522-5774	Functional Composite Materials	discount	discount	799	GBP	
@@ -42174,7 +42122,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2522-6509	Revista Agrociencia	none	no_apc			
 2522-6738	Saber Servir revista de la Escuela Nacional de Administración Pública	none	no_apc			
 2522-8765	Automotive Innovation	covered	covered			
-2522-8870	The Science of Human History in Asia and the Pacific.	none	unknown			
 2522-8897	npj Nonlinear Photonics	none	unknown			
 2522-896X	Journal of Peridynamics and Nonlocal Modeling	covered	covered			
 2522-9052	Advanced Information Systems	none	list_price	500	UAH	
@@ -42220,15 +42167,8 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2523-4544	The Scientific Journal Grain Crops	none	no_apc			
 2523-4552	Вісник Пенітенціарної асоціації України	none	list_price	1200	UAH	
 2523-4684	ARTS ACADEMY	none	no_apc			
-2523-5133	IRMA lectures in mathematics and theoretical physics	none	unknown			
-2523-5176	EMS series of lectures in mathematics	none	unknown			
 2523-6172	Erbil Dental Journal	none	list_price	150000	IQD	
 2523-692X	International Journal of Human and Health Sciences (IJHHS)	none	no_apc			
-2523-7101	Basiswissen Kriminologie.	none	unknown			
-2523-7144	Blinden- und Sehbehindertenpädagogik im Kontext Lebenslangen Lernens	none	unknown			
-2523-7705	Serienräume - global, lokal, glokal	none	unknown			
-2523-790X	Managing the post-colony	none	unknown			
-2523-8329	Planning for Climate Proof Cities.	none	unknown			
 2523-8906	Journal of Membrane Computing	covered	covered			
 2523-8922	Environmental Sustainability	covered	covered			
 2523-8930	Measurement Instruments for the Social Sciences	discount	no_apc			
@@ -42250,13 +42190,9 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2524-2369	Proceedings of the National Academy of Sciences of Belarus Humanitarian Series	none	unknown			
 2524-2547	Social Economics	none	no_apc			
 2524-2644	Integrated communications	none	no_apc			
-2524-3063	Film, Fernsehen, neue Medien	none	unknown			
 2524-3446	DGNeurologie	covered	covered			
 2524-3462	Mining Metallurgy & Exploration	covered	covered			
 2524-3489	Neurological Research and Practice	discount	discount	1436	GBP	
-2524-3497	Absentismus und Dropout	none	unknown			
-2524-3667	Geschichte des digitalen Zeitalters	none	unknown			
-2524-3888	Persönlichkeit und weltpolitische Gestaltung	none	unknown			
 2524-3977	Jus Cogens	covered	covered			
 2524-4167	Phytopathology Research	discount	discount	1262	GBP	
 2524-4175	BMC Chemical Engineering	none	list_price	1475	USD	
@@ -42272,19 +42208,16 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2524-4906	Quantum Machine Intelligence	covered	covered			
 2524-4922	CCF Transactions on High Performance Computing	covered	covered			
 2524-4957	KN - Journal of Cartography and Geographic Information	covered	covered			
-2524-5007	Education in Latin America and the Caribbean	none	unknown			
 2524-521X	CCF Transactions on Pervasive Computing and Interaction	covered	covered			
 2524-5236	International Journal on Child Maltreatment Research Policy and Practice	covered	covered			
 2524-5252	Advances in Astronautics Science and Technology	none	list_price	3090	USD	
 2524-5279	Socio-Ecological Practice Research	covered	covered			
 2524-5295	International Journal of Community Well-Being	covered	covered			
 2524-5317	Annals of PDE	covered	covered			
-2524-5589	The Springer series in sustainable energy policy	none	unknown			
 2524-5600	Mechanics Of Soft Materials	covered	covered			
 2524-5627	China International Strategy Review	covered	covered			
 2524-6178	Leadership Education Personality An Interdisciplinary Journal	none	unknown			
 2524-6186	Digital Finance	covered	covered			
-2524-6194	Contemporary Chinese Civil and Commercial Law	none	unknown			
 2524-6356	Journal of Data Information and Management	covered	covered			
 2524-6372	Environmental Microbiome	discount	discount	1606	GBP	
 2524-6992	Advances in Aerodynamics	discount	no_apc			
@@ -42304,7 +42237,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2524-8146	Materials Circular Economy	covered	covered			
 2524-8162	Urban Transformations	discount	discount	842	GBP	
 2524-8170	Safety in Extreme Environments	covered	covered			
-2524-8448	Handbooks of Crop Diversity : Conservation and Use of Plant Genetic Resources	none	unknown			
 2524-8502	Innovation and Education	covered	covered			
 2524-8510	SICS Software-Intensive Cyber-Physical Systems	none	list_price	2690	USD	
 2524-8618	China arbitration yearbook	none	unknown			
@@ -42555,7 +42487,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2532-2079	Freedom, Security & Justice: European Legal Studies	none	no_apc			
 2532-2486	Schermi Storie e culture del cinema e dei media in Italia	none	no_apc			
 2532-3091	Educazione Aperta	none	no_apc			
-2532-3474	Peace Human Rights Governance	none	no_apc			
 2532-3997	Substantia	none	no_apc			
 2532-4632	Italian Journal of Educational Technology	none	no_apc			
 2532-4799	The Journal of AMD	none	no_apc			
@@ -42820,7 +42751,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2542-9477	Register Studies	covered	covered			
 2543-0122	The Journal of Interrupted Studies	covered	covered			
 2543-0343	Pediatric Respirology and Critical Care Medicine	none	no_apc			
-2543-0599	Developments in applied phycology.	none	unknown			
 2543-1064	Advances in Biomarker Sciences and Technology	discount	discount	595	USD	
 2543-1463	Journal of The Indian Academy of Echocardiography & Cardiovascular Imaging	none	no_apc			
 2543-1587	Early Modern Low Countries	none	no_apc			
@@ -42858,7 +42788,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2543-8875	Open Philosophy	none	list_price	1050	EUR	
 2543-8883	Open Psychology	none	list_price	1050	EUR	
 2543-8980	New Horizons in English Studies	none	no_apc			
-2543-9251	Data and Information Management	none	list_price	1350	USD	
+2543-9251	Data and Information Management	discount	discount	1148	USD	
 2543-9421	Konwersatorium Wiedzy o Mieście	none	no_apc			
 2543-9456	Aviation Advances & Maintenance	none	unknown			
 2544-0764	Journal of Computer Sciences Institute	none	no_apc			
@@ -43106,7 +43036,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2561-7516	Science of Nursing and Health Practices	none	no_apc			
 2561-7605	JMIR Aging	covered	covered			
 2561-7842	Spectrum	none	no_apc			
-2561-8148	International Journal of Data and Network Science	none	no_apc			
 2561-8229	The Journal of Intelligence Conflict and Warfare	none	no_apc			
 2561-9128	JMIR Perioperative Medicine	covered	covered			
 2561-9179	International Journal of Men s Social and Community Health	none	list_price	399	USD	
@@ -43165,14 +43094,10 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2566-9346	ACI Open	none	list_price	1705	EUR	
 2567-1111	International Public History	none	no_apc			
 2567-1405	Moderne Stadtgeschichte	none	no_apc			
-2567-2525	Modern otology and neurotology	none	unknown			
 2567-3165	InfoMat	covered	covered			
 2567-3173	EcoMat	covered	covered			
-2567-5133	Development and governance	none	unknown			
 2567-8833	TATuP - Zeitschrift für Technikfolgenabschätzung in Theorie und Praxis	none	no_apc			
-2567-9716	Emder Beiträge zum reformierten Protestantismus.	none	unknown			
 2568-2407	Journal of Transition Medicine	none	list_price	500	EUR	
-2568-2970	Szene & Horizont. Theaterwissenschaftliche Studien	none	unknown			
 2568-6402	Annales Geophysicae Discussions	none	unknown			
 2568-9185	UFITA - Archiv für Medienrecht und Medienwissenschaft	none	unknown			
 2568-9347	Analysis of Current Trends in Antisemitism - ACTA	none	list_price	0	EUR	
@@ -43181,13 +43106,10 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2569-3263	Chemistry Teacher International	none	list_price	750	EUR	
 2569-7110	Geoscience Communication	none	list_price	1350	EUR	
 2569-7439	Geoscience Communication Discussions	none	unknown			
-2569-8656	Kompaktwissen Biologie	none	unknown			
 2570-2084	Advances in Cartography and GIScience of the ICA	none	unknown			
 2570-2092	Proceedings of the ICA	none	unknown			
 2570-2106	Abstracts of the ICA	none	unknown			
-2570-3358	Organisationsstudien	none	unknown			
 2570-4206	ChemSystemsChem	covered	covered			
-2570-4397	Grundwissen Politik/Grundwissen Politk	none	unknown			
 2570-5857	Journal of Nationalism Memory & Language Politics	none	unknown			
 2570-6179	Listy klinické logopedie	none	no_apc			
 2571-1075	International Journal of BIM and Engineering Science	none	no_apc			
@@ -43303,7 +43225,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2574-3430	The International Journal of Information Diversity & Inclusion (IJIDI)	none	no_apc			
 2574-3805	JAMA Network Open	none	list_price	3000	USD	
 2574-4461	USEFUL	none	unknown			
-2574-4593	Journal of Cutaneous Immunology and Allergy	none	list_price	2600	USD	
+2574-4593	Journal of Cutaneous Immunology and Allergy	discount	discount	2340	USD	
 2574-5417	Big Earth Data	covered	covered			
 2574-7797	Open Access Journal of Pharmaceutical Research	none	unknown			
 2574-819X	MOJ Bioorganic & Organic Chemistry	none	unknown			
@@ -43419,7 +43341,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2578-6180	Ohio Journal of Public Health	none	no_apc			
 2578-6865	NAM Perspectives	none	unknown			
 2578-711X	Regional Studies Policy Impact Books	none	unknown			
-2578-7225	The world of the Roosevelts/The world of the Roosevelts	none	unknown			
 2578-7470	HIV Research & Clinical Practice	covered	covered			
 2578-7519	OSA Continuum	none	list_price	1440	USD	
 2578-7608	Journal of Effective Teaching in Higher Education	none	no_apc			
@@ -43661,6 +43582,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2587-3458	One Health & Risk Management	none	no_apc			
 2587-3474	Journal of Engineering Science	none	list_price	200	EUR	
 2587-3490	Journal of Social Sciences	none	list_price	200	EUR	
+2587-4039	Limba literatura folclor	none	no_apc			
 2587-4187	ECONOMY AND SOCIOLOGY: Theoretical and Scientifical Journal	none	no_apc			
 2587-4365	Legea şi Viaţa	none	no_apc			
 2587-456X	Eastern Europe-Regional Studies	none	no_apc			
@@ -43945,7 +43867,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2590-3225	Cancer Research Statistics and Treatment	none	no_apc			
 2590-3276	Political anthropological research on international social sciences	covered	covered			
 2590-3322	One Earth	covered	covered			
-2590-3349	Dr Sulaiman Al Habib Medical Journal	discount	no_apc			
+2590-3349	Dr Sulaiman Al Habib Medical Journal	none	no_apc			
 2590-3438	Journal of Translational Critical Care Medicine	none	unknown			
 2590-3446	Annals of Movement Disorders	none	no_apc			
 2590-3462	Plant Communications	discount	discount	2975	USD	
@@ -44270,6 +44192,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2614-4727	MIMBAR PGSD Undiksha	none	unknown			
 2614-4859	JEEMECS (Journal of Electrical Engineering Mechatronic and Computer Science)	none	unknown			
 2614-5103	IndoMath Indonesia Mathematics Education	none	list_price	50	USD	
+2614-5251	SELAPARANG Jurnal Pengabdian Masyarakat Berkemajuan	none	unknown			
 2614-5375	Window of Health Jurnal Kesehatan	none	list_price	700000	IDR	
 2614-5472	Sunan Kalijaga International Journal of Islamic Civilization	none	no_apc			
 2614-5677	Indonesian Journal of Learning and Instruction	none	list_price	150	USD	
@@ -44646,10 +44569,8 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2624-960X	Quantum Reports	none	list_price	1400	CHF	
 2624-9634	Frontiers in Sustainable Cities	discount	discount	1058	CHF	
 2624-9898	Frontiers in Computer Science	discount	discount	1058	CHF	
-2624-9995	Frontiers in probability and the statistical sciences	none	unknown			
 2625-0675	Herausforderung Lehrer*innenbildung - Zeitschrift zur Konzeption, Gestaltung und Diskussion	none	no_apc			
 2625-073X	Civil Engineering Design	covered	covered			
-2625-1493	Auswärtige Kulturpolitik	none	unknown			
 2625-1825	Organic Materials	none	list_price	1250	USD	
 2625-2325	VCOT Open	none	list_price	2260	EUR	
 2625-3410	Clinical Psychology in Europe	none	no_apc			
@@ -44658,18 +44579,10 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2625-3496	Radcases	none	unknown			
 2625-378X	ASIAN-EUROPEAN MUSIC RESEARCH JOURNAL	none	no_apc			
 2625-8137	DEUQUA Special Publications	none	unknown			
-2625-879X	Familie und Familienwissenschaft	none	unknown			
-2625-929X	Soziale Arbeit in Theorie und Wissenschaft	none	unknown			
-2625-9486	Detailwissen Bauphysik	none	unknown			
 2625-9842	DIYÂR	none	no_apc			
 2626-1294	PhotonicsViews	none	unknown			
-2626-1529	Neue Perspektiven der marktorientierten Unternehmensführung	none	unknown			
-2626-2800	Basiswissen Architektur	none	unknown			
 2626-3041	GMJ Medicine	none	unknown			
-2626-6202	Musik und Medien	none	unknown			
-2626-6377	Forschung und Entwicklung in der analytischen Soziologie	none	unknown			
 2626-6636	Onkologie up2date	none	unknown			
-2626-7101	Gesundheitsförderung - Rehabilitation - Teilhabe	none	unknown			
 2626-7489	Bausteine Forschungsdatenmanagement	none	no_apc			
 2626-8329	Journal of Transcendental Philosophy	covered	covered			
 2626-8493	International Journal of Online and Biomedical Engineering (iJOE)	none	list_price	290	EUR	
@@ -44677,45 +44590,20 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2627-0889	Geriatrie up2date	none	unknown			
 2627-1850	Translational Biophotonics	none	list_price	2770	USD	
 2627-3446	apropos [Perspektiven auf die Romania]	none	no_apc			
-2627-4183	Baubetriebswirtschaftslehre und Infrastrukturmanagement	none	unknown			
-2627-4302	Politik in Afrika, Asien und Lateinamerika	none	unknown			
-2627-437X	Vom Zählstein zum Computer	none	unknown			
 2627-4450	WE_OS-Jahrbuch	none	no_apc			
-2627-5317	Statistik und ihre Anwendungen	none	unknown			
-2627-5414	Schriften zur Gruppen- und Organisationsdynamik	none	unknown			
 2627-5848	Research in Film and History	none	no_apc			
-2627-6046	Springer graduate texts in philosophy.	none	unknown			
-2627-6267	Forschungen zur Europäischen Integration	none	unknown			
 2627-7255	Zeitschrift für Didaktik der Biologie (ZDB) - Biologie Lehren und Lernen	none	no_apc			
-2627-7425	Studien zur inneren Sicherheit	none	unknown			
-2627-7476	Interkulturelle Studien	none	unknown			
-2627-7603	Marktorientiertes Management	none	unknown			
-2627-8456	Schriftenreihe des Instituts für Marktorientierte Unternehmensführung (IMU), Universität Mannheim	none	unknown			
-2627-8545	Veröffentlichungen der Sektion Religionssoziologie der Deutschen Gesellschaft für Soziologie	none	unknown			
-2628-0078	Studientexte zur Soziologie	none	unknown			
-2628-1007	Schriftenreihe der HHL Leipzig Graduate School of Management	none	unknown			
 2628-166X	NIM Marketing Intelligence Review	none	no_apc			
 2628-3719	Geochronology	none	list_price	1600	EUR	
 2628-3735	Geochronology Discussions	none	unknown			
 2628-4553	Praxis Handreha	none	unknown			
 2628-491X	Advances in Laboratory Medicine / Avances en Medicina de Laboratorio	none	no_apc			
 2628-5096	Pharmaceutical Fronts	none	no_apc			
-2628-5347	Unternehmensführung & Controlling	none	unknown			
-2628-5428	Organisation und Gesellschaft	none	unknown			
 2628-5452	Analytical Science Advances	covered	covered			
 2628-6033	Hands on - Manuelle und Physikalische Therapien in der Tiermedizin	none	unknown			
-2628-7374	Fokus Dienstleistungsmarketing	none	unknown			
-2628-7501	Gesellschaftstheorien und Gender	none	unknown			
 2628-7595	Notaufnahme up2date	none	unknown			
-2628-815X	Critical and applied approaches in sexuality, gender and identity.	none	unknown			
-2628-8176	Sexual crime.	none	unknown			
 2628-9113	Dastavezi	none	no_apc			
 2628-9725	Chemistry - Methods	covered	covered			
-2629-1649	Soziologie des Wertens und Bewertens	none	unknown			
-2629-2343	Encyclopedia of complexity and systems science series	none	unknown			
-2629-2386	Encyclopedia of sustainability science and technology series	none	unknown			
-2629-2408	Wellbeing in politics and policy.	none	unknown			
-2629-2416	Soziologie der Konventionen	none	unknown			
 2629-2742	Analysis & Sensing	covered	covered			
 2629-5598	Die Materialwerkstatt	none	no_apc			
 2629-5628	PraxisForschungLehrer*innenBildung. Zeitschrift für Schul- und Professionsentwicklung.	none	no_apc			
@@ -44859,7 +44747,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2633-5409	Materials Advances	none	list_price	2100	GBP	
 2633-5565	Journal of Multimorbidity and Comorbidity	covered	covered			
 2633-5603	ADCES in Practice	covered	covered			
-2633-5891	New geographies of Europe	none	unknown			
 2633-6596	Journal of Intelligent Manufacturing and Special Equipment	none	no_apc			
 2633-6685	FEMS Microbes	covered	covered			
 2633-6693	microLife	covered	covered			
@@ -44904,14 +44791,10 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2634-4580	International Journal of Digital Health	none	unknown			
 2634-4602	Environmental Data Science	covered	covered			
 2634-4610	International Journal of English for Academic Purposes Research and Practice	none	no_apc			
-2634-4793	Endocrine Oncology	none	no_apc			
+2634-4793	Endocrine Oncology	none	list_price	2000	GBP	
 2634-5161	Foregut The Journal of the American Foregut Society	covered	covered			
 2634-5277	The International Journal of Young Adult Literature	none	no_apc			
 2634-5293	IJQHC Communications	covered	covered			
-2634-5447	Asia today	none	unknown			
-2634-5870	Contemporary performance interactions	none	unknown			
-2634-6079	New approaches to religion and power	none	unknown			
-2634-663X	Radical theologies and philosophies	none	unknown			
 2634-730X	Earth Science Systems and Society	covered	covered			
 2634-7555	Contemporary Challenges The Global Crime Justice and Security Journal	none	no_apc			
 2634-8233	Marx House Bulletin	none	unknown			
@@ -44929,7 +44812,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2635-0270	Organizational Cybersecurity Journal Practice Process and People	none	no_apc			
 2635-098X	Digital Discovery	none	list_price	2100	GBP	
 2635-0998	Sensors & Diagnostics	none	list_price	2100	GBP	
-2635-1226	Contemporary China studies	none	unknown			
 2635-1498	Coordination chemistry fundamentals series	none	unknown			
 2635-1676	Nanobiotechnology Reports	none	unknown			
 2635-1692	Journal of Business and Socio-economic Development	none	no_apc			
@@ -44961,7 +44843,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2636-3860	مجلة نظریات وتطبیقات التربیة البدنیه وعلوم الریاضة	none	list_price	250	USD	
 2636-3925	Journal of Theories and Applications of Physical Education Sport Sciences	none	no_apc			
 2636-3992	Evidence-Based Nursing Research	none	list_price	140	USD	
-2636-4093	Journal of Medical and Life Science	none	list_price	60	USD	
+2636-4093	Journal of Medical and Life Science	none	list_price	500	USD	
 2636-4115	المجلة الدولية للتراث والسياحة والضيافة	none	list_price	250	USD	
 2636-4174	International Journal of Medical Arts	none	list_price	150	USD	
 2636-4239	Transcultural Journal of Humanities and Social Sciences/Transcultural Journal of Humanities and Social Sciences	none	list_price	150	USD	
@@ -45399,8 +45281,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2661-8001	npj Urban Sustainability	discount	discount	1522	GBP	
 2661-801X	BMC Chemistry	discount	discount	2032	GBP	
 2661-8028	Tungsten	covered	covered			
-2661-8044	Philosophische Grundlagen der Soziologie	none	unknown			
-2661-8311	Vital Turn: Leib, Körper, Emotionen	none	unknown			
 2661-863X	Mediterranean Geoscience Reviews	covered	covered			
 2661-8737	Urologie in der Praxis	covered	covered			
 2661-8834	Yearbook of sustainable smart mining and energy	none	unknown			
@@ -45414,11 +45294,8 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2662-1363	Satellite Navigation	discount	no_apc			
 2662-1371	Journal of Science in Sport and Exercise	covered	covered			
 2662-138X	Nature Reviews Earth & Environment	none	unknown			
-2662-1436	Martial studies	none	unknown			
 2662-1495	Bulletin of Atmospheric Science and Technology	covered	covered			
 2662-1517	Journal of Policy Practice and Research	covered	covered			
-2662-1568	Innovativ und kompakt - gesellschaftliche Herausforderungen der Gegenwart	none	unknown			
-2662-1622	Energie- und Mobilitätssysteme der Zukunft	none	unknown			
 2662-1738	aBIOTECH	none	list_price	2190	USD	
 2662-1746	Marine Life Science & Technology	covered	covered			
 2662-1754	InFo Hämatologie + Onkologie	none	unknown			
@@ -45427,7 +45304,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2662-2041	Affective Science	covered	covered			
 2662-2203	The Cardiothoracic Surgeon	discount	no_apc			
 2662-2211	Implementation Science Communications	discount	discount	1522	GBP	
-2662-2262	Sport - Gesellschaft - Kultur	none	unknown			
 2662-2289	Soil Ecology Letters	covered	covered			
 2662-2300	Disciplinary and Interdisciplinary Science Education Research	discount	no_apc			
 2662-2416	Adversity and Resilience Science	covered	covered			
@@ -45435,73 +45311,44 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2662-253X	Plant Physiology Reports	covered	covered			
 2662-2556	Operations Research Forum	covered	covered			
 2662-2645	Journal of Health Service Psychology	covered	covered			
-2662-2785	Palgrave Critical Perspectives on Schooling, Teachers and Teaching.	none	unknown			
 2662-2963	Partial Differential Equations and Applications	covered	covered			
 2662-298X	Journal of Spatial Econometrics	none	list_price	2780	USD	
-2662-3005	SpringerBriefs in history of computing	none	unknown			
 2662-3323	Italian Journal of Marketing	covered	covered			
-2662-3587	Depression and personality	none	unknown			
 2662-4028	Knie Journal	covered	covered			
 2662-4044	CABI Agriculture and Bioscience	discount	discount	1275	GBP	
 2662-4079	Current Tissue Microenvironment Reports	covered	covered			
 2662-4087	Current Robotics Reports	none	list_price	3090	USD	
 2662-4435	Communications Earth & Environment	discount	discount	2456	GBP	
 2662-4443	Communications Materials	discount	discount	2372	GBP	
-2662-4516	Informed decisionmaking for sustainability	none	unknown			
-2662-4559	Marine algal flora of China	none	unknown			
-2662-4613	Population, regional development and transport	none	unknown			
-2662-463X	Praxiswissen Orthopädie Unfallchirurgie	none	unknown			
 2662-4702	Journal of the Korean Ceramic Society	none	unknown			
 2662-4729	Physical and Engineering Sciences in Medicine	covered	covered			
 2662-4745	Railway Engineering Science	discount	no_apc			
 2662-4966	Microplastics and Nanoplastics	discount	discount	926	GBP	
-2662-5229	Forum Gesundheitsmanagement	none	unknown			
-2662-5288	Microbial zoonoses	none	unknown			
-2662-5385	Therapie der Krankheiten im Kindes- und Jugendalter	none	unknown			
 2662-5407	Advances in Bridge Engineering	discount	no_apc			
 2662-5415	Transactions of Indian National Academy of Engineering	covered	covered			
-2662-5660	Disaster risk, resilience, reconstruction and recovery	none	unknown			
-2662-5792	Ethik - Mensch - Technik	none	unknown			
 2662-6136	Review of Evolutionary Political Economy	covered	covered			
-2662-6195	Archival Insights into the Evolution of Economics	none	unknown			
 2662-6721	Recht Innovativ	none	unknown			
 2662-673X	Ornithology Research	covered	covered			
-2662-6845	Cereals, pulses and oilseeds	none	unknown			
-2662-6888	Methodenintegrative Sozialforschung	none	unknown			
-2662-6926	Springer tracts in human-centered computing	none	unknown			
 2662-7000	Zorgvisie tech	none	unknown			
 2662-7140	Schweizer Gastroenterologie	covered	covered			
 2662-7493	Nachhaltige Industrie	none	unknown			
-2662-7574	Monographs in the psychology of education	none	unknown			
 2662-7655	Systems Microbiology and Biomanufacturing	covered	covered			
 2662-7671	BMC Complementary Medicine and Therapies	discount	discount	2032	GBP	
-2662-7728	Digitale Linguistik	none	unknown			
-2662-7841	Canon and world literature	none	unknown			
-2662-7868	China connections	none	unknown			
 2662-8449	Nature Reviews Methods Primers	none	unknown			
 2662-8457	Nature Computational Science	covered	covered			
 2662-8465	Nature Aging	covered	covered			
 2662-8473	Current Food Science and Technology Reports	covered	covered			
-2662-8546	International Marketing and Management Research	none	unknown			
-2662-8600	Produktionskulturen der Medien	none	unknown			
-2662-8627	Subjektivierung und Gesellschaft	none	unknown			
 2662-8643	eLight	discount	discount	1522	GBP	
 2662-8651	Molecular Biomedicine	discount	discount	1862	GBP	
 2662-9275	Global Implementation Research and Applications	covered	covered			
 2662-9283	SN Social Sciences	covered	covered			
-2662-9321	FBL Klein-Vogelbach	none	unknown			
 2662-9380	Canine Medicine and Genetics	discount	discount	1266	GBP	
 2662-9399	SN Business & Economics	covered	covered			
-2662-9542	Sportpraxis	none	unknown			
-2662-9569	What radiology residents need to know	none	unknown			
-2662-9585	Demografie und Wirtschaft	none	unknown			
 2662-9720	International Cybersecurity Law Review	covered	covered			
 2662-9747	Current Microscopy Reports	none	list_price	3260	USD	
-2662-9771	Frontiers in economic history	none	unknown			
-2662-9852	Relational economics and organization governance	none	unknown			
 2662-9968	International Criminology	covered	covered			
 2662-9984	Discover Sustainability	discount	discount	1096	GBP	
-2663-0176	Herald of Advanced Information Technology	none	list_price	50	EUR	
+2663-0176	Herald of Advanced Information Technology	none	list_price	75	EUR	
 2663-0265	Філософія та політологія в контексті сучасної культури	none	list_price	1000	UAH	
 2663-029X	АRS LINGUODIDACTICAE	none	no_apc			
 2663-0338	Infusion & Chemotherapy	none	no_apc			
@@ -45548,7 +45395,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2664-2891	Revista científica ciencias de la salud	none	no_apc			
 2664-3022	Ayika.	none	list_price	7300	ZAR	
 2664-3278	Current Challenges in Thoracic Surgery	none	unknown			
-2664-3286	Urban Governance	discount	discount	1275	USD	
+2664-3286	Urban Governance	discount	discount	1200	USD	
 2664-3294	New Techno Humanities	discount	discount	1190	USD	
 2664-3588	International Journal of Management & Entrepreneurship Research	none	unknown			
 2664-3804	Journal of Educational Research on Children, Parents & Teachers	none	list_price	50	USD	
@@ -45764,7 +45611,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2666-7592	Energy Geoscience	discount	discount	850	USD	
 2666-7649	Data Science and Management	none	no_apc			
 2666-7657	Environmental Advances	discount	discount	1998	USD	
-2666-769X	Orthoplastic Surgery	discount	discount	1445	USD	
+2666-769X	Orthoplastic Surgery	none	list_price	1700	USD	
 2666-7703	European Journal for the History of Medicine and Health	covered	covered			
 2666-7762	The Lancet Regional Health - Europe	discount	discount	4930	USD	
 2666-7797	Current Cosmetic Science	covered	covered_conditional			
@@ -45870,7 +45717,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2667-145X	Journal of Mass Spectrometry and Advances in the Clinical Lab	discount	no_apc			
 2667-1476	Advances in Oral and Maxillofacial Surgery	discount	discount	1402	USD	
 2667-1603	BBA Advances	discount	discount	2388	USD	
-2667-1646	Gynecology and Obstetrics Clinical Medicine	discount	no_apc			
+2667-1646	Gynecology and Obstetrics Clinical Medicine	none	no_apc			
 2667-1743	Biological Psychiatry Global Open Science	discount	discount	3145	USD	
 2667-193X	The Lancet Regional Health - Americas	discount	discount	4930	USD	
 2667-2375	Cell Reports Methods	discount	discount	4224	USD	
@@ -46477,11 +46324,13 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2687-4830	Uluslararası Müze Eğitimi Dergisi	none	no_apc			
 2687-4997	Turkish Journal of Remote Sensing	none	no_apc			
 2687-5063	Necmettin Erbakan Universitesi Siyasal Bilgiler Fakultesi Dergisi	none	no_apc			
+2687-5357	Dokuz Eylül Üniversitesi Güzel Sanatlar Fakültesi Dergisi	none	no_apc			
 2687-5373	IDA: International Design and Art Journal	none	no_apc			
 2687-5381	Focus on ELT Journal	none	no_apc			
 2687-5535	Necmettin Erbakan Universitesi Dis Hekimligi Dergisi (NEU Dent J) Necmettin Erbakan	none	no_apc			
 2687-5616	İslam Tetkikleri Dergisi / Journal of Islamic Review	none	no_apc			
 2687-5764	Nitel Sosyal Bilimler	none	no_apc			
+2687-5810	Akademik Siyer Dergisi	none	no_apc			
 2687-6078	Sakarya Üniversitesi Holistik Sağlık Dergisi	none	no_apc			
 2687-6132	GLOBAL PERSPECTIVES ON JAPAN	none	no_apc			
 2687-7295	ES Food & Agroforestry	none	list_price	2000	USD	
@@ -46491,7 +46340,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2687-8941	JCO Global Oncology	none	list_price	2472	USD	
 2687-9735	IEEE Journal of Emerging and Selected Topics in Industrial Electronics	none	list_price	2645	USD	
 2688-0261	Journal of Participatory Research Methods	none	no_apc			
-2688-1152	Journal of the American College of Emergency Physicians Open	none	list_price	2600	USD	
+2688-1152	Journal of the American College of Emergency Physicians Open	discount	discount	2210	USD	
 2688-1527	JCO Oncology Practice	none	unknown			
 2688-187X	Parks Stewardship Forum	none	no_apc			
 2688-2663	MedComm	covered	covered			
@@ -46744,8 +46593,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2701-9233	مجلة مؤشر للدراسات الاستطلاعية	none	no_apc			
 2701-939X	Communications in development and assembling of textile products	none	no_apc			
 2701-9624	ZRex – Zeitschrift für Rechtsextremismusforschung	none	no_apc			
-2702-1548	Beiträge zur Teilhabeforschung	none	unknown			
-2702-2145	Schriften zu Wirtschaftsprüfung, Steuerlehre und Controlling	none	unknown			
 2702-2153	OP-Management up2date	none	unknown			
 2702-2277	Journal of Chinese Film Studies	covered	covered			
 2702-3648	Journal of Osteopathic Medicine	none	list_price	0	EUR	
@@ -46764,7 +46611,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2704-2081	Annals of representation theory	none	no_apc			
 2704-3541	Annals of tropical research/Annals of tropical research (Visayas State University-Online)	none	no_apc			
 2704-6222	Italian Journal of Prevention Diagnostic and Therapeutic Medicine	none	no_apc			
-2704-6230	Atti	none	unknown			
 2704-7318	Rivista Italiana di Informatica e Diritto	none	no_apc			
 2704-8128	Italiano a scuola	none	no_apc			
 2704-8217	Didattica della storia – Journal of Research and Didactics of History	none	no_apc			
@@ -46951,8 +46797,8 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2711-0931	Revista Colombiana de Ciencias Administrativas	none	no_apc			
 2711-4627	ParadigmPlus	none	no_apc			
 2712-0074	BIO Integration	none	no_apc			
-2712-0554	Heritage and Sustainable Development	none	no_apc			
-2712-0562	Sustainable Engineering and Innovation	none	list_price	1200	EUR	
+2712-0554	Heritage and Sustainable Development	none	unknown			
+2712-0562	Sustainable Engineering and Innovation	none	unknown			
 2712-1259	СИНЕЗА	none	no_apc			
 2712-1267	Journal of Chemists Technologists and Environmentalists	none	no_apc			
 2712-7435	Journal of Applied Economic Research	none	no_apc			
@@ -47094,7 +46940,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2717-8943	Ecocene Cappadocia Journal of Environmental Humanities Cappadocia University	none	no_apc			
 2717-8951	Journal of Applied Tourism Research	none	no_apc			
 2717-9443	Forbes Journal of Medicine	none	no_apc			
-2717-9508	ROL Spor Bilimleri Dergisi	none	list_price	250	USD	
 2717-9540	Karya Journal of Health Science	none	unknown			
 2717-9974	Danisname Beşeri ve Sosyal Bilimler Dergisi	none	no_apc			
 2718-0085	Trends in Pediatrics	none	list_price	250	USD	
@@ -47324,110 +47169,58 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2730-5392	AI in Civil Engineering	discount	no_apc			
 2730-5406	The Journal of East Asian Philosophy	covered	covered			
 2730-5422	Fixed Point Theory and Algorithms for Sciences and Engineering	discount	discount	1012	GBP	
-2730-5430	Blue Carbon Ecosystems for Sustainable Development.	none	unknown			
-2730-5570	Spatial demography book series	none	unknown			
-2730-5678	Progress in Sleep Research	none	unknown			
 2730-5716	Sampling Theory Signal Processing and Data Analysis	covered	covered			
 2730-5732	cultura & psyché	covered	covered			
-2730-5791	Juridicum - Schriften zum Bürgerlichen Recht	none	unknown			
 2730-583X	Phenomics	covered	covered			
 2730-5937	Biomedical Engineering Education	covered	covered			
 2730-5953	AI and Ethics	covered	covered			
 2730-597X	Circular Economy and Sustainability	covered	covered			
 2730-6011	Discover Oncology	discount	discount	1436	GBP	
-2730-6054	Historische Resilienz-Forschung	none	unknown			
 2730-6151	ISME Communications	covered	covered			
 2730-616X	Autonomous Intelligent Systems	discount	no_apc			
 2730-6275	Biopharma Dealmakers	none	unknown			
 2730-6291	Global Public Policy and Governance	covered	covered			
-2730-6399	Neue Romantikforschung	none	unknown			
 2730-647X	Discover Water	discount	discount	1012	GBP	
-2730-6542	Frontiers in ecoacoustics	none	unknown			
 2730-664X	Communications Medicine	discount	discount	2422	GBP	
-2730-6658	Angewandte Wirtschaftsinformatik und angewandte Informatik lernen	none	unknown			
 2730-6690	Electrischer Prometheus	none	unknown			
-2730-6712	Nutritional neurosciences	none	unknown			
-2730-6755	Plant life and environment dynamics	none	unknown			
 2730-6844	BMC Genomic Data	discount	discount	1266	GBP	
 2730-6852	Computational Urban Science	discount	discount	1054	GBP	
-2730-6992	The city project	none	unknown			
 2730-7034	Epigenetics Communications	discount	discount	926	GBP	
-2730-7069	Interdisciplinary biotechnological advances	none	unknown			
-2730-7085	Literatur und Recht	none	unknown			
-2730-714X	Science meets practice	none	unknown			
 2730-7182	BMC Ecology and Evolution	discount	discount	1946	GBP	
 2730-7190	Biophysical Economics and Sustainability	none	list_price	3990	USD	
 2730-7212	Forum Kinder- und Jugendsport	none	list_price	2290	USD	
 2730-7239	Discover Internet of Things	discount	discount	1012	GBP	
 2730-7247	Hebammen Wissen	none	unknown			
-2730-7301	Essays zur Gegenwartsästhetik	none	unknown			
-2730-7565	Practical wisdom for sustainable organizations	none	unknown			
-2730-7603	Crossing Cultures: Liberal Learning for a World in Flux	none	unknown			
-2730-7646	Maarif global education series	none	unknown			
 2730-7700	Discover Chemical Engineering	discount	discount	842	GBP	
 2730-7719	Discover Energy	discount	discount	1012	GBP	
 2730-7727	Discover Materials	discount	discount	1096	GBP	
 2730-7794	Advances in Computational Intelligence	covered	covered			
-2730-7816	Global childhoods in the Asia-Pacific	none	unknown			
 2730-7999	Nature Italy	none	unknown			
-2730-9002	Hydroscience and engineering	none	unknown			
-2730-9029	Microfluidics and Nanophotonics	none	unknown			
-2730-9282	Palgrave studies in globalization, culture and society	none	unknown			
 2730-9401	Molecular Horticulture	discount	discount	1606	GBP	
-2730-9436	Cyberkriminologie - Theorien, Methoden, Erscheinungsformen	none	unknown			
-2730-9452	Europe-Asia connectivity	none	unknown			
-2730-9495	Kritische Erziehungs- und Bildungswissenschaft	none	unknown			
-2730-9592	Studien zur Geschichte der Naturwissenschaft und Technik	none	unknown			
 2730-9657	La Matematica	covered	covered			
-2730-9665	AdminiStudies. Formen und Medien der Verwaltung	none	unknown			
 2730-9827	Research in Health Services & Regions	discount	discount	1352	GBP	
 2730-9835	maschinenbau	none	unknown			
 2730-9878	Nature Africa	none	unknown			
 2730-9886	Architecture Structures and Construction	covered	covered			
 2730-9967	Graphene and 2D Materials Technologies	none	list_price	2890	USD	
-2731-0043	Blickpunkt Gesellschaft	none	unknown			
-2731-0124	Springer series in public health and health policy ethics	none	unknown			
-2731-0205	Environmental humanities	none	unknown			
-2731-0264	Sprache und Wirtschaft	none	unknown			
-2731-0426	Sustainable materials and technology	none	unknown			
 2731-0442	Animal Diseases	discount	no_apc			
 2731-0450	Stress Biology	discount	no_apc			
 2731-0469	Discover Social Science and Health	discount	discount	1096	GBP	
 2731-0574	Nature Reviews Psychology	none	unknown			
 2731-0582	Nature Synthesis	covered	covered			
 2731-0590	Nature Cardiovascular Research	covered	covered			
-2731-068X	Springer handbooks in languages and linguistics.	none	unknown			
-2731-0787	Palgrave studies in educational philosophy and theory.	none	unknown			
 2731-0809	Discover Artificial Intelligence	discount	discount	1012	GBP	
-2731-0817	Militär und Sozialwissenschaften	none	unknown			
-2731-0833	State Governance	none	unknown			
 2731-085X	Journal of Rare Diseases	discount	no_apc			
 2731-0868	Current Medicine	none	list_price	1570	USD	
-2731-0892	Edition digital science	none	unknown			
-2731-0930	Educational research in China	none	unknown			
-2731-3069	Palgrave studies in populisms	none	unknown			
-2731-3123	Studien zum nachhaltigen Bauen und Wirtschaften	none	unknown			
 2731-3263	Climate Action	none	list_price	1290	USD	
-2731-3271	Ecocriticism	none	unknown			
 2731-3395	Communications Engineering	discount	discount	1402	GBP	
 2731-3425	Green Technology Resilience and Sustainability	none	list_price	1390	USD	
 2731-3433	In vitro models	covered	covered			
-2731-3514	Astrophysik aktuell	none	unknown			
-2731-3557	Masterclass.	none	unknown			
-2731-359X	Süßwasserfauna von Mitteleuropa.	none	unknown			
 2731-3654	Biotechnology for Biofuels and Bioproducts	discount	discount	1862	GBP	
 2731-3786	Journal of Anesthesia Analgesia and Critical Care	discount	discount	1224	GBP	
-2731-3824	Mathematics study resources	none	unknown			
-2731-3905	Schriften zur Kritischen Lebenskunst	none	unknown			
 2731-3948	Carbon Neutrality	discount	no_apc			
-2731-3956	Edition Kasuistik	none	unknown			
 2731-3972	Anästhesie Nachrichten	covered	covered			
 2731-3980	Anthropocene Science	covered	covered			
-2731-4049	Engineering optimization	none	unknown			
-2731-412X	Palgrave critical studies in human rights and criminology	none	unknown			
-2731-4146	Politische Ethnographie	none	unknown			
-2731-4162	Responsible innovation in industry	none	unknown			
-2731-4200	Springer tracts in electrical and electronics engineering	none	unknown			
 2731-4235	Advances in Continuous and Discrete Models	none	list_price	1890	USD	
 2731-4243	npj Biodiversity	discount	discount	1266	GBP	
 2731-4251	npj Mental Health Research	discount	discount	842	GBP	
@@ -47440,62 +47233,32 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2731-4529	Holistic Integrative Oncology	discount	no_apc			
 2731-4537	Discover Psychology	discount	discount	1096	GBP	
 2731-4545	Discover Epidemics	none	list_price	1390	USD	
-2731-4561	Interdisciplinary cancer research	none	unknown			
 2731-4588	Global Surgical Education - Journal of the Association for Surgical Education	covered	covered			
 2731-4596	Journal of Electric Propulsion	none	list_price	1490	USD	
 2731-4642	Asian Journal of Philosophy	covered	covered			
 2731-4650	Digital Society	covered	covered			
-2731-4693	Neue Soziologische Theorie	none	unknown			
-2731-4731	Magdeburger Forschungen zu Bildungs-, Kultur- und Sozialwissenschaften	none	unknown			
-2731-4774	Energie aus Biomasse	none	unknown			
 2731-4790	Emergency Cancer Care	none	list_price	1590	USD	
 2731-4812	Biomedical Materials & Devices	covered	covered			
-2731-4855	Emerging trends in mechatronics	none	unknown			
-2731-4871	Ethnologie als Praxis	none	unknown			
-2731-4936	Series on grey system	none	unknown			
-2731-4952	Beratung im Fokus	none	unknown			
-2731-5088	Performance studies & cultural discourse in South Asia	none	unknown			
-2731-5142	KIAS Springer Series in Mathematics	none	unknown			
-2731-5169	Satoyama initiative thematic review	none	unknown			
-2731-5347	Topics in Geriatric Care.	none	unknown			
-2731-5460	Human intelligence	none	unknown			
-2731-5487	Studien zur Philosophie des 20. und 21. Jahrhunderts	none	unknown			
 2731-5525	Discover Education	discount	discount	842	GBP	
 2731-5533	Journal of Prevention	covered	covered			
-2731-5738	Megatrends und Transformations-Management	none	unknown			
-2731-5797	Neglected voices from the past.	none	unknown			
 2731-5819	High Entropy Alloys & Materials	covered	covered			
 2731-5835	Asian Review of Political Economy	discount	no_apc			
 2731-5843	Management System Engineering	discount	no_apc			
-2731-5924	Poverty-alleviation and social work in China	none	unknown			
-2731-5940	Interests politics series	none	unknown			
-2731-5967	Optical wireless communication theory and technology	none	unknown			
-2731-5983	Advanced and intelligent manufacturing in China	none	unknown			
-2731-6009	Advances in optics and optoelectronics	none	unknown			
-2731-6041	Just Transitions	none	unknown			
 2731-6068	npj Aging	none	list_price	3690	USD	
 2731-6076	Nature Mental Health	covered	covered			
 2731-6084	Nature Water	covered	covered			
 2731-6092	Nature Reviews Bioengineering	none	unknown			
 2731-6106	Quantum Frontiers	discount	no_apc			
-2731-6114	Additive manufacturing technology	none	unknown			
-2731-6130	Biomedical visualization	none	unknown			
 2731-6173	Nature Webcasts.	none	unknown			
-2731-6181	Internationale Berufsbildungsforschung	none	unknown			
 2731-6203	General Thoracic and Cardiovascular Surgery Cases	none	list_price	2290	USD	
-2731-6238	Artificial intelligence and the rule of law	none	unknown			
 2731-6319	Low-carbon Materials and Green Construction	discount	no_apc			
-2731-6327	AI for risks	none	unknown			
-2731-6483	Urban sustainability	none	unknown			
 2731-6505	Graphene and 2D Materials	covered	covered			
-2731-6548	Geoparks	none	unknown			
 2731-6564	Discover Mechanical Engineering	discount	discount	842	GBP	
 2731-6661	Frontiers of Urban and Rural Planning	discount	no_apc			
 2731-667X	Industrial Artificial Intelligence	discount	discount	1096	GBP	
 2731-6726	Architectural Intelligence	discount	no_apc			
 2731-684X	BMC Digital Health	discount	discount	1266	GBP	
 2731-6858	Die Anaesthesiologie	covered	covered			
-2731-6890	Springer proceedings in political science and international relations	none	unknown			
 2731-6955	Discover Data	discount	discount	842	GBP	
 2731-6963	Urban Informatics	discount	no_apc			
 2731-6971	Die Chirurgie	covered	covered			
@@ -47512,84 +47275,38 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2731-7188	Die Pathologie	covered	covered			
 2731-720X	Die Ophthalmologie	covered	covered			
 2731-7226	Die Onkologie	covered	covered			
-2731-7242	Asian Perspectives on Public Health.	none	unknown			
-2731-734X	Springer Series in Astrophysics and Cosmology	none	unknown			
 2731-7404	Zeitschrift für Pneumologie	covered	covered			
 2731-7447	Die Diabetologie	covered	covered			
 2731-7463	Die Nephrologie	covered	covered			
 2731-748X	Die MKG-Chirurgie	covered	covered			
 2731-7501	Discover Health Systems	discount	discount	842	GBP	
-2731-7536	Global foreign policy studies.	none	unknown			
-2731-7552	Global Vietnam	none	unknown			
-2731-7579	Spatial demography and population governance.	none	unknown			
-2731-7595	SpringerBriefs on PDEs and Data Science	none	unknown			
-2731-7617	The language of politics.	none	unknown			
-2731-7633	The University of Tokyo Studies on Asia.	none	unknown			
-2731-7676	Natural Orifice Specimen Extraction Surgery (NOSES) for Colorectal Cancer	none	unknown			
 2731-7692	Deutsche Dermatologie	none	unknown			
-2731-7714	Future education and learning spaces	none	unknown			
-2731-7730	Innovative Medical Devices.	none	unknown			
-2731-7773	City development	none	unknown			
-2731-7811	Risk, reliability and safety engineering	none	unknown			
 2731-7838	Surface Science and Technology	none	list_price	0	USD	
-2731-7986	Modern Antenna	none	unknown			
-2731-8001	Catholic education globally	none	unknown			
-2731-8044	International law in Asia	none	unknown			
 2731-8087	Smart Grids and Sustainable Energy	covered	covered			
 2731-8095	Iranian Journal of Science	covered	covered			
 2731-8117	Discover Analytics	discount	discount	842	GBP	
-2731-8125	Frontiers of artificial intelligence, ethics and multidisciplinary applications.	none	unknown			
-2731-8141	Handbook of the Mammals of Middle and South America.	none	unknown			
 2731-8168	DNP – Die Neurologie & Psychiatrie	none	unknown			
-2731-8222	Waste as a resource	none	unknown			
-2731-8249	Military Behavioral Health Series.	none	unknown			
-2731-8281	Colloquium metaphysicum	none	unknown			
-2731-832X	Deltas of the world	none	unknown			
-2731-8362	Literatur und Gesellschaft. Literatursoziologische Studien	none	unknown			
 2731-8389	Anesthesiology and Perioperative Science	discount	no_apc			
 2731-8397	High Temperature Corrosion of Materials	covered	covered			
 2731-8710	Med-X	none	list_price	0	USD	
-2731-8729	Springer Series in Policing.	none	unknown			
 2731-8745	npj Antimicrobials and Resistance	discount	discount	1946	GBP	
 2731-8753	npj Complexity	discount	discount	1692	GBP	
-2731-8869	Indo-Pacific focus.	none	unknown			
-2731-8907	Reports of China's Basic Research	none	unknown			
-2731-894X	Springer studies on populism, identity politics and social justice	none	unknown			
-2731-8982	Copernicus books	none	unknown			
 2731-9008	Visual Intelligence	discount	no_apc			
 2731-9016	Die junge Zahnmedizin	none	unknown			
 2731-9032	Smart Construction and Sustainable Cities	discount	no_apc			
-2731-9067	Key topics in behavioral sciences	none	unknown			
-2731-9083	Sustainable Development Goals (SDG) - Umsetzung in Praxis, Lehre und Entscheidungsprozessen	none	unknown			
-2731-9105	Water Informatics for Water Resource Management.	none	unknown			
 2731-9121	Communications Psychology	discount	discount	1232	GBP	
 2731-913X	BMC Global and Public Health	discount	discount	1658	GBP	
-2731-9180	Tissue repair and reconstruction	none	unknown			
 2731-9202	npj Sustainable Agriculture	discount	discount	1522	GBP	
 2731-9229	Discover Nano	discount	discount	1352	GBP	
 2731-9237	Sustainable Energy Research	discount	discount	1054	GBP	
 2731-9245	Food Safety and Risk	discount	discount	1606	GBP	
-2731-9253	Applied Intelligence and Informatics.	none	unknown			
-2731-9296	New Perspectives in Behavioral & Health Sciences	none	unknown			
-2731-9318	University texts in the mathematical sciences.	none	unknown			
-2731-9334	Taiwan and world affairs	none	unknown			
 2731-9377	BJC Reports	discount	discount	1692	GBP	
 2731-9423	Digital Economy and Sustainable Development	discount	no_apc			
 2731-9431	Discover Environment	discount	discount	842	GBP	
 2731-944X	Intensive Care Medicine – Paediatric and Neonatal	none	list_price	2090	USD	
-2731-9458	Designforschung - Designwissenschaft - Designtheorie	none	unknown			
 2731-9598	Discover Agriculture	discount	discount	842	GBP	
-2731-9660	SpringerBriefs in Advancing Social Work and Social Work Education.	none	unknown			
 2731-9687	Discover Global Society	discount	discount	842	GBP	
-2731-9695	Biomedical materials for multi-functional applications	none	unknown			
-2731-9717	Deutschdidaktik	none	unknown			
-2731-975X	Palgrave Studies in Sustainable Futures.	none	unknown			
 2731-9814	npj Climate Action	discount	discount	842	GBP	
-2731-9849	Globale Ziele für nachhaltige Entwicklung.	none	unknown			
-2731-9881	Neopragmatic horizontal geographies	none	unknown			
-2731-9903	Climate Change and Energy Transition.	none	unknown			
-2731-992X	Digital Privacy and Security	none	unknown			
-2731-9962	The Uniqueness of Chinese Civilization in World History	none	unknown			
 2731-9970	One Health Advances	discount	no_apc			
 2731-9989	Urban Lifeline	discount	no_apc			
 2731-9997	Nature Cities	covered	covered			
@@ -47740,6 +47457,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2746-0401	REACTOR Journal of Research On Chemistry And Engineering	none	no_apc			
 2746-0738	Journal of Education Research	none	unknown			
 2746-0797	Zuriah Jurnal Pendidikan Anak Usia Dini	none	no_apc			
+2746-1297	Jurnal Ilmu Administrasi Bisnis	none	unknown			
 2746-1467	Journal of Education and Teaching (JET)	none	list_price	300000	IDR	
 2746-1513	Journal of Advanced Guidance and Counseling	none	no_apc			
 2746-153X	QULUBANA Jurnal Manajemen Dakwah	none	no_apc			
@@ -47766,7 +47484,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2747-2167	Jurnal Research Ilmu Pertanian.	none	unknown			
 2747-223X	SIYAR Journal	none	list_price	800000	IDR	
 2747-2248	Jurnal Politique	none	list_price	200000	IDR	
-2747-4046	Commercial vehicle technology	none	unknown			
 2747-4410	Heilpflanzen	none	unknown			
 2747-5085	Dimensions Journal of Architectural Knowledge	none	no_apc			
 2747-5174	Morals & Machines	none	unknown			
@@ -47777,9 +47494,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2747-7487	Chinese Journal of Slavic Studies	none	list_price	0	EUR	
 2747-7495	Interkulturelles Forum der deutsch-chinesischen Kommunikation	none	no_apc			
 2747-9080	Memoirs of the European Mathematical Society	none	no_apc			
-2748-288X	Zürcher Begegnungen	none	unknown			
 2748-3479	Journal of China Computer-Assisted Language Learning	none	no_apc			
-2748-4130	Media - Literaturwissenschaftliche Forschungen	none	unknown			
 2748-5625	Weizenbaum Journal of the Digital Society	none	no_apc			
 2748-6419	Advances in Ancient, Biblical, and Near Eastern Research	none	no_apc			
 2748-8829	TH Wildau Engineering and Natural Sciences Proceedings	none	no_apc			
@@ -47818,7 +47533,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2751-4722	Pylon	none	no_apc			
 2751-4765	ChemistryEurope	covered	covered			
 2751-4838	TheoretiCS	diamond	diamond			
-2751-7357	Edition eGov-Campus	none	unknown			
 2751-7446	BMEMat	covered	covered			
 2751-837X	Jahrbuch des Stiftes Klosterneuburg	none	unknown			
 2751-9139	Nephrologie aktuell	none	unknown			
@@ -47835,7 +47549,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2752-3543	Emerging Media	covered	covered			
 2752-3810	Interpreting and Society	covered	covered			
 2752-4191	European Heart Journal Open	covered	covered			
-2752-4310	Palgrave Macmillan studies on human rights in Asia	none	unknown			
 2752-5074	Oxford Open Economics	covered	covered			
 2752-5082	Oxford Open Energy	covered	covered			
 2752-5295	Environmental Research Climate	covered	covered			
@@ -47856,10 +47569,10 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2752-664X	Environmental Research Ecology	covered	covered			
 2752-6666	Consumer Behavior in Tourism and Hospitality	none	unknown			
 2752-6739	Drugs Habits and Social Policy	none	unknown			
+2752-6798	Journal of Ecohumanism	none	unknown			
 2752-6879	Science Technologie Développement	none	no_apc			
 2752-6925	Open Research Africa	none	list_price	1096	GBP	
 2752-7271	Asian Journal for Mathematics Education	covered	covered			
-2752-7352	Palgrave studies in mediating kinship, representation, and difference.	none	unknown			
 2752-7514	Journal of Social and Political Philosophy	none	unknown			
 2752-7530	Journal of Pediatric Hematology/Oncology Nursing	covered	covered			
 2752-7603	European Journal of Mathematics and Applications	none	no_apc			
@@ -47878,7 +47591,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2752-9479	Research Directions Sleep Psychology	none	list_price	2225	USD	
 2752-9819	Management & Sustainability An Arab Review	none	unknown			
 2752-9991	Intelligent Transportation Infrastructure	covered	covered			
-2753-0825	Critical approaches to children's literature	none	unknown			
 2753-1457	Energy Advances	none	list_price	2100	GBP	
 2753-149X	Oxford Open Neuroscience	covered	covered			
 2753-2410	Oxford Open Infrastructure and Health	none	list_price	2520	USD	
@@ -47938,7 +47650,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2754-4591	Oxford Open Digital Health	covered	covered			
 2754-4907	Journal of Drugs Addiction & Therapeutics	none	unknown			
 2754-5849	RPS Pharmacy and Pharmacology Reports	none	list_price	2163	GBP	
-2754-5865	Review of management literature	none	unknown			
 2754-6330	Neurodiversity	covered	covered			
 2754-6969	Robotic Intelligence and Automation	none	unknown			
 2754-6993	Schizophrenia	discount	discount	2542	GBP	
@@ -48364,10 +48075,8 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2772-9494	Materials Today Electronics	discount	discount	2431	USD	
 2772-9508	Biomaterials Advances	covered	covered			
 2772-9532	Le Pharmacien Clinicien	covered	covered			
-2772-9575	Innovations in language learning and assessment	none	unknown			
 2772-963X	JACC Advances	discount	discount	2570	USD	
 2772-9648	JOS Case Reports	none	list_price	800	USD	
-2772-9680	Advances in biogerontology	none	unknown			
 2772-9702	Energy Reviews	discount	discount	2125	USD	
 2772-9710	Santé mentale et Droit	none	list_price	1840	USD	
 2772-9737	Continence	discount	discount	1530	USD	
@@ -48408,7 +48117,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2773-157X	Journal of Orthopaedic Reports	discount	discount	510	USD	
 2773-160X	Clinical Surgical Oncology	discount	discount	1700	USD	
 2773-1618	Sports Economics Review	covered	covered			
-2773-1677	Circular Economy	discount	discount	1190	USD	
+2773-1677	Circular Economy	none	list_price	1400	USD	
 2773-1715	Passion Journal of the European Philosophical Society for the Study of Emotions	none	no_apc			
 2773-1766	Redox Biochemistry and Chemistry	discount	discount	1309	USD	
 2773-1839	Nuclear Analysis	discount	discount	595	USD	
@@ -49091,7 +48800,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2812-6319	Port Said Journal of Educational Research	none	list_price	250	USD	
 2812-6440	Mağallaẗ Rāyaẗ Al-Dawliyyaẗ Lil ʿulūm Al-Tiğāriyyaẗ	none	list_price	250	USD	
 2812-6467	Pharos International Journal of Tourism and Hospitality	none	list_price	1000	EGP	
-2813-0057	Coimbra mathematical texts.	none	unknown			
 2813-0073	Immune system	none	unknown			
 2813-0146	Frontiers in Health Services	discount	discount	2295	CHF	
 2813-0227	Zoonotic Diseases	none	list_price	1000	CHF	
@@ -49253,6 +48961,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2815-2867	Германистика и скандинавистика	none	no_apc			
 2815-3138	Research Announcements "Heritage BG"	none	unknown			
 2815-3197	Food and Ecological Systems Modelling Journal	none	unknown			
+2815-4827	Bulgarian Numismatic Journal	none	no_apc			
 2815-4959	Bulgarian Society of Medical Sciences Journal	none	unknown			
 2815-5637	HPU2 Journal of Science Natural Sciences and Technology	none	no_apc			
 2815-5793	Journal of Trade Science	none	no_apc			
@@ -49431,7 +49140,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2831-5553	Brown Hospital Medicine	none	list_price	500	USD	
 2831-8129	Annals of dermatological science.	none	unknown			
 2832-0328	Future Energy	none	unknown			
-2832-0433	ClinMicroNow	none	unknown			
 2832-0565	ACM Journal on Responsible Computing	covered	covered			
 2832-0611	Journal of Taiji Science	none	no_apc			
 2832-1723	Journal of Trauma Studies in Education	none	no_apc			
@@ -49526,7 +49234,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2836-628X	IEEE Systems Man and Cybernetics Letters	none	list_price	1050	USD	
 2836-6468	Exploration of Musculoskeletal Diseases	none	list_price	2000	USD	
 2836-6573	Proceedings of the ACM on Management of Data	covered	covered			
-2836-6611	Circus Arts Life and Sciences	none	unknown			
+2836-6611	Circus Arts Life and Sciences	none	no_apc			
 2836-7138	Journal of College Student Mental Health	covered	covered			
 2836-7472	Journal of Military Social Work and Behavioral Health Services	covered	covered			
 2836-7677	Exploration of Drug Science	none	list_price	2000	USD	
@@ -49579,7 +49287,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2940-1402	MetalMat	covered	covered			
 2940-1445	Corpus-based Studies across Humanities	none	list_price	0	EUR	
 2940-1852	Sustainability & Circularity NOW	none	list_price	2875	EUR	
-2940-2573	Stadt in der Geschichte	none	unknown			
 2940-2735	International Journal of Advanced Business Studies	none	list_price	150	EUR	
 2940-3391	Aerosol Research	none	no_apc			
 2940-3693	Journal of Machine Design and Automation Intelligence	none	list_price	1000	EUR	
@@ -49594,7 +49301,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2941-2722	Mongolian Diaspora Journal of Mongolian History and Culture	none	no_apc			
 2941-4172	Historical Interactions of Religious Cultures	none	unknown			
 2941-4989	Research and Review Journal of Nondestructive Testing	none	no_apc			
-2941-7473	Fields of linguistics	none	unknown			
 2941-7546	Informatische Bildung in Schulen	none	no_apc			
 2941-7600	Journal of Applied Sport and Exercise Psychology	discount	discount_unknown_base			
 2942-1462	Vierteljahreshefte zur Arbeits- und Wirtschaftsforschung	none	no_apc			
@@ -49624,121 +49330,13 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2944-8468	Neuroscience Updates	none	unknown			
 2945-0306	Noêma revue internationale d études françaises langue littérature culture	none	no_apc			
 2945-0799	Mos Historicus Critical Review of European History	none	no_apc			
-2945-6134	The Modern Muslim World.	none	unknown			
-2945-6436	Politics, Economics, and Inclusive Development	none	unknown			
-2945-655X	Palgrave's Frontiers in Criminology Theory	none	unknown			
-2945-669X	Palgrave Series in Islamic Theology, Law, and History	none	unknown			
-2945-7831	Culture and Religion in International Relations.	none	unknown			
-2945-7874	Zukunft und Forschung	none	unknown			
-2945-7963	Intralogistik	none	unknown			
-2945-8234	Marktorientierte Unternehmensführung und Internetmanagement.	none	unknown			
-2945-8293	Erlebniswelten	none	unknown			
-2945-8331	Interdisziplinäre Organisations- und Verwaltungsforschung	none	unknown			
-2945-8358	Interkulturelle Studien	none	unknown			
-2945-8412	Ostasien im 21. Jahrhundert	none	unknown			
-2945-8455	Verkehrspsychologie	none	unknown			
 2945-8595	Zyklos	none	unknown			
-2945-8757	Politische Kultur in den neuen Demokratien Europas	none	unknown			
-2945-879X	Markt- und Unternehmensentwicklung Markets and Organisations	none	unknown			
-2945-8838	Mediensymposium.	none	unknown			
-2945-901X	Schriften der Mathematisch-naturwissenschaftlichen Klasse	none	unknown			
-2945-9478	Heine-Studien	none	unknown			
-2945-9591	Wahlen und politische Einstellungen	none	unknown			
-2945-9613	Schriften der accadis Hochschule.	none	unknown			
-2945-963X	Politische Soziologie	none	unknown			
-2945-9656	Positive Psychologie kompakt.	none	unknown			
-2945-9710	Empirische Studien zur Parteienforschung	none	unknown			
-2945-9745	Der Mensch im Unternehmen: Impulse für Fach- und Führungskräfte	none	unknown			
-2945-9761	Diversität und Bildung im digitalen Zeitalter	none	unknown			
-2945-9788	Innovative Konfliktforschung - Innovation in Conflict Research	none	unknown			
-2945-980X	Wissenschaft - Hochschule - Bildung	none	unknown			
-2945-9842	Organization, Management and Crime - Organisation, Management und Kriminalität	none	unknown			
-2945-9869	Juridicum - Schriften zum Zivilprozessrecht	none	unknown			
 2945-9885	Jahrbuch StadtRegion	none	unknown			
-2945-9923	Abhandlungen zur Philosophie	none	unknown			
 2946-014X	Musik in Baden-Württemberg	none	unknown			
-2946-0174	Mathematikdidaktik im Fokus	none	unknown			
-2946-0190	Fachwissen Logistik	none	unknown			
-2946-0263	Business - Innovation - High Tech	none	unknown			
-2946-028X	Wissen, Innovationen und Prozesse	none	unknown			
-2946-0344	Sachlernen & kindliche Bildung - Bedingungen, Strukturen, Kontexte	none	unknown			
-2946-0360	Edition Versicherungsmagazin	none	unknown			
-2946-0387	Neuere Geschichte der Pädagogik	none	unknown			
-2946-0565	Interdisziplinäre Architektur-Wissenschaft: Praxis - Theorie - Methodologie - Forschung	none	unknown			
-2946-0581	Edition ZfAS	none	unknown			
-2946-0603	Medienmanagement und E-Business	none	unknown			
-2946-062X	Komplexität, Entrepreneurship und Ökonomische Bildung	none	unknown			
-2946-0646	Marketing und Marktorientierte Unternehmensführung	none	unknown			
-2946-0662	Schriften zur Business Analytics und zum Informationsmanagement	none	unknown			
-2946-0700	Sozialer Wandel und Kohäsionsforschung	none	unknown			
-2946-0727	Vallendarer Schriften der Pflegewissenschaft	none	unknown			
-2946-0778	Medien - Aufklärung - Kritik	none	unknown			
-2946-109X	Husserliana.	none	unknown			
-2946-2177	The cultural and social foundations of education.	none	unknown			
-2946-2258	Research and practice in applied linguistics	none	unknown			
-2946-2290	Public sector organizations.	none	unknown			
-2946-2312	Postcolonialism and religions.	none	unknown			
-2946-2355	Politics and Development of Contemporary China.	none	unknown			
-2946-2630	Palgrave Studies In Play, Performance, Learning, and Development	none	unknown			
-2946-2657	Palgrave studies in new religions and alternative spiritualities.	none	unknown			
-2946-269X	Palgrave studies in green criminology.	none	unknown			
-2946-2738	Palgrave studies in ethics and public policy.	none	unknown			
-2946-2754	Palgrave Studies in Cyberpsychology.	none	unknown			
-2946-2797	Palgrave studies in compromise after conflict.	none	unknown			
-2946-3033	Anthropological studies of education.	none	unknown			
-2946-3173	Leisure studies in a global era.	none	unknown			
-2946-3335	Identities and modernities in Europe.	none	unknown			
-2946-3394	Building a sustainable political economy: SPERI research & policy.	none	unknown			
-2946-3475	Contemporary anthropology of religion.	none	unknown			
-2946-3513	Crime prevention and security management.	none	unknown			
-2946-3572	Cultural Sociology	none	unknown			
-2946-3637	Europe in transition	none	unknown			
-2946-367X	Executive Politics and Governance	none	unknown			
-2946-3734	Framing film festivals.	none	unknown			
-2946-3777	Frontiers of globalization series.	none	unknown			
-2946-3831	Global financial markets.	none	unknown			
-2946-417X	Intercultural reciprocal learning in Chinese and Western education.	none	unknown			
-2946-4277	Historical and cultural interconnections between Latin America and Asia.	none	unknown			
-2946-4358	Palgrave Studies in Migration History	none	unknown			
-2946-4374	The Language of Mental Health	none	unknown			
-2946-4390	Palgrave studies in lived religion and societal challenges.	none	unknown			
-2946-4439	South Asian education policy, research, and practice.	none	unknown			
-2946-4455	Crossroads of knowledge in early modern literature.	none	unknown			
-2946-4595	Marketing and communication in higher education.	none	unknown			
-2946-4633	Palgrave critical studies of antisemitism and racism.	none	unknown			
-2946-4838	Studies in mobilities, literature, and culture.	none	unknown			
-2946-4978	Palgrave Studies in Discursive Psychology.	none	unknown			
-2946-5117	Human rights interventions.	none	unknown			
-2946-515X	Palgrave studies in presidential politics.	none	unknown			
-2946-5176	Palgrave studies in political history.	none	unknown			
-2946-5338	New transculturalisms, 1400-1800.	none	unknown			
-2946-5419	CBT: science into practice	none	unknown			
-2946-5494	Public sector financial management.	none	unknown			
-2946-5559	Global political sociology	none	unknown			
-2946-5575	Global LGBTQ health	none	unknown			
-2946-5710	Geoenvironmental disaster reduction	none	unknown			
-2946-6016	Palgrave Studies in European Political Sociology	none	unknown			
-2946-9589	Planning, Environment, Cities	none	unknown			
-2947-0188	Language, discourse, society	none	unknown			
-2947-1583	International Historical Statistics	none	unknown			
-2947-5767	Palgrave studies in theatre and performance history	none	unknown			
-2947-5848	Palgrave studies in performance and technology.	none	unknown			
-2947-6100	Palgrave politics of identity and citizenship series	none	unknown			
-2947-7220	Modernism and ...	none	unknown			
-2947-7506	Language and globalization.	none	unknown			
-2947-8324	Creativity, education and the arts.	none	unknown			
-2947-8642	Europe in a global context.	none	unknown			
-2948-1007	Entwicklung neuer Ansätze zum nachhaltigen Planen und Bauen	none	unknown			
-2948-1023	Experts' Perspectives on Medical Advances.	none	unknown			
-2948-1082	Theorema - Literaturtheorie, Methodologie, Ästhetik	none	unknown			
 2948-1104	Horticulture Advances	discount	no_apc			
 2948-1198	Nature Chemical Engineering	covered	covered			
 2948-1201	Nature Reviews Electrical Engineering	none	unknown			
-2948-1236	SDGs and textiles	none	unknown			
-2948-1279	Frontiers in South and Southeast Asian Development Research.	none	unknown			
 2948-135X	Data Science for Transportation	covered	covered			
-2948-1465	Biome ecology	none	unknown			
-2948-1503	Schriften der Kalaidos Hochschule.	none	unknown			
 2948-152X	Global Philosophy	covered	covered			
 2948-1546	Discover Civil Engineering	discount	no_apc			
 2948-1554	Discover Atmosphere	discount	discount	842	GBP	
@@ -49748,24 +49346,14 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2948-1597	Computational Science and Engineering	none	list_price	1590	USD	
 2948-1600	Discover Electronics	discount	no_apc			
 2948-1619	Sustainability Nexus Forum	covered	covered			
-2948-1635	Ethnic and Indigenous Business Studies.	none	unknown			
-2948-1651	Gender, justice and legal feminism	none	unknown			
-2948-1678	Palgrave studies in technical and vocational education and training.	none	unknown			
 2948-1716	npj Women s Health	discount	discount	1352	GBP	
 2948-1767	npj Viruses	discount	discount	1776	GBP	
 2948-1775	npj Materials Sustainability	discount	discount	1266	GBP	
-2948-1813	Machine intelligence for materials science	none	unknown			
-2948-183X	Berliner Rekonstruktionen des Mathematikunterrichts	none	unknown			
-2948-1856	Nuclear science and technology	none	unknown			
-2948-1872	Public economy and urban governance in China	none	unknown			
-2948-1910	Sustainable landscape planning and natural resources management	none	unknown			
 2948-1937	Health Nanotechnology	discount	discount	1606	EUR	
 2948-1945	Crop Health	discount	no_apc			
 2948-1953	Intelligent Marine Technology and Systems	none	list_price	0	USD	
 2948-197X	npj Imaging	discount	discount	1862	GBP	
 2948-1988	Critical Care Sepsis and Severe Infection	none	unknown			
-2948-2046	Sicherheit, Strategie & Innovation	none	unknown			
-2948-2062	Springer-AAS acoustics series.	none	unknown			
 2948-2089	Propulsion and Energy	discount	no_apc			
 2948-2100	npj natural hazards.	discount	discount	1352	GBP	
 2948-2119	npj Spintronics	discount	discount	1352	GBP	
@@ -49773,25 +49361,16 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2948-2151	Journal of Materials Science Materials in Energy	none	list_price	1790	USD	
 2948-216X	npj Nanophotonics	discount	discount	1352	GBP	
 2948-2178	Process Science	none	list_price	1790	USD	
-2948-2240	Manuale zu Testverfahren und Fragebögen	none	unknown			
-2948-2267	Satellite navigation technology.	none	unknown			
-2948-2283	Contributions to security and defence studies	none	unknown			
 2948-2348	Biotechnology for Sustainable Materials	discount	discount	1522	GBP	
 2948-2356	Biotechnology for the Environment	discount	discount	1522	GBP	
 2948-2364	Blue Biotechnology	discount	discount	1522	GBP	
-2948-2410	Living signs of law	none	unknown			
 2948-2437	Clinical & Translational Metabolism	covered	covered			
 2948-2453	Periodontal and Implant Research	covered	covered			
-2948-250X	Research on Automotive Intelligent Cockpit.	none	unknown			
 2948-2623	Applied Fruit Science	covered	covered			
-2948-2704	Palgrave studies in otherness and communication.	none	unknown			
-2948-2720	Synthesis lectures on green energy and technology	none	unknown			
-2948-278X	Palgrave advances in managing and marketing tourism, hospitality, and events.	none	unknown			
 2948-2801	Advanced Biotechnology	none	list_price	0	USD	
 2948-281X	npj Biological Timing and Sleep	discount	discount	1692	GBP	
 2948-2828	npj Metabolic Health and Disease	discount	discount	1606	GBP	
 2948-2836	npj Cardiovascular Health	discount	discount	1692	GBP	
-2948-2909	ENGAGING INDONESIA: Critical Dialogues on Culture and Society.	none	unknown			
 2948-2941	Discover Space.	covered	covered			
 2948-2976	Discover Life	covered	covered			
 2948-2992	Discover Computing	covered	covered			
@@ -49820,7 +49399,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2949-6594	Journal of Preventive Diagnostic and Treatment Strategies in Medicine	none	no_apc			
 2949-6683	WFUMB Ultrasound Open	discount	discount	1488	USD	
 2949-6691	Deep Brain Stimulation	discount	discount	2125	USD	
-2949-673X	Tomography of Materials and Structures	none	list_price	1850	USD	
+2949-673X	Tomography of Materials and Structures	discount	discount	1572	USD	
 2949-6780	Computers & Education X Reality	discount	discount	897	USD	
 2949-6810	Drug Metabolism and Bioanalysis Letters	covered	covered_conditional			
 2949-6845	Digital Translation	covered	covered			
@@ -49877,7 +49456,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2949-8244	Food and Humanity	covered	covered			
 2949-8295	Next Nanotechnology	discount	no_apc			
 2949-8341	Brain Behavior and Immunity Integrative	discount	discount	1148	USD	
-2949-835X	Handbook of the economics of the family	none	unknown			
 2949-8384	Journal of Endometriosis and Uterine Disorders	discount	discount	1190	EUR	
 2949-8392	Sustainable Chemistry for the Environment	discount	discount	748	USD	
 2949-8406	First Nations Health and Wellbeing - The Lowitja Journal	discount	no_apc			
@@ -49924,7 +49502,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2949-9526	New Crops	none	list_price	0	USD	
 2949-9534	Informatics and Health	discount	discount	850	USD	
 2949-9623	JAPhA Pharmacotherapy	discount	discount	1615	USD	
-2949-964X	Handbook of the economics of corporate finance	none	unknown			
 2949-9690	JAPhA Practice Innovations	discount	discount	722	USD	
 2949-9852	Journal of Integrative Medicine and Research	none	no_apc			
 2950-0044	Journal of Mood and Anxiety Disorders	discount	discount	2295	USD	
@@ -50022,7 +49599,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2950-4317	Additive Manufacturing Frontiers	none	unknown			
 2950-4333	Journal of Epidemiology and Population Health	covered	covered			
 2950-435X	Biomedical Analysis	discount	discount	850	USD	
-2950-4562	Intestinal failure.	none	no_apc			
+2950-4562	Intestinal failure.	discount	no_apc			
 2950-4635	Computational Materials Today	discount	no_apc			
 2950-4678	IHJ Cardiovascular Reports	discount	no_apc			
 2950-4708	Journal of Conservative Dentistry and Endodontics	none	unknown			
@@ -50043,7 +49620,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2950-5240	Development and sustainability in economics and finance.	covered	covered			
 2950-5410	The Journal of Pediatrics Clinical Practice	discount	discount	1862	USD	
 2950-550X	Digital engineering.	discount	no_apc			
-2950-5534	JCA advances.	none	no_apc			
+2950-5534	JCA advances.	discount	no_apc			
 2950-5550	Green and Smart Mining Engineering	none	list_price	0	USD	
 2950-5593	Chinese general practice journal.	discount	discount	850	USD	
 2950-5704	Journal of Current Toxicology and Venomics	covered	covered_conditional			
@@ -50145,10 +49722,8 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2957-4188	Journal of Halal Science and Technology	none	unknown			
 2957-4242	Misan Journal of Engineering Sciences	none	no_apc			
 2957-4315	East African Journal of Neurological Sciences	none	no_apc			
-2957-5834	Phytopathogenomics and Disease Control	none	list_price	200	USD	
-2957-6024	Botany, production and uses.	none	unknown			
+2957-5834	Phytopathogenomics and Disease Control	none	list_price	100	USD	
 2957-6067	Medical and Pharmaceutical Journal	none	no_apc			
-2957-6237	Crop production science in horticulture.	none	unknown			
 2957-6385	Revue congolaise des sciences humaines et sociales	none	no_apc			
 2957-8477	Journal of Linguistics Literary and Communication Studies	none	list_price	250	USD	
 2957-8701	Aging Research	none	unknown			
@@ -50643,6 +50218,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 2990-8779	Neuropharmacology and Therapy	none	no_apc			
 2992-0698	Turath	none	no_apc			
 2992-2046	ussnan	none	no_apc			
+2992-2569	Researchers Journal of Science and Technology	none	list_price	50	USD	
 2992-2704	FUDMA Journal of Accounting and Finance Research [FUJAFR]	none	list_price	37	USD	
 2992-7145	Revista digital de estudios organizacionales.	none	no_apc			
 2992-751X	Revista de Investigación Educativa Intervención Pedagógica y Docencia	none	no_apc			
@@ -50789,12 +50365,8 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3004-1570	új szem	none	no_apc			
 3004-1694	ESG	none	unknown			
 3004-300X	Animal taxonomy and ecology.	none	list_price	500	EUR	
-3004-8273	Smart nanomaterials technology	none	unknown			
 3004-8311	Discover Cities	discount	no_apc			
 3004-832X	Marine Development	discount	no_apc			
-3004-8354	Managementforschung	none	unknown			
-3004-8478	Schule für Mathematik, Informatik, Logistik und Erfolg	none	unknown			
-3004-8516	Edition Nachhaltig wirtschaften	none	unknown			
 3004-8613	Journal of Medical Imaging and Interventional Radiology	none	list_price	2290	USD	
 3004-8621	npj Advanced Manufacturing	none	list_price	2490	USD	
 3004-863X	npj Biological Physics and Mechanics.	discount	discount	2116	USD	
@@ -50806,8 +50378,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3004-8699	ZI Zahnärztliche Implantologie	covered	covered			
 3004-8710	BMC Environmental Science	none	list_price	1890	USD	
 3004-8729	BMC Methods	none	list_price	1490	USD	
-3004-8737	Advances in plant breeding strategies	none	unknown			
-3004-8834	Research series on responsible enterprise ecosystems	none	unknown			
 3004-8885	Discover Medicine	discount	discount	756	GBP	
 3004-8893	Discover Toxicology	discount	discount	842	GBP	
 3004-8907	Discover Biotechnology	discount	discount	756	GBP	
@@ -50816,42 +50386,19 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3004-894X	Discover Animals	discount	discount	756	GBP	
 3004-8958	Journal of Materials Science Materials in Engineering	discount	discount	926	GBP	
 3004-8966	Journal of Materials Science Materials Theory	none	list_price	1590	USD	
-3004-9032	Palgrave practical guides in communication.	none	unknown			
-3004-9075	Transnational Histories of Design Cultures and Production.	none	unknown			
-3004-9172	Palgrave companions.	none	unknown			
-3004-9237	Studien zur Intermedialität.	none	unknown			
 3004-9261	Discover Applied Sciences	discount	discount	1182	GBP	
-3004-9318	Technology, peace and security	none	unknown			
 3004-9350	Discover Molecules	discount	discount	842	GBP	
-3004-9369	Discover Minerals.	none	list_price	1290	USD	
+3004-9369	Discover Minerals.	discount	discount	1096	USD	
 3004-9377	Discover Polymers.	discount	discount	842	GBP	
-3004-9482	Springer Proceedings in Behavioral & Health Sciences.	none	unknown			
 3004-9520	Discover Catalysis.	discount	discount	756	GBP	
 3004-9555	Mycobacteria	none	list_price	1990	USD	
-3004-958X	Information systems engineering and management	none	unknown			
-3004-9628	The military and society	none	unknown			
-3004-9644	Sustainable business development	none	unknown			
-3004-9660	Global perspectives in applied sport and performance psychology.	none	unknown			
-3004-9709	SpringerBriefs in modern perspectives on disability research.	none	unknown			
 3004-9768	Discover Bacteria.	discount	discount	774	GBP	
 3004-9776	Discover Imaging.	discount	discount	842	GBP	
 3004-9784	Discover Conservation	discount	discount	842	GBP	
 3004-9792	Discover Networks	none	list_price	0	USD	
 3004-9806	npj gut and liver.	discount	discount	1862	GBP	
 3004-9814	Veterinary oncology.	none	list_price	2490	USD	
-3004-9822	Artificial intelligence, simulation and society	none	unknown			
-3004-9865	Frontier studies in soil science	none	unknown			
-3005-0146	Neighborhoods, communities, and urban marginality.	none	unknown			
-3005-0227	Biolegalities.	none	unknown			
-3005-0324	Methodologisch-methodische Perspektiven auf Kindheit(en)	none	unknown			
-3005-0340	Synthesis lectures on welding engineering	none	unknown			
-3005-0367	Albert Salomon Werke.	none	unknown			
-3005-0383	Springer handbooks of political science and international relations	none	unknown			
-3005-0405	Palgrave studies in entrepreneurship and society.	none	unknown			
-3005-0464	Palgrave studies in Austrian economics.	none	unknown			
 3005-060X	Vicinagearth.	discount	discount	0	USD	
-3005-0618	Personalmanagement und Arbeitsorganisation	none	unknown			
-3005-0634	Springer Studies in American Politics.	none	unknown			
 3005-0677	Nature Reviews Biodiversity	none	unknown			
 3005-0685	Nature Reviews Clean Technology	none	unknown			
 3005-0693	Nature Health	covered	covered			
@@ -50863,11 +50410,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3005-0758	Gynäkologie in der Praxis	covered	covered			
 3005-0774	Discover Public Health	discount	discount	1522	GBP	
 3005-0782	Oralprophylaxe & Kinderzahnmedizin	covered	covered			
-3005-0847	Studien zur Geschichte der Naturwissenschaften, Medizin und Technik - Studies on the History of Sciences, Medicine and Technology.	none	unknown			
-3005-0944	Humanities and healthcare.	none	unknown			
 3005-0960	Discover Viruses.	discount	discount	799	GBP	
-3005-0995	Palgrave Studies in Global Security.	none	unknown			
-3005-1010	Transformation im Bauwesen	none	unknown			
 3005-107X	Ocean Microbiology	none	list_price	1990	USD	
 3005-1150	Phycology Journal	none	list_price	1990	USD	
 3005-1185	Discover Immunity.	none	list_price	1240	USD	
@@ -50887,21 +50430,17 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3005-1479	Cureus Journal of Engineering.	none	list_price	0	USD	
 3005-1487	Cureus Journal of Computer Science.	none	list_price	0	USD	
 3005-1495	Micro & Nano Manufacturing	none	list_price	1890	USD	
-3005-1509	Chapman mathematical notes	none	unknown			
-3005-1606	Juridicum - Schriften zu Recht und Digitalisierung	none	unknown			
-3005-1649	Findings from production management research	none	unknown			
 3005-1746	Journal of Disaster Science and Management	none	list_price	1870	USD	
 3005-1754	Discover Informatics	none	unknown			
 3005-1827	Discover Neuroscience	discount	discount	1606	GBP	
 3005-1835	Discover Pharmaceutical Sciences	discount	discount	799	GBP	
 3005-1843	Discover Ecology	discount	discount	799	GBP	
 3005-1851	Discover Sensors	discount	no_apc			
-3005-186X	South Asia's Geopolitical & Strategic Engagement.	none	unknown			
 3005-1924	BMC Artificial Intelligence	discount	discount	1352	GBP	
 3005-1932	BMC Agriculture	none	list_price	1990	USD	
 3005-1940	npj Dementia	none	unknown			
 3005-1959	npj Health Systems	discount	discount	1862	GBP	
-3005-2505	Journal of Sustainable and Economic Development	none	list_price	200	USD	
+3005-2505	Journal of Sustainable and Economic Development	none	list_price	100	USD	
 3005-2602	Nano-Horizons Journal of Nanosciences and Nanotechnologies	none	no_apc			
 3005-2912	Rehabilitation practice and science	none	no_apc			
 3005-3064	Energy Materials and Devices	none	no_apc			
@@ -50956,8 +50495,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3007-5041	Journal of fauna biodiversity.	none	no_apc			
 3007-5181	National Radiology Journal of Pakistan	none	no_apc			
 3007-5297	Interdisciplinary journal of management sciences.	none	list_price	650	USD	
-3007-6242	OECD series on risk management of chemicals.	none	unknown			
-3007-6250	OECD series on the safety of manufactured nanomaterials and other advanced materials.	none	unknown			
 3007-8261	Dadolin.	none	no_apc			
 3007-8679	Journal of studies in civil engineering.	none	no_apc			
 3007-8695	TESOL today.	none	no_apc			
@@ -51332,6 +50869,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3048-1562	Magenta Journal De Healthymedi	none	unknown			
 3048-1872	Journal of Economics, Management, Accounting and Computer Applications.	none	unknown			
 3048-4510	Journal of Antimicrobial Stewardship Practices and Infectious diseases	none	no_apc			
+3048-4855	Turkish Journal of Computer and Mathematics Education (TURCOMAT)	none	unknown			
 3048-507X	International Journal of Toxins and Toxics	none	unknown			
 3048-5428	Journal of Pharma Insights and Research.	none	unknown			
 3048-5568	Innovative Journal of Medical Imaging	none	list_price	100	USD	
@@ -51355,7 +50893,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3049-2181	World Journal of Economics Business and Management	none	list_price	400	USD	
 3049-2343	International Journal of Academic and Industrial Research Innovations(IJAIRI)	none	unknown			
 3049-2904	Oral Sphere Journal of Dental and Health Sciences	none	list_price	55	USD	
-3049-4206	Natural Sciences and Applied Technology	none	list_price	1000	INR	
+3049-4206	Natural Sciences and Applied Technology	none	list_price	250	USD	
 3049-4672	Cambridge Prisms Energy Transitions	covered	covered			
 3049-4753	Machine Learning Earth	none	list_price	2500	GBP	
 3049-4761	Machine Learning Engineering	none	list_price	2500	GBP	
@@ -51375,7 +50913,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3049-5784	BMJ Connections Oncology	none	list_price	2390	GBP	
 3049-5822	Advances in Psychological Science Open	covered	covered			
 3049-5881	Theory and Social Inquiry	none	no_apc			
-3049-7094	Genetics.	none	unknown			
 3049-7426	Journal of Applied Dentistry and Oral Sciences	covered	covered			
 3049-7442	Environmental Endocrinology	covered	covered			
 3049-7485	Cambridge sport science.	none	unknown			
@@ -51486,10 +51023,10 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3050-8037	Global Economics Research	covered	covered			
 3050-8088	Latin American and Caribbean Journal of International Law	covered	covered			
 3050-8142	Journal of Railway Science and Technology	none	list_price	0	USD	
-3050-8355	Cleaner Food Systems	none	unknown			
+3050-8355	Cleaner Food Systems	discount	discount_unknown_base			
 3050-8371	Intelligent Hospital	none	list_price	0	USD	
 3050-8401	Equity Neuroscience	none	list_price	1200	USD	
-3050-8436	Food Nutrition	none	list_price	2400	USD	
+3050-8436	Food Nutrition	discount	discount	2040	USD	
 3050-8592	Advancing Medical-Surgical Nursing	covered	covered			
 3050-8606	Artificial Intelligence for Transportation	covered	covered			
 3050-8622	Autonomous Transportation Research	none	list_price	0	USD	
@@ -51508,13 +51045,13 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3051-0171	Journal of Indian Knowledge Systems	covered	covered			
 3051-0511	Advances in Business and Management Research	none	unknown			
 3051-052X	Sustainable Cities and Society Advances	discount	no_apc			
-3051-0597	Journal of Hazardous Materials Organics	none	unknown			
+3051-0597	Journal of Hazardous Materials Organics	discount	discount_unknown_base			
 3051-0600	Journal of Hazardous Materials Plastics	discount	no_apc			
 3051-0627	Cure & Care	none	unknown			
 3051-0643	Strategic Business Research	covered	covered			
 3051-0678	Journal of Pyrogeography	none	unknown			
 3051-097X	Journal of Energy Infrastructure	none	unknown			
-3051-1151	Cell Death	none	unknown			
+3051-1151	Cell Death	discount	discount_unknown_base			
 3051-1186	Journal of Experimental Horticulture	covered	covered			
 3051-1208	European Journal of Education Policy and Practice	none	unknown			
 3051-1313	Journal of Biomechanics Open	none	unknown			
@@ -51538,17 +51075,17 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3051-2700	Originality	none	unknown			
 3051-276X	Pulmonary Function Diagnostics	none	unknown			
 3051-2808	Open Nuclear Energy	none	unknown			
-3051-2883	Artificial Intelligence in Emergency Medicine	none	unknown			
+3051-2883	Artificial Intelligence in Emergency Medicine	discount	discount_unknown_base			
 3051-2905	Journal of Integrative Horticulture	none	unknown			
 3051-2913	EANM Innovation	none	unknown			
 3051-2921	The EANM Journal	none	unknown			
 3051-2948	Chem Circularity	covered	covered			
 3051-3073	Metabolism and Diseases	none	unknown			
-3051-3081	Preventive Veterinary Medicine Regional Studies and Reports	none	unknown			
+3051-3081	Preventive Veterinary Medicine Regional Studies and Reports	discount	discount_unknown_base			
 3051-3111	Earth System	none	unknown			
 3051-3146	Geriatric Nursing Asia	none	unknown			
 3051-3197	SciPost Physics Community Reports	diamond	diamond			
-3051-3227	JEM International	none	unknown			
+3051-3227	JEM International	discount	discount_unknown_base			
 3051-3235	Cancer Neuroscience	none	unknown			
 3051-3243	Applied Studies in Innovative Learning and Teaching	covered	covered			
 3051-360X	Transportation Research Today	none	unknown			
@@ -51600,11 +51137,8 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3059-2003	CVIR Oncology	discount	discount	1352	GBP	
 3059-2011	Communication and Change	none	list_price	0	USD	
 3059-202X	Cureus Journal of Business and Economics.	none	unknown			
-3059-2054	Iranian and Persian Studies.	none	unknown			
-3059-2178	International and Comparative Law in the Asia Pacific.	none	unknown			
 3059-2232	npj Clean Energy	discount	discount	1692	GBP	
 3059-2240	npj Clean Air	none	list_price	2590	USD	
-3059-233X	Forschungsreihe PHW	none	unknown			
 3059-2658	Food, Nutrition and Health.	discount	discount	1223	GBP	
 3059-2666	Discover Forests	discount	no_apc			
 3059-2674	Discover Concrete and Cement	discount	discount	1352	GBP	
@@ -51615,7 +51149,6 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3059-2941	Ocean Ecosystems	none	list_price	1990	USD	
 3059-295X	Clean Oceans	none	list_price	1990	USD	
 3059-2968	Advances in Astronautics	covered	covered			
-3059-3026	SpringerBriefs in social policy	none	unknown			
 3059-3042	International Journal of Cognitive Behavioral Therapy	covered	covered			
 3059-3158	Discover Fluid Mechanics	none	list_price	1390	USD	
 3059-3166	Journal of Sustainable Business	none	unknown			
@@ -51906,7 +51439,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3078-7963	Evidence-Based Chinese Medicine and Technology Assessment	none	no_apc			
 3078-8404	Journal of Social Sciences & Humanities	none	no_apc			
 3078-8684	مجلة المثنى للعلوم القانونية والسياسية	none	list_price	100000	IQD	
-3078-9125	Journal of Food Processing and Nutrition Research	none	list_price	200	USD	
+3078-9125	Journal of Food Processing and Nutrition Research	none	list_price	100	USD	
 3079-0328	Integrated Biblical and Theological Studies	none	no_apc			
 3079-0522	Journal of Pharmacist and Hospital Pharmacy	none	unknown			
 3079-0891	Review of Economic Trends	none	no_apc			
@@ -52101,6 +51634,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3107-5754	International Journal of Multidisciplinary Science and Innovation	none	unknown			
 3107-636X	Advanced Natural Sciences: Life and Health Sciences	none	list_price	100	USD	
 3107-6882	Journal of Sustainable Technology in Agriculture	none	no_apc			
+3107-7226	Indian Journal of Arthroplasty	none	no_apc			
 3107-9016	Journal of PACS	none	no_apc			
 3108-2866	Journal of Medicine Pharmacology and Medical Devises Technology	none	list_price	11250	INR	
 3108-3579	Amesia	none	no_apc			
@@ -52109,6 +51643,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3108-5202	Transactions on Computational Modeling and Intelligent Systems	none	no_apc			
 3108-5229	Yedikule Journal of Medical Sciences	none	unknown			
 3108-5288	Altay Conference Proceedings in Mathematics	none	no_apc			
+3108-544X	The Anatolian Journal of Anesthesiology and Intensive Care	none	no_apc			
 3108-5903	Journal of the Music Research Association	none	no_apc			
 3108-964X	Journal of Islamic Finance and Economic Studies	none	list_price	3000000	IDR	
 3108-9674	Agribiohealth (Journal of Agriculture Biology & Health Sciences)	none	unknown			
@@ -52148,7 +51683,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3117-3128	Heavy Rail	none	unknown			
 3117-3136	Tribology and Interfaces	none	unknown			
 3117-3144	Advanced Light Materials	none	unknown			
-3117-325X	Environmental Management Economics and Policy	none	unknown			
+3117-325X	Environmental Management Economics and Policy	discount	discount_unknown_base			
 3117-3268	Environmental Management Engineering and Technology	none	unknown			
 3117-3470	Trends Open	none	unknown			
 3117-3500	Urology Horizons	none	unknown			
@@ -52179,7 +51714,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3117-4671	Cancer Bioscience	none	unknown			
 3117-468X	PEC Global	none	unknown			
 3117-4701	iPharma	none	unknown			
-3117-471X	Kidney International Case Reports	none	unknown			
+3117-471X	Kidney International Case Reports	discount	discount_unknown_base			
 3117-4876	Dental Research	none	unknown			
 3117-4892	Clinical Dental Journal	none	unknown			
 3117-5031	Applied Biomolecules Bioactive Materials	none	unknown			
@@ -52242,6 +51777,8 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3120-3434	Global Integrated Mathematics	none	no_apc			
 3120-3639	Computing and Interdisciplinary Science	none	unknown			
 3120-4082	Creator and Influencer Studies	none	unknown			
+3120-4201	Nature Progress Brain Health	none	unknown			
+3120-421X	Nature Progress Oncology	none	unknown			
 3120-4228	Rare Kidney Diseases	none	unknown			
 3120-4317	Saudi Journal of Food Security and Environmental Sustainability	none	unknown			
 3120-4325	PhotoniX Synergy	none	unknown			
@@ -52262,7 +51799,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3120-6352	Thermal Functional Materials	none	unknown			
 3121-2751	Journal of Emerging & Sustainable Smart Engineering	none	no_apc			
 3121-6412	International Journal of Business Dynamics and Management	none	list_price	50	USD	
-3121-6560	Verlumun Journal of AI, Gender and Cultural Studies	none	list_price	1075	GBP	
+3121-6560	Verlumun Journal of AI, Gender and Cultural Studies	none	unknown			
 3123-2647	Language Culture and Art	none	list_price	3000000	IDR	
 3123-3384	Journal of Pharmaceutical and Natural Resources	none	unknown			
 3123-4690	Jurnal Kesehatan dan Farmasi	none	unknown			
@@ -52294,6 +51831,7 @@ issn_l	title	status	cost_kind	price	currency	disputed
 3139-1583	Annals of Interventional Pulmonology	none	no_apc			
 3139-1885	Journal of Public and Clinical Health Research	none	no_apc			
 3139-2385	Noventia Journal	none	unknown			
+3139-3527	Interdisciplinary Journal of AI Machine Learning & Data Science	none	list_price	100	USD	
 3141-3161	International Journal of AI and Advanced Computing	none	list_price	50	USD	
 3141-3684	Journal of Environmental and Sustainability Science	none	list_price	50	USD	
 3141-7094	Advances in Translational Research	none	no_apc			
