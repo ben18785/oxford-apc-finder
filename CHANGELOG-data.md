@@ -3,6 +3,81 @@
 What the site said, and when it changed. Generated automatically by
 `pipeline/changelog.py` on every refresh — newest entry first.
 
+## 2026-12-07
+
+- **54** journals added, **10** removed, **81** changed.
+
+### Deal status changes (1)
+
+- Journal of Cardiovascular Imaging (2586-7296): `none` → `discount`
+
+### Price changes (75)
+
+- Journal of Tropical Soils (0852-257X): 125 → 100
+- Journal of the Korean Society for Precision Engineering (1225-9071): — → 300000 KRW
+- The Journal of Poultry Science (1346-7395): 60000 → 150000
+- Journal of Nonlinear Mathematical Physics (1402-9251): 1490 → 1540
+- Veterinary Anaesthesia and Analgesia (1467-2987): 2550 → 2805
+- Future Neurology (1479-6708): — → 1756 GBP
+- SPEKTRUM INDUSTRI (1693-6590): 500000 → 1000000
+- Jurnal Fisika Flux Jurnal Ilmiah Fisika FMIPA Universitas Lambung Mangkurat (1829-796X): 400000 → 750000
+- Oncotarget (1949-2553): — → 3200 USD
+- Kosin Medical Journal (2005-9531): 300000 → 300 USD
+- Mathematical sciences (2008-1359): 2542 → 1266 GBP
+- CNS Oncology (2045-0907): 1800 → 1415
+- Pulse (2074-1855): — → 930 EUR
+- Lensa Kajian Kebahasaan Kesusastraan dan Budaya (2086-6100): 500000 → 2000000
+- Jurnal Pendidikan Vokasi (2088-2866): 1000000 → 2750000
+- SmartSys (2097-5430): — → 2000 GBP
+- Edupedia Jurnal Studi Pendidikan dan Pedagogi Islam (2252-8164): — → 750000 IDR
+- Joints (2282-4324): — → 500 EUR
+- Clinical and Molecular Hepatology (2287-2728): 2000000 → 2000 USD
+- Jurnal Pendidikan Fisika (2337-5973): 500000 → 750000
+- Rāhburdhā-yi āmūzish dar ̒ulūm-i pizishkī (2345-5284): 3000000 → 12500000
+- Jurnal Psikiatri Surabaya (2355-2409): — → 56 USD
+- Studies in English Language and Education (2355-2794): 500 → 660
+- Kanz Philosophia A Journal for Islamic Philosophy and Mysticism (2407-1056): — → 200 USD
+- Bulletin of the Karaganda University Chemistry series (2518-718X): 15000 → 100000
+- Health sport rehabilitation (2520-2677): 225 → 150
+- AcTion Aceh Nutrition Journal (2527-3310): 800000 → 2500000
+- Journal An-Nafs Kajian Penelitian Psikologi (2528-0600): 1500000 → 800000
+- Jurnal Pariwisata Terapan (2580-1031): — → 2250000 IDR
+- Jurnal IPA & Pembelajaran IPA (2614-0500): 1000000 → 200 USD
+- Revista Latinoamericana de Difusión Científica (2711-0494): — → 80 USD
+- Sustainable Engineering and Innovation (2712-0562): — → 1200 EUR
+- Journal of Islamic Education Research (2716-0998): 30 → 50
+- AgriHealth Journal of Agri-food Nutrition and Public Health (2722-0648): 35 → 70
+- Green Technology Resilience and Sustainability (2731-3425): 1390 → 1490
+- Advances in Continuous and Discrete Models (2731-4235): 1890 → 1990
+- Journal of Activity Sedentary and Sleep Behaviors (2731-4391): 1890 → 1990
+- Journal of Electric Propulsion (2731-4596): 1490 → 1540
+- npj Aging (2731-6068): 3690 → 3890
+- Проблеми сучасних трансформацій Серія економіка та управління (2786-5738): 1800 → 4000
+- Computational Science and Engineering (2948-1597): 1590 → 1690
+- AI Perspectives & Advances (2948-2143): 1692 → 1606
+- Journal of Materials Science Materials in Energy (2948-2151): 1790 → 1890
+- Process Science (2948-2178): 1790 → 1890
+- Salus Publica Journal of Community Service (2987-9299): — → 100 USD
+- Journal of Medical Imaging and Interventional Radiology (3004-8613): 2290 → 2190
+- npj Advanced Manufacturing (3004-8621): 2490 → 2590
+- npj Biological Physics and Mechanics. (3004-863X): 2116 → 2202
+- BMC Environmental Science (3004-8710): 1890 → 1990
+- Vicinagearth. (3005-060X): 0 → —
+- …and 25 more.
+
+### Removed (10)
+
+- Jurnal Ilmu Kehutanan (0126-4451)
+- Agro Ekonomi (0215-8787)
+- Journal of Korean Medical Science (1011-8934)
+- Slavica TerGestina (1592-0291)
+- Media Gizi Indonesia (1693-7228)
+- Jurnal Sosial Humaniora (1979-5521)
+- Didasc@lia: didáctica y educación (2224-2643)
+- Jurnal tribologi (2289-7232)
+- JURNAL SMART (2356-203X)
+- PROFESSIONAL HEALTH JOURNAL (2715-6249)
+
 ## 2026-11-30
 
 - **66** journals added, **528** removed, **80** changed.
