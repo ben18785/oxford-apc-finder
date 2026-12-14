@@ -1,11 +1,11 @@
 {
- "total": 51914,
- "covered": 12249,
- "discount": 2236,
+ "total": 52171,
+ "covered": 12251,
+ "discount": 2240,
  "diamond": 20,
- "in_doaj": 22799,
- "disputed": 36,
+ "in_doaj": 23038,
+ "disputed": 283,
  "expired": 90,
- "excluded_misconduct": 357,
- "cost_comparable": 34415
+ "excluded_misconduct": 365,
+ "cost_comparable": 34386
 }

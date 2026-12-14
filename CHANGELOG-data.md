@@ -3,6 +3,93 @@
 What the site said, and when it changed. Generated automatically by
 `pipeline/changelog.py` on every refresh — newest entry first.
 
+## 2026-12-14
+
+- **275** journals added, **18** removed, **329** changed.
+
+### Deal status changes (5)
+
+- The Annual of Rabbinic Judaism (1388-0365): `none` → `covered`
+- Measurement and Evaluations in Cancer Care (2949-8775): `none` → `discount`
+- Deep Resources Engineering (2949-9305): `none` → `discount`
+- Coordination Chemistry Research (2950-4864): `none` → `discount`
+- Transactions of Materials Research (3050-9149): `none` → `discount`
+
+### Price changes (74)
+
+- Economic Botany (0013-0001): 3990 → 4090
+- Clinical Drug Investigation (0114-2402): 4190 → 4390
+- Drug Safety (0114-5916): 4990 → 5190
+- Crops & Soils (0162-5098): 1200 → 1080 EUR
+- Pharmaceutical Medicine (0265-0673): 4290 → 4590
+- Clinical Pharmacokinetics (0312-5963): 4990 → 5190
+- Intensive Care Medicine (0342-4642): 5190 → 5390
+- European Journal of Drug Metabolism and Pharmacokinetics (0378-7966): 2690 → 3090 EUR
+- Canadian Journal of Anesthesia/Journal canadien d anesthésie (0832-610X): 4390 → 4590
+- Osteoporosis International (0937-941X): 5090 → 5390
+- Journal of Convex Analysis (0944-6532): — → 600 USD
+- Vakuum in Forschung und Praxis (0947-076X): 3300 → 2760 EUR
+- Journal of Functional Programming (0956-7968): 2660 → —
+- Design Management Journal (Former Series) (1045-7194): 2760 → 2330 EUR
+- Invertebrate Biology (1077-8306): 3590 → 3000 EUR
+- High Blood Pressure & Cardiovascular Prevention (1120-9879): 2890 → 3290 EUR
+- Drugs & Aging (1170-229X): 4990 → 5290
+- PharmacoEconomics (1170-7690): 4990 → 5190
+- Drugs & Therapy Perspectives (1172-0360): 3490 → 3590
+- BioDrugs (1172-7039): 5190 → 5490
+- CNS Drugs (1172-7047): 5090 → 5290
+- Pediatric Drugs (1174-5878): 4990 → 5190
+- American Journal of Clinical Dermatology (1175-0561): 5590 → 5790
+- American Journal of Cardiovascular Drugs (1175-3277): 4790 → 4990
+- Applied Health Economics and Health Policy (1175-5652): 4990 → 5190
+- Molecular Diagnosis & Therapy (1177-1062): 5090 → 5290
+- Forschung im Ingenieurwesen (1434-0860): 2290 → 2690 EUR
+- CSA News (1523-3154): 1200 → 1080 EUR
+- Quantum Information and Computation (1533-7146): — → 2950 USD
+- Design Management Review (1557-0614): 2760 → 2330 EUR
+- Fungal Diversity (1560-2745): 3490 → 4090 EUR
+- Frontiers of Medicine (1673-7342): 2390 → 2790 EUR
+- Frontiers of Chemical Science and Engineering (1673-7369): 2490 → 2890 EUR
+- Targeted Oncology (1776-2596): 4990 → 5190
+- The Indonesian Journal of Public Health (1829-7005): — → 1250000 IDR
+- Current Protocols in Cell Biology (1934-2616): 5050 → 4280 EUR
+- Current Protocols in Bioinformatics (1934-3396): 5050 → 4280 EUR
+- Current Protocols in Molecular Biology (1934-3647): 5050 → 4280 EUR
+- Current Protocols in Protein Science (1934-3655): 5050 → 4280 EUR
+- Current Protocols in Immunology (1934-3671): 5050 → 4280 EUR
+- Current Protocols in Human Genetics (1934-8258): 5050 → 4280 EUR
+- Current Protocols in Pharmacology (1934-8282): 5050 → 4280 EUR
+- Current Protocols in Microbiology (1934-8525): 5050 → 4280 EUR
+- Current Protocols in Neuroscience (1934-8576): 5050 → 4280 EUR
+- Current Protocols in Toxicology (1934-9254): 5050 → 4280 EUR
+- Current Protocols in Nucleic Acid Chemistry (1934-9270): 5050 → 4280 EUR
+- Current Protocols in Cytometry (1934-9297): 5050 → 4280 EUR
+- Current Protocols in Stem Cell Biology (1938-8969): 5050 → 4280 EUR
+- Current Protocols Essential Laboratory Techniques (1948-3430): 5050 → 4280 EUR
+- Medical Informatics and Engineering (1996-1960): 1500 → 1000
+- …and 24 more.
+
+### Removed (18)
+
+- Clinical Physics and Physiological Measurement (0143-0815)
+- Proceedings of the Society of Magnetic Resonance in Medicine (1065-9889)
+- Atlantis Critical Studies in Gender Culture & Social Justice (1715-0698)
+- The Astrophysical Journal Letters (2041-8205)
+- Studia Hercynia (2336-8144)
+- Electronic Imaging (2470-1173)
+- Journal of Humanitarian Affairs (2515-6411)
+- Comparatismi (2531-7547)
+- Visio Dei Jurnal Teologi Kristen (2685-3795)
+- German Journal of Veterinary Research (2703-1322)
+- Journal of Bangladesh Studies (2771-5086)
+- Discover Life (2948-2976)
+- Discover Computing (2948-2992)
+- Universal Journal of Educational Research (2960-3722)
+- International Journal of Multidisciplinary Educational Research and Innovation (2980-4760)
+- Jurídica Ibero Revista Semestral del Departamento de Derecho de la Universidad Iberoamericana (2992-7641)
+- Revue Africaine de Santé et de Productions Animales (RASPA) (3020-0474)
+- ADR Arbitraż i mediacja (3071-8724)
+
 ## 2026-12-07
 
 - **54** journals added, **10** removed, **81** changed.
