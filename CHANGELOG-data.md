@@ -3,6 +3,64 @@
 What the site said, and when it changed. Generated automatically by
 `pipeline/changelog.py` on every refresh — newest entry first.
 
+## 2026-12-21
+
+- **37** journals added, **0** removed, **352** changed.
+
+### Price changes (100)
+
+- Blood (0006-4971): 5500 → 5850
+- The Journal of Commonwealth Literature (0021-9894): 3650 → 3910
+- Psychologica Belgica (0033-2879): 772 → 789
+- Surgery (Oxford) (0263-9319): 2900 → 3750
+- Journal of Tissue Viability (0268-0009): 2790 → 2990
+- Chinese Astronomy and Astrophysics (0275-1062): 2070 → 2530
+- European Journal of Drug Metabolism and Pharmacokinetics (0378-7966): 3090 → 3290
+- Journal of the American College of Cardiology (0735-1097): 7166 → 7525
+- BioTechniques (0736-6205): 1800 → 1756 GBP
+- Newspaper Research Journal (0739-5329): 3200 → 3640
+- Journal of Food Composition and Analysis (0889-1575): 3450 → 2520
+- Chemical Speciation and Bioavailability (0954-2299): 1270 → 2100 GBP
+- International Journal of Yoga (0973-6131): — → 750 USD
+- Plant Physiology and Biochemistry (0981-9428): 3990 → 3000
+- Geodinamica Acta (0985-3111): 1756 → 2100
+- Bulletin of the History of Archaeology (1062-4740): 578 → 595
+- Computer-Aided Civil and Infrastructure Engineering (1093-9687): 5230 → 4500
+- High Blood Pressure & Cardiovascular Prevention (1120-9879): 3290 → 3390
+- Patient (1178-1653): 4990 → 5190
+- Journal of Infection and Chemotherapy (1341-321X): 2650 → 3000
+- Medicine (1357-3039): 2740 → 3550
+- Journal of Conservation and Museum Studies (1364-0429): 577 → 594
+- Forschung im Ingenieurwesen (1434-0860): 2690 → 2890
+- Anaesthesia & intensive care medicine (1472-0299): 2800 → 3650
+- Journal of Computational Methods in Sciences and Engineering (1472-7978): 4150 → 4440
+- Rangeland Ecology & Management (1550-7424): 2730 → 2990
+- International Journal of Integrated Care (1568-4156): 1575 → 1800
+- Digestive and Liver Disease (1590-8658): 2805 → 2516
+- Frontiers of Medicine (1673-7342): 2790 → 2890
+- Frontiers of Chemical Science and Engineering (1673-7369): 2890 → 2990
+- Data Science Journal (1683-1470): 770 → 790
+- Journal of Circadian Rhythms (1740-3391): 578 → 595
+- Obstetrics Gynaecology & Reproductive Medicine (1751-7214): 2800 → 3650
+- Paediatrics and Child Health (1751-7222): 2600 → 3400
+- European Journal of Medical Genetics (1769-7212): 3330 → 3400
+- Diagnostic histopathology (1876-7621): 2700 → 3500
+- Orthopaedics and Trauma (1877-1327): 2450 → 3200
+- World Neurosurgery (1878-8750): 3200 → 3590 USD
+- Melanoma Management (2045-0885): 1415 → 1756 GBP
+- Hepatic Oncology (2045-0923): 2195 → 1756 GBP
+- Journal of Open Archaeology Data (2049-1565): 374 → 385
+- Endocrine Connections (2049-3614): 2100 → 2205
+- Journal of Open Research Software (2049-9647): 865 → 891
+- Journal of Open Psychology Data (2050-9863): 520 → 536
+- Endocrinology Diabetes and Metabolism Case Reports (2052-0573): 900 → 945
+- Secularism and Nonreligion (2053-6712): 884 → 911
+- Open Quaternary (2055-298X): 1040 → 1072
+- Future Science OA (2056-5623): 1440 → 1756
+- EFORT Open Reviews (2058-5241): 2250 → 2365
+- Frontiers of Mechanical Engineering (2095-0233): 3390 → 3490
+- …and 50 more.
+
 ## 2026-12-14
 
 - **275** journals added, **18** removed, **329** changed.
